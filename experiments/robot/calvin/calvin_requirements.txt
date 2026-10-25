@@ -1,0 +1,34 @@
+# CALVIN evaluation dependencies (versions of a working environment).
+# Install after the base LEAP-VLA environment; see README (CALVIN section).
+hydra-core==1.1.1
+hydra-colorlog==1.2.0
+omegaconf==2.1.2
+antlr4-python3-runtime==4.8
+colorlog==6.10.1
+pytorch-lightning==1.8.6
+lightning-lite==1.8.6
+lightning-utilities==0.15.3
+torchmetrics==1.5.2
+tensorboardX==2.6.4
+pybullet==3.2.7
+numpy-quaternion==2024.0.13
+pyrender==0.1.45
+urdfpy==0.0.22
+trimesh==4.11.2
+networkx==2.2
+pycollada==0.6
+pyglet==2.1.13
+freetype-py==2.5.1
+lxml==6.0.2
+pyopengl==3.1.0
+moviepy==1.0.3
+decorator==4.4.2
+proglog==0.1.12
+plotly==6.6.0
+narwhals==2.17.0
+sentence-transformers==5.2.3
+gitpython==3.1.46
+gym==0.26.2
+numba==0.64.0
+llvmlite==0.46.0
+termcolor==3.3.0

@@ -1,0 +1,60 @@
+# Default Configuration for Latent Action Aligner Stage 2
+
+# ===== Paths =====
+stage1_checkpoint: "outputs/stage1_msrq/best.pt"
+data_root_dir: "datasets/modified_libero_rlds"
+dataset_name: "libero_spatial_no_noops"
+output_dir: "outputs/Bridge-Stage2"
+
+# ===== Model Architecture =====
+vlm_model_name: "OpenGVLab/InternVL3-1B-hf"
+vlm_dim: 896
+code_dim: 32
+num_prototypes: 256
+num_levels: 4
+action_horizon: 8
+action_dim: 7
+num_action_queries: 56  # 7 actions × 8 timesteps
+num_patches: 256
+num_vlm_layers: 24
+proprio_dim: 8
+use_proprio: true
+
+# ===== Bridge Architecture =====
+num_heads: 8
+dropout: 0.1
+use_explicit_gating: true
+
+# ===== Temperature (Fixed) =====
+temperature: 0.177  # 1/sqrt(32)
+
+# ===== Training =====
+num_epochs: 100
+batch_size: 16
+learning_rate: 1.0e-4
+weight_decay: 0.01
+warmup_ratio: 0.05
+max_grad_norm: 1.0
+lambda_action: 0.1
+max_steps: 20000
+
+# ===== Data Loading =====
+# Modes: "cache", "direct", or "rlds"
+stage2_data_mode: "direct"
+stage2_cache_dir: null  # Set if using "cache" mode
+num_images_in_input: 2
+image_aug: true
+shuffle_buffer_size: 100000
+
+# ===== Logging =====
+log_freq: 100
+save_freq: 2000
+eval_freq: 1000
+use_wandb: true
+wandb_entity: "your-entity"
+wandb_project: "vla-bridge"
+run_id_note: null
+
+# ===== Misc =====
+seed: 42
+num_workers: 4

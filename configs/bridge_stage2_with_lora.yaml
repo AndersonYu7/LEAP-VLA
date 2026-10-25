@@ -1,0 +1,63 @@
+# Latent Action Aligner Stage 2 Training Configuration with LoRA
+# ============================================================
+
+# ===== Paths =====
+stage1_checkpoint: outputs/stage1_msrq/best.pt
+data_root_dir: datasets/modified_libero_rlds
+dataset_name: libero_spatial_no_noops
+output_dir: outputs/Bridge-Stage2-LoRA
+
+# ===== Robot Platform =====
+robot_platform: LIBERO  # LIBERO, ALOHA, BRIDGE, CALVIN
+
+# ===== Model Architecture =====
+vlm_model_name: OpenGVLab/InternVL3-1B-hf
+vlm_dim: 896
+code_dim: 32
+num_prototypes: 256
+num_levels: 4
+action_horizon: 8
+action_dim: 7
+num_action_queries: 56
+num_patches: 256
+num_vlm_layers: 24
+proprio_dim: 8
+use_proprio: true
+
+# ===== Bridge Architecture =====
+num_heads: 8
+dropout: 0.1
+
+# ===== LoRA (VLM Fine-tuning) =====
+lora_rank: 32
+lora_dropout: 0.0
+lora_target_modules: all-linear
+merge_lora_at_end: false  # Set to true to merge at the end (can be slow)
+
+# ===== Training =====
+batch_size: 16
+learning_rate: 1e-4
+weight_decay: 0.01
+warmup_ratio: 0.05
+max_grad_norm: 1.0
+lambda_action: 0.1
+max_steps: 20000
+
+# ===== Data Loading =====
+stage2_data_mode: direct  # direct, cache, or rlds
+num_images_in_input: 2
+image_aug: true
+shuffle_buffer_size: 100000
+
+# ===== Logging =====
+log_freq: 100
+save_freq: 2000
+eval_freq: 1000
+use_wandb: false
+wandb_entity: your-entity
+wandb_project: vla-bridge-lora
+run_id_note: lora-r32
+
+# ===== Misc =====
+seed: 42
+num_workers: 4

@@ -1,0 +1,330 @@
+suite,task_idx,original_task,category,successes,total,rate_%
+libero_spatial,0,pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate,Camera Viewpoints,6,6,100.0
+libero_spatial,0,pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate,Robot Initial States,29,32,90.6
+libero_spatial,0,pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate,Language Instructions,45,46,97.8
+libero_spatial,0,pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate,Light Conditions,42,42,100.0
+libero_spatial,0,pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate,Background Textures,29,29,100.0
+libero_spatial,0,pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate,Sensor Noise,31,32,96.9
+libero_spatial,0,pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate,Objects Layout,40,44,90.9
+libero_spatial,0,pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate,Total,222,231,96.1
+libero_spatial,1,pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate,Camera Viewpoints,36,37,97.3
+libero_spatial,1,pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate,Robot Initial States,32,38,84.2
+libero_spatial,1,pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate,Language Instructions,19,32,59.4
+libero_spatial,1,pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate,Light Conditions,10,10,100.0
+libero_spatial,1,pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate,Background Textures,10,10,100.0
+libero_spatial,1,pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate,Sensor Noise,34,34,100.0
+libero_spatial,1,pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate,Objects Layout,36,37,97.3
+libero_spatial,1,pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate,Total,177,198,89.4
+libero_spatial,2,pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate,Camera Viewpoints,33,35,94.3
+libero_spatial,2,pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate,Robot Initial States,33,35,94.3
+libero_spatial,2,pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate,Language Instructions,28,28,100.0
+libero_spatial,2,pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate,Light Conditions,50,50,100.0
+libero_spatial,2,pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate,Background Textures,46,46,100.0
+libero_spatial,2,pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate,Sensor Noise,35,35,100.0
+libero_spatial,2,pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate,Objects Layout,35,38,92.1
+libero_spatial,2,pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate,Total,260,267,97.4
+libero_spatial,3,pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate,Camera Viewpoints,49,49,100.0
+libero_spatial,3,pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate,Robot Initial States,23,24,95.8
+libero_spatial,3,pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate,Language Instructions,42,42,100.0
+libero_spatial,3,pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate,Light Conditions,24,24,100.0
+libero_spatial,3,pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate,Background Textures,31,31,100.0
+libero_spatial,3,pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate,Sensor Noise,31,31,100.0
+libero_spatial,3,pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate,Objects Layout,44,45,97.8
+libero_spatial,3,pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate,Total,244,246,99.2
+libero_spatial,4,pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate,Camera Viewpoints,46,48,95.8
+libero_spatial,4,pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate,Robot Initial States,33,40,82.5
+libero_spatial,4,pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate,Language Instructions,37,37,100.0
+libero_spatial,4,pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate,Light Conditions,44,44,100.0
+libero_spatial,4,pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate,Background Textures,26,26,100.0
+libero_spatial,4,pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate,Sensor Noise,40,40,100.0
+libero_spatial,4,pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate,Objects Layout,43,45,95.6
+libero_spatial,4,pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate,Total,269,280,96.1
+libero_spatial,5,pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate,Camera Viewpoints,31,46,67.4
+libero_spatial,5,pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate,Robot Initial States,19,32,59.4
+libero_spatial,5,pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate,Language Instructions,32,32,100.0
+libero_spatial,5,pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate,Light Conditions,34,34,100.0
+libero_spatial,5,pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate,Background Textures,35,35,100.0
+libero_spatial,5,pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate,Sensor Noise,31,37,83.8
+libero_spatial,5,pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate,Objects Layout,38,40,95.0
+libero_spatial,5,pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate,Total,220,256,85.9
+libero_spatial,6,pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate,Camera Viewpoints,42,42,100.0
+libero_spatial,6,pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate,Robot Initial States,21,27,77.8
+libero_spatial,6,pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate,Language Instructions,44,46,95.7
+libero_spatial,6,pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate,Light Conditions,31,31,100.0
+libero_spatial,6,pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate,Background Textures,20,20,100.0
+libero_spatial,6,pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate,Sensor Noise,34,34,100.0
+libero_spatial,6,pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate,Objects Layout,32,32,100.0
+libero_spatial,6,pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate,Total,224,232,96.6
+libero_spatial,7,pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate,Camera Viewpoints,36,43,83.7
+libero_spatial,7,pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate,Robot Initial States,27,43,62.8
+libero_spatial,7,pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate,Language Instructions,23,35,65.7
+libero_spatial,7,pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate,Light Conditions,29,32,90.6
+libero_spatial,7,pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate,Background Textures,40,41,97.6
+libero_spatial,7,pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate,Sensor Noise,38,41,92.7
+libero_spatial,7,pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate,Objects Layout,34,34,100.0
+libero_spatial,7,pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate,Total,227,269,84.4
+libero_spatial,8,pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate,Camera Viewpoints,24,33,72.7
+libero_spatial,8,pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate,Robot Initial States,23,37,62.2
+libero_spatial,8,pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate,Language Instructions,45,45,100.0
+libero_spatial,8,pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate,Light Conditions,4,4,100.0
+libero_spatial,8,pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate,Background Textures,6,6,100.0
+libero_spatial,8,pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate,Sensor Noise,13,28,46.4
+libero_spatial,8,pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate,Objects Layout,24,27,88.9
+libero_spatial,8,pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate,Total,139,180,77.2
+libero_spatial,9,pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate,Camera Viewpoints,37,37,100.0
+libero_spatial,9,pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate,Robot Initial States,29,42,69.0
+libero_spatial,9,pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate,Language Instructions,47,47,100.0
+libero_spatial,9,pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate,Light Conditions,20,21,95.2
+libero_spatial,9,pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate,Background Textures,14,14,100.0
+libero_spatial,9,pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate,Sensor Noise,37,39,94.9
+libero_spatial,9,pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate,Objects Layout,42,43,97.7
+libero_spatial,9,pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate,Total,226,243,93.0
+libero_object,0,pick_up_the_alphabet_soup_and_place_it_in_the_basket,Camera Viewpoints,14,21,66.7
+libero_object,0,pick_up_the_alphabet_soup_and_place_it_in_the_basket,Robot Initial States,30,42,71.4
+libero_object,0,pick_up_the_alphabet_soup_and_place_it_in_the_basket,Language Instructions,23,23,100.0
+libero_object,0,pick_up_the_alphabet_soup_and_place_it_in_the_basket,Light Conditions,41,41,100.0
+libero_object,0,pick_up_the_alphabet_soup_and_place_it_in_the_basket,Background Textures,32,32,100.0
+libero_object,0,pick_up_the_alphabet_soup_and_place_it_in_the_basket,Sensor Noise,29,42,69.0
+libero_object,0,pick_up_the_alphabet_soup_and_place_it_in_the_basket,Objects Layout,34,41,82.9
+libero_object,0,pick_up_the_alphabet_soup_and_place_it_in_the_basket,Total,203,242,83.9
+libero_object,1,pick_up_the_cream_cheese_and_place_it_in_the_basket,Camera Viewpoints,16,20,80.0
+libero_object,1,pick_up_the_cream_cheese_and_place_it_in_the_basket,Robot Initial States,21,39,53.8
+libero_object,1,pick_up_the_cream_cheese_and_place_it_in_the_basket,Language Instructions,34,34,100.0
+libero_object,1,pick_up_the_cream_cheese_and_place_it_in_the_basket,Light Conditions,4,4,100.0
+libero_object,1,pick_up_the_cream_cheese_and_place_it_in_the_basket,Background Textures,5,5,100.0
+libero_object,1,pick_up_the_cream_cheese_and_place_it_in_the_basket,Sensor Noise,40,44,90.9
+libero_object,1,pick_up_the_cream_cheese_and_place_it_in_the_basket,Objects Layout,20,27,74.1
+libero_object,1,pick_up_the_cream_cheese_and_place_it_in_the_basket,Total,140,173,80.9
+libero_object,2,pick_up_the_salad_dressing_and_place_it_in_the_basket,Camera Viewpoints,18,47,38.3
+libero_object,2,pick_up_the_salad_dressing_and_place_it_in_the_basket,Robot Initial States,22,40,55.0
+libero_object,2,pick_up_the_salad_dressing_and_place_it_in_the_basket,Language Instructions,36,36,100.0
+libero_object,2,pick_up_the_salad_dressing_and_place_it_in_the_basket,Light Conditions,31,32,96.9
+libero_object,2,pick_up_the_salad_dressing_and_place_it_in_the_basket,Background Textures,25,25,100.0
+libero_object,2,pick_up_the_salad_dressing_and_place_it_in_the_basket,Sensor Noise,39,42,92.9
+libero_object,2,pick_up_the_salad_dressing_and_place_it_in_the_basket,Objects Layout,29,42,69.0
+libero_object,2,pick_up_the_salad_dressing_and_place_it_in_the_basket,Total,200,264,75.8
+libero_object,3,pick_up_the_bbq_sauce_and_place_it_in_the_basket,Camera Viewpoints,15,47,31.9
+libero_object,3,pick_up_the_bbq_sauce_and_place_it_in_the_basket,Robot Initial States,17,38,44.7
+libero_object,3,pick_up_the_bbq_sauce_and_place_it_in_the_basket,Language Instructions,24,26,92.3
+libero_object,3,pick_up_the_bbq_sauce_and_place_it_in_the_basket,Light Conditions,44,49,89.8
+libero_object,3,pick_up_the_bbq_sauce_and_place_it_in_the_basket,Background Textures,44,47,93.6
+libero_object,3,pick_up_the_bbq_sauce_and_place_it_in_the_basket,Sensor Noise,30,41,73.2
+libero_object,3,pick_up_the_bbq_sauce_and_place_it_in_the_basket,Objects Layout,29,44,65.9
+libero_object,3,pick_up_the_bbq_sauce_and_place_it_in_the_basket,Total,203,292,69.5
+libero_object,4,pick_up_the_ketchup_and_place_it_in_the_basket,Camera Viewpoints,14,47,29.8
+libero_object,4,pick_up_the_ketchup_and_place_it_in_the_basket,Robot Initial States,25,38,65.8
+libero_object,4,pick_up_the_ketchup_and_place_it_in_the_basket,Language Instructions,27,37,73.0
+libero_object,4,pick_up_the_ketchup_and_place_it_in_the_basket,Light Conditions,13,13,100.0
+libero_object,4,pick_up_the_ketchup_and_place_it_in_the_basket,Background Textures,11,11,100.0
+libero_object,4,pick_up_the_ketchup_and_place_it_in_the_basket,Sensor Noise,34,43,79.1
+libero_object,4,pick_up_the_ketchup_and_place_it_in_the_basket,Objects Layout,13,25,52.0
+libero_object,4,pick_up_the_ketchup_and_place_it_in_the_basket,Total,137,214,64.0
+libero_object,5,pick_up_the_tomato_sauce_and_place_it_in_the_basket,Camera Viewpoints,23,50,46.0
+libero_object,5,pick_up_the_tomato_sauce_and_place_it_in_the_basket,Robot Initial States,16,38,42.1
+libero_object,5,pick_up_the_tomato_sauce_and_place_it_in_the_basket,Language Instructions,36,36,100.0
+libero_object,5,pick_up_the_tomato_sauce_and_place_it_in_the_basket,Light Conditions,22,22,100.0
+libero_object,5,pick_up_the_tomato_sauce_and_place_it_in_the_basket,Background Textures,13,13,100.0
+libero_object,5,pick_up_the_tomato_sauce_and_place_it_in_the_basket,Sensor Noise,35,44,79.5
+libero_object,5,pick_up_the_tomato_sauce_and_place_it_in_the_basket,Objects Layout,36,48,75.0
+libero_object,5,pick_up_the_tomato_sauce_and_place_it_in_the_basket,Total,181,251,72.1
+libero_object,6,pick_up_the_butter_and_place_it_in_the_basket,Camera Viewpoints,10,49,20.4
+libero_object,6,pick_up_the_butter_and_place_it_in_the_basket,Robot Initial States,23,42,54.8
+libero_object,6,pick_up_the_butter_and_place_it_in_the_basket,Language Instructions,28,28,100.0
+libero_object,6,pick_up_the_butter_and_place_it_in_the_basket,Light Conditions,45,45,100.0
+libero_object,6,pick_up_the_butter_and_place_it_in_the_basket,Background Textures,20,21,95.2
+libero_object,6,pick_up_the_butter_and_place_it_in_the_basket,Sensor Noise,26,44,59.1
+libero_object,6,pick_up_the_butter_and_place_it_in_the_basket,Objects Layout,34,44,77.3
+libero_object,6,pick_up_the_butter_and_place_it_in_the_basket,Total,186,273,68.1
+libero_object,7,pick_up_the_milk_and_place_it_in_the_basket,Camera Viewpoints,21,48,43.8
+libero_object,7,pick_up_the_milk_and_place_it_in_the_basket,Robot Initial States,19,40,47.5
+libero_object,7,pick_up_the_milk_and_place_it_in_the_basket,Language Instructions,42,42,100.0
+libero_object,7,pick_up_the_milk_and_place_it_in_the_basket,Light Conditions,26,26,100.0
+libero_object,7,pick_up_the_milk_and_place_it_in_the_basket,Background Textures,32,32,100.0
+libero_object,7,pick_up_the_milk_and_place_it_in_the_basket,Sensor Noise,21,39,53.8
+libero_object,7,pick_up_the_milk_and_place_it_in_the_basket,Objects Layout,33,45,73.3
+libero_object,7,pick_up_the_milk_and_place_it_in_the_basket,Total,194,272,71.3
+libero_object,8,pick_up_the_chocolate_pudding_and_place_it_in_the_basket,Camera Viewpoints,28,41,68.3
+libero_object,8,pick_up_the_chocolate_pudding_and_place_it_in_the_basket,Robot Initial States,15,34,44.1
+libero_object,8,pick_up_the_chocolate_pudding_and_place_it_in_the_basket,Language Instructions,49,49,100.0
+libero_object,8,pick_up_the_chocolate_pudding_and_place_it_in_the_basket,Light Conditions,31,31,100.0
+libero_object,8,pick_up_the_chocolate_pudding_and_place_it_in_the_basket,Background Textures,22,22,100.0
+libero_object,8,pick_up_the_chocolate_pudding_and_place_it_in_the_basket,Sensor Noise,23,42,54.8
+libero_object,8,pick_up_the_chocolate_pudding_and_place_it_in_the_basket,Objects Layout,29,38,76.3
+libero_object,8,pick_up_the_chocolate_pudding_and_place_it_in_the_basket,Total,197,257,76.7
+libero_object,9,pick_up_the_orange_juice_and_place_it_in_the_basket,Camera Viewpoints,5,26,19.2
+libero_object,9,pick_up_the_orange_juice_and_place_it_in_the_basket,Robot Initial States,30,47,63.8
+libero_object,9,pick_up_the_orange_juice_and_place_it_in_the_basket,Language Instructions,43,43,100.0
+libero_object,9,pick_up_the_orange_juice_and_place_it_in_the_basket,Light Conditions,34,34,100.0
+libero_object,9,pick_up_the_orange_juice_and_place_it_in_the_basket,Background Textures,40,40,100.0
+libero_object,9,pick_up_the_orange_juice_and_place_it_in_the_basket,Sensor Noise,17,41,41.5
+libero_object,9,pick_up_the_orange_juice_and_place_it_in_the_basket,Objects Layout,39,49,79.6
+libero_object,9,pick_up_the_orange_juice_and_place_it_in_the_basket,Total,208,280,74.3
+libero_goal,0,open_the_middle_drawer_of_the_cabinet,Camera Viewpoints,21,21,100.0
+libero_goal,0,open_the_middle_drawer_of_the_cabinet,Robot Initial States,21,43,48.8
+libero_goal,0,open_the_middle_drawer_of_the_cabinet,Language Instructions,46,46,100.0
+libero_goal,0,open_the_middle_drawer_of_the_cabinet,Light Conditions,42,42,100.0
+libero_goal,0,open_the_middle_drawer_of_the_cabinet,Background Textures,30,30,100.0
+libero_goal,0,open_the_middle_drawer_of_the_cabinet,Sensor Noise,42,42,100.0
+libero_goal,0,open_the_middle_drawer_of_the_cabinet,Objects Layout,37,44,84.1
+libero_goal,0,open_the_middle_drawer_of_the_cabinet,Total,239,268,89.2
+libero_goal,1,put_the_bowl_on_the_stove,Camera Viewpoints,32,32,100.0
+libero_goal,1,put_the_bowl_on_the_stove,Robot Initial States,19,38,50.0
+libero_goal,1,put_the_bowl_on_the_stove,Language Instructions,17,19,89.5
+libero_goal,1,put_the_bowl_on_the_stove,Light Conditions,4,4,100.0
+libero_goal,1,put_the_bowl_on_the_stove,Background Textures,6,6,100.0
+libero_goal,1,put_the_bowl_on_the_stove,Sensor Noise,23,29,79.3
+libero_goal,1,put_the_bowl_on_the_stove,Objects Layout,8,28,28.6
+libero_goal,1,put_the_bowl_on_the_stove,Total,109,156,69.9
+libero_goal,2,put_the_wine_bottle_on_top_of_the_cabinet,Camera Viewpoints,40,40,100.0
+libero_goal,2,put_the_wine_bottle_on_top_of_the_cabinet,Robot Initial States,17,40,42.5
+libero_goal,2,put_the_wine_bottle_on_top_of_the_cabinet,Language Instructions,24,39,61.5
+libero_goal,2,put_the_wine_bottle_on_top_of_the_cabinet,Light Conditions,27,28,96.4
+libero_goal,2,put_the_wine_bottle_on_top_of_the_cabinet,Background Textures,31,41,75.6
+libero_goal,2,put_the_wine_bottle_on_top_of_the_cabinet,Sensor Noise,36,38,94.7
+libero_goal,2,put_the_wine_bottle_on_top_of_the_cabinet,Objects Layout,28,44,63.6
+libero_goal,2,put_the_wine_bottle_on_top_of_the_cabinet,Total,203,270,75.2
+libero_goal,3,open_the_top_drawer_and_put_the_bowl_inside,Camera Viewpoints,18,48,37.5
+libero_goal,3,open_the_top_drawer_and_put_the_bowl_inside,Robot Initial States,19,45,42.2
+libero_goal,3,open_the_top_drawer_and_put_the_bowl_inside,Language Instructions,40,50,80.0
+libero_goal,3,open_the_top_drawer_and_put_the_bowl_inside,Light Conditions,49,50,98.0
+libero_goal,3,open_the_top_drawer_and_put_the_bowl_inside,Background Textures,40,45,88.9
+libero_goal,3,open_the_top_drawer_and_put_the_bowl_inside,Sensor Noise,32,41,78.0
+libero_goal,3,open_the_top_drawer_and_put_the_bowl_inside,Objects Layout,27,45,60.0
+libero_goal,3,open_the_top_drawer_and_put_the_bowl_inside,Total,225,324,69.4
+libero_goal,4,put_the_bowl_on_top_of_the_cabinet,Camera Viewpoints,31,50,62.0
+libero_goal,4,put_the_bowl_on_top_of_the_cabinet,Robot Initial States,19,43,44.2
+libero_goal,4,put_the_bowl_on_top_of_the_cabinet,Language Instructions,24,44,54.5
+libero_goal,4,put_the_bowl_on_top_of_the_cabinet,Light Conditions,12,13,92.3
+libero_goal,4,put_the_bowl_on_top_of_the_cabinet,Background Textures,12,13,92.3
+libero_goal,4,put_the_bowl_on_top_of_the_cabinet,Sensor Noise,45,46,97.8
+libero_goal,4,put_the_bowl_on_top_of_the_cabinet,Objects Layout,16,34,47.1
+libero_goal,4,put_the_bowl_on_top_of_the_cabinet,Total,159,243,65.4
+libero_goal,5,push_the_plate_to_the_front_of_the_stove,Camera Viewpoints,4,49,8.2
+libero_goal,5,push_the_plate_to_the_front_of_the_stove,Robot Initial States,21,40,52.5
+libero_goal,5,push_the_plate_to_the_front_of_the_stove,Language Instructions,36,39,92.3
+libero_goal,5,push_the_plate_to_the_front_of_the_stove,Light Conditions,36,36,100.0
+libero_goal,5,push_the_plate_to_the_front_of_the_stove,Background Textures,27,27,100.0
+libero_goal,5,push_the_plate_to_the_front_of_the_stove,Sensor Noise,14,33,42.4
+libero_goal,5,push_the_plate_to_the_front_of_the_stove,Objects Layout,21,46,45.7
+libero_goal,5,push_the_plate_to_the_front_of_the_stove,Total,159,270,58.9
+libero_goal,6,put_the_cream_cheese_in_the_bowl,Camera Viewpoints,49,49,100.0
+libero_goal,6,put_the_cream_cheese_in_the_bowl,Robot Initial States,17,47,36.2
+libero_goal,6,put_the_cream_cheese_in_the_bowl,Language Instructions,35,48,72.9
+libero_goal,6,put_the_cream_cheese_in_the_bowl,Light Conditions,25,25,100.0
+libero_goal,6,put_the_cream_cheese_in_the_bowl,Background Textures,31,32,96.9
+libero_goal,6,put_the_cream_cheese_in_the_bowl,Sensor Noise,45,47,95.7
+libero_goal,6,put_the_cream_cheese_in_the_bowl,Objects Layout,25,43,58.1
+libero_goal,6,put_the_cream_cheese_in_the_bowl,Total,227,291,78.0
+libero_goal,7,turn_on_the_stove,Camera Viewpoints,46,46,100.0
+libero_goal,7,turn_on_the_stove,Robot Initial States,29,37,78.4
+libero_goal,7,turn_on_the_stove,Language Instructions,35,40,87.5
+libero_goal,7,turn_on_the_stove,Light Conditions,21,21,100.0
+libero_goal,7,turn_on_the_stove,Background Textures,11,11,100.0
+libero_goal,7,turn_on_the_stove,Sensor Noise,29,29,100.0
+libero_goal,7,turn_on_the_stove,Objects Layout,47,48,97.9
+libero_goal,7,turn_on_the_stove,Total,218,232,94.0
+libero_goal,8,put_the_bowl_on_the_plate,Camera Viewpoints,23,31,74.2
+libero_goal,8,put_the_bowl_on_the_plate,Robot Initial States,18,37,48.6
+libero_goal,8,put_the_bowl_on_the_plate,Language Instructions,22,35,62.9
+libero_goal,8,put_the_bowl_on_the_plate,Light Conditions,19,26,73.1
+libero_goal,8,put_the_bowl_on_the_plate,Background Textures,29,30,96.7
+libero_goal,8,put_the_bowl_on_the_plate,Sensor Noise,31,32,96.9
+libero_goal,8,put_the_bowl_on_the_plate,Objects Layout,25,44,56.8
+libero_goal,8,put_the_bowl_on_the_plate,Total,167,235,71.1
+libero_goal,9,put_the_wine_bottle_on_the_rack,Camera Viewpoints,31,42,73.8
+libero_goal,9,put_the_wine_bottle_on_the_rack,Robot Initial States,26,39,66.7
+libero_goal,9,put_the_wine_bottle_on_the_rack,Language Instructions,35,50,70.0
+libero_goal,9,put_the_wine_bottle_on_the_rack,Light Conditions,34,34,100.0
+libero_goal,9,put_the_wine_bottle_on_the_rack,Background Textures,46,46,100.0
+libero_goal,9,put_the_wine_bottle_on_the_rack,Sensor Noise,41,42,97.6
+libero_goal,9,put_the_wine_bottle_on_the_rack,Objects Layout,37,49,75.5
+libero_goal,9,put_the_wine_bottle_on_the_rack,Total,250,302,82.8
+libero_10,0,LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket,Camera Viewpoints,14,20,70.0
+libero_10,0,LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket,Robot Initial States,19,41,46.3
+libero_10,0,LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket,Language Instructions,19,45,42.2
+libero_10,0,LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket,Light Conditions,0,13,0.0
+libero_10,0,LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket,Background Textures,12,13,92.3
+libero_10,0,LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket,Sensor Noise,39,46,84.8
+libero_10,0,LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket,Objects Layout,31,34,91.2
+libero_10,0,LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket,Total,134,212,63.2
+libero_10,1,LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket,Camera Viewpoints,27,32,84.4
+libero_10,1,LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket,Robot Initial States,19,35,54.3
+libero_10,1,LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket,Language Instructions,21,21,100.0
+libero_10,1,LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket,Light Conditions,18,18,100.0
+libero_10,1,LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket,Background Textures,35,35,100.0
+libero_10,1,LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket,Sensor Noise,31,35,88.6
+libero_10,1,LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket,Objects Layout,30,34,88.2
+libero_10,1,LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket,Total,181,210,86.2
+libero_10,2,KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it,Camera Viewpoints,26,47,55.3
+libero_10,2,KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it,Robot Initial States,33,44,75.0
+libero_10,2,KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it,Language Instructions,41,41,100.0
+libero_10,2,KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it,Light Conditions,42,42,100.0
+libero_10,2,KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it,Background Textures,33,33,100.0
+libero_10,2,KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it,Sensor Noise,42,48,87.5
+libero_10,2,KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it,Objects Layout,21,26,80.8
+libero_10,2,KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it,Total,238,281,84.7
+libero_10,3,KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it,Camera Viewpoints,15,48,31.2
+libero_10,3,KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it,Robot Initial States,30,44,68.2
+libero_10,3,KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it,Language Instructions,47,47,100.0
+libero_10,3,KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it,Light Conditions,46,49,93.9
+libero_10,3,KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it,Background Textures,43,45,95.6
+libero_10,3,KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it,Sensor Noise,39,48,81.2
+libero_10,3,KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it,Objects Layout,18,23,78.3
+libero_10,3,KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it,Total,238,304,78.3
+libero_10,4,LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate,Camera Viewpoints,0,47,0.0
+libero_10,4,LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate,Robot Initial States,15,38,39.5
+libero_10,4,LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate,Language Instructions,42,42,100.0
+libero_10,4,LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate,Light Conditions,33,33,100.0
+libero_10,4,LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate,Background Textures,44,44,100.0
+libero_10,4,LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate,Sensor Noise,26,48,54.2
+libero_10,4,LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate,Objects Layout,33,35,94.3
+libero_10,4,LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate,Total,193,287,67.2
+libero_10,5,STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy,Camera Viewpoints,16,46,34.8
+libero_10,5,STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy,Robot Initial States,21,34,61.8
+libero_10,5,STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy,Language Instructions,28,28,100.0
+libero_10,5,STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy,Light Conditions,22,22,100.0
+libero_10,5,STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy,Background Textures,13,13,100.0
+libero_10,5,STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy,Sensor Noise,36,46,78.3
+libero_10,5,STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy,Objects Layout,44,48,91.7
+libero_10,5,STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy,Total,180,237,75.9
+libero_10,6,LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate,Camera Viewpoints,20,46,43.5
+libero_10,6,LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate,Robot Initial States,20,42,47.6
+libero_10,6,LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate,Language Instructions,38,46,82.6
+libero_10,6,LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate,Light Conditions,30,31,96.8
+libero_10,6,LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate,Background Textures,32,39,82.1
+libero_10,6,LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate,Sensor Noise,33,44,75.0
+libero_10,6,LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate,Objects Layout,29,35,82.9
+libero_10,6,LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate,Total,202,283,71.4
+libero_10,7,LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket,Camera Viewpoints,21,50,42.0
+libero_10,7,LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket,Robot Initial States,21,39,53.8
+libero_10,7,LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket,Language Instructions,41,41,100.0
+libero_10,7,LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket,Light Conditions,4,4,100.0
+libero_10,7,LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket,Background Textures,8,8,100.0
+libero_10,7,LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket,Sensor Noise,32,39,82.1
+libero_10,7,LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket,Objects Layout,10,13,76.9
+libero_10,7,LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket,Total,137,194,70.6
+libero_10,8,KITCHEN_SCENE8_put_both_moka_pots_on_the_stove,Camera Viewpoints,7,43,16.3
+libero_10,8,KITCHEN_SCENE8_put_both_moka_pots_on_the_stove,Robot Initial States,17,34,50.0
+libero_10,8,KITCHEN_SCENE8_put_both_moka_pots_on_the_stove,Language Instructions,12,30,40.0
+libero_10,8,KITCHEN_SCENE8_put_both_moka_pots_on_the_stove,Light Conditions,22,24,91.7
+libero_10,8,KITCHEN_SCENE8_put_both_moka_pots_on_the_stove,Background Textures,15,31,48.4
+libero_10,8,KITCHEN_SCENE8_put_both_moka_pots_on_the_stove,Sensor Noise,28,46,60.9
+libero_10,8,KITCHEN_SCENE8_put_both_moka_pots_on_the_stove,Objects Layout,17,25,68.0
+libero_10,8,KITCHEN_SCENE8_put_both_moka_pots_on_the_stove,Total,118,233,50.6
+libero_10,9,KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it,Camera Viewpoints,19,40,47.5
+libero_10,9,KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it,Robot Initial States,28,42,66.7
+libero_10,9,KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it,Language Instructions,36,42,85.7
+libero_10,9,KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it,Light Conditions,38,38,100.0
+libero_10,9,KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it,Background Textures,28,28,100.0
+libero_10,9,KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it,Sensor Noise,37,49,75.5
+libero_10,9,KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it,Objects Layout,36,39,92.3
+libero_10,9,KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it,Total,222,278,79.9
+ALL,,LIBERO-Plus official weighted mean (all 4 suites pooled),Camera Viewpoints,964,1599,60.29
+ALL,,LIBERO-Plus official weighted mean (all 4 suites pooled),Robot Initial States,916,1550,59.1
+ALL,,LIBERO-Plus official weighted mean (all 4 suites pooled),Language Instructions,1343,1537,87.38
+ALL,,LIBERO-Plus official weighted mean (all 4 suites pooled),Light Conditions,1103,1142,96.58
+ALL,,LIBERO-Plus official weighted mean (all 4 suites pooled),Background Textures,1027,1076,95.45
+ALL,,LIBERO-Plus official weighted mean (all 4 suites pooled),Sensor Noise,1299,1601,81.14
+ALL,,LIBERO-Plus official weighted mean (all 4 suites pooled),Objects Layout,1204,1525,78.95
+ALL,,LIBERO-Plus official weighted mean (all 4 suites pooled),Avg (all tasks),7856,10030,78.33
+ALL,,"Standard LIBERO mean of 4 suites (98.4, 99.4, 97.6, 93.6) - not from LIBERO-Plus logs",Original,,,97.25

@@ -1,0 +1,3020 @@
+Task suite: libero_goal (10 tasks)
+Trials per task: 50
+Open-loop steps: 8 (exec_horizon: 8)
+
+Task: open the middle drawer of the cabinet
+Starting episode 1...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=1--success=True--task=open_the_middle_drawer_of_the_cabinet.mp4
+Success: True
+Episodes: 1, Successes: 1 (100.0%)
+
+Task: open the middle drawer of the cabinet
+Starting episode 2...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=2--success=True--task=open_the_middle_drawer_of_the_cabinet.mp4
+Success: True
+Episodes: 2, Successes: 2 (100.0%)
+
+Task: open the middle drawer of the cabinet
+Starting episode 3...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=3--success=True--task=open_the_middle_drawer_of_the_cabinet.mp4
+Success: True
+Episodes: 3, Successes: 3 (100.0%)
+
+Task: open the middle drawer of the cabinet
+Starting episode 4...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=4--success=True--task=open_the_middle_drawer_of_the_cabinet.mp4
+Success: True
+Episodes: 4, Successes: 4 (100.0%)
+
+Task: open the middle drawer of the cabinet
+Starting episode 5...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=5--success=True--task=open_the_middle_drawer_of_the_cabinet.mp4
+Success: True
+Episodes: 5, Successes: 5 (100.0%)
+
+Task: open the middle drawer of the cabinet
+Starting episode 6...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=6--success=True--task=open_the_middle_drawer_of_the_cabinet.mp4
+Success: True
+Episodes: 6, Successes: 6 (100.0%)
+
+Task: open the middle drawer of the cabinet
+Starting episode 7...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=7--success=True--task=open_the_middle_drawer_of_the_cabinet.mp4
+Success: True
+Episodes: 7, Successes: 7 (100.0%)
+
+Task: open the middle drawer of the cabinet
+Starting episode 8...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=8--success=True--task=open_the_middle_drawer_of_the_cabinet.mp4
+Success: True
+Episodes: 8, Successes: 8 (100.0%)
+
+Task: open the middle drawer of the cabinet
+Starting episode 9...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=9--success=True--task=open_the_middle_drawer_of_the_cabinet.mp4
+Success: True
+Episodes: 9, Successes: 9 (100.0%)
+
+Task: open the middle drawer of the cabinet
+Starting episode 10...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=10--success=True--task=open_the_middle_drawer_of_the_cabinet.mp4
+Success: True
+Episodes: 10, Successes: 10 (100.0%)
+
+Task: open the middle drawer of the cabinet
+Starting episode 11...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=11--success=True--task=open_the_middle_drawer_of_the_cabinet.mp4
+Success: True
+Episodes: 11, Successes: 11 (100.0%)
+
+Task: open the middle drawer of the cabinet
+Starting episode 12...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=12--success=True--task=open_the_middle_drawer_of_the_cabinet.mp4
+Success: True
+Episodes: 12, Successes: 12 (100.0%)
+
+Task: open the middle drawer of the cabinet
+Starting episode 13...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=13--success=True--task=open_the_middle_drawer_of_the_cabinet.mp4
+Success: True
+Episodes: 13, Successes: 13 (100.0%)
+
+Task: open the middle drawer of the cabinet
+Starting episode 14...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=14--success=True--task=open_the_middle_drawer_of_the_cabinet.mp4
+Success: True
+Episodes: 14, Successes: 14 (100.0%)
+
+Task: open the middle drawer of the cabinet
+Starting episode 15...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=15--success=True--task=open_the_middle_drawer_of_the_cabinet.mp4
+Success: True
+Episodes: 15, Successes: 15 (100.0%)
+
+Task: open the middle drawer of the cabinet
+Starting episode 16...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=16--success=True--task=open_the_middle_drawer_of_the_cabinet.mp4
+Success: True
+Episodes: 16, Successes: 16 (100.0%)
+
+Task: open the middle drawer of the cabinet
+Starting episode 17...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=17--success=True--task=open_the_middle_drawer_of_the_cabinet.mp4
+Success: True
+Episodes: 17, Successes: 17 (100.0%)
+
+Task: open the middle drawer of the cabinet
+Starting episode 18...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=18--success=True--task=open_the_middle_drawer_of_the_cabinet.mp4
+Success: True
+Episodes: 18, Successes: 18 (100.0%)
+
+Task: open the middle drawer of the cabinet
+Starting episode 19...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=19--success=True--task=open_the_middle_drawer_of_the_cabinet.mp4
+Success: True
+Episodes: 19, Successes: 19 (100.0%)
+
+Task: open the middle drawer of the cabinet
+Starting episode 20...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=20--success=True--task=open_the_middle_drawer_of_the_cabinet.mp4
+Success: True
+Episodes: 20, Successes: 20 (100.0%)
+
+Task: open the middle drawer of the cabinet
+Starting episode 21...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=21--success=True--task=open_the_middle_drawer_of_the_cabinet.mp4
+Success: True
+Episodes: 21, Successes: 21 (100.0%)
+
+Task: open the middle drawer of the cabinet
+Starting episode 22...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=22--success=True--task=open_the_middle_drawer_of_the_cabinet.mp4
+Success: True
+Episodes: 22, Successes: 22 (100.0%)
+
+Task: open the middle drawer of the cabinet
+Starting episode 23...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=23--success=True--task=open_the_middle_drawer_of_the_cabinet.mp4
+Success: True
+Episodes: 23, Successes: 23 (100.0%)
+
+Task: open the middle drawer of the cabinet
+Starting episode 24...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=24--success=True--task=open_the_middle_drawer_of_the_cabinet.mp4
+Success: True
+Episodes: 24, Successes: 24 (100.0%)
+
+Task: open the middle drawer of the cabinet
+Starting episode 25...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=25--success=True--task=open_the_middle_drawer_of_the_cabinet.mp4
+Success: True
+Episodes: 25, Successes: 25 (100.0%)
+
+Task: open the middle drawer of the cabinet
+Starting episode 26...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=26--success=True--task=open_the_middle_drawer_of_the_cabinet.mp4
+Success: True
+Episodes: 26, Successes: 26 (100.0%)
+
+Task: open the middle drawer of the cabinet
+Starting episode 27...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=27--success=True--task=open_the_middle_drawer_of_the_cabinet.mp4
+Success: True
+Episodes: 27, Successes: 27 (100.0%)
+
+Task: open the middle drawer of the cabinet
+Starting episode 28...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=28--success=True--task=open_the_middle_drawer_of_the_cabinet.mp4
+Success: True
+Episodes: 28, Successes: 28 (100.0%)
+
+Task: open the middle drawer of the cabinet
+Starting episode 29...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=29--success=True--task=open_the_middle_drawer_of_the_cabinet.mp4
+Success: True
+Episodes: 29, Successes: 29 (100.0%)
+
+Task: open the middle drawer of the cabinet
+Starting episode 30...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=30--success=True--task=open_the_middle_drawer_of_the_cabinet.mp4
+Success: True
+Episodes: 30, Successes: 30 (100.0%)
+
+Task: open the middle drawer of the cabinet
+Starting episode 31...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=31--success=True--task=open_the_middle_drawer_of_the_cabinet.mp4
+Success: True
+Episodes: 31, Successes: 31 (100.0%)
+
+Task: open the middle drawer of the cabinet
+Starting episode 32...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=32--success=True--task=open_the_middle_drawer_of_the_cabinet.mp4
+Success: True
+Episodes: 32, Successes: 32 (100.0%)
+
+Task: open the middle drawer of the cabinet
+Starting episode 33...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=33--success=True--task=open_the_middle_drawer_of_the_cabinet.mp4
+Success: True
+Episodes: 33, Successes: 33 (100.0%)
+
+Task: open the middle drawer of the cabinet
+Starting episode 34...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=34--success=True--task=open_the_middle_drawer_of_the_cabinet.mp4
+Success: True
+Episodes: 34, Successes: 34 (100.0%)
+
+Task: open the middle drawer of the cabinet
+Starting episode 35...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=35--success=True--task=open_the_middle_drawer_of_the_cabinet.mp4
+Success: True
+Episodes: 35, Successes: 35 (100.0%)
+
+Task: open the middle drawer of the cabinet
+Starting episode 36...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=36--success=True--task=open_the_middle_drawer_of_the_cabinet.mp4
+Success: True
+Episodes: 36, Successes: 36 (100.0%)
+
+Task: open the middle drawer of the cabinet
+Starting episode 37...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=37--success=True--task=open_the_middle_drawer_of_the_cabinet.mp4
+Success: True
+Episodes: 37, Successes: 37 (100.0%)
+
+Task: open the middle drawer of the cabinet
+Starting episode 38...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=38--success=True--task=open_the_middle_drawer_of_the_cabinet.mp4
+Success: True
+Episodes: 38, Successes: 38 (100.0%)
+
+Task: open the middle drawer of the cabinet
+Starting episode 39...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=39--success=True--task=open_the_middle_drawer_of_the_cabinet.mp4
+Success: True
+Episodes: 39, Successes: 39 (100.0%)
+
+Task: open the middle drawer of the cabinet
+Starting episode 40...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=40--success=True--task=open_the_middle_drawer_of_the_cabinet.mp4
+Success: True
+Episodes: 40, Successes: 40 (100.0%)
+
+Task: open the middle drawer of the cabinet
+Starting episode 41...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=41--success=True--task=open_the_middle_drawer_of_the_cabinet.mp4
+Success: True
+Episodes: 41, Successes: 41 (100.0%)
+
+Task: open the middle drawer of the cabinet
+Starting episode 42...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=42--success=True--task=open_the_middle_drawer_of_the_cabinet.mp4
+Success: True
+Episodes: 42, Successes: 42 (100.0%)
+
+Task: open the middle drawer of the cabinet
+Starting episode 43...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=43--success=True--task=open_the_middle_drawer_of_the_cabinet.mp4
+Success: True
+Episodes: 43, Successes: 43 (100.0%)
+
+Task: open the middle drawer of the cabinet
+Starting episode 44...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=44--success=True--task=open_the_middle_drawer_of_the_cabinet.mp4
+Success: True
+Episodes: 44, Successes: 44 (100.0%)
+
+Task: open the middle drawer of the cabinet
+Starting episode 45...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=45--success=True--task=open_the_middle_drawer_of_the_cabinet.mp4
+Success: True
+Episodes: 45, Successes: 45 (100.0%)
+
+Task: open the middle drawer of the cabinet
+Starting episode 46...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=46--success=True--task=open_the_middle_drawer_of_the_cabinet.mp4
+Success: True
+Episodes: 46, Successes: 46 (100.0%)
+
+Task: open the middle drawer of the cabinet
+Starting episode 47...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=47--success=True--task=open_the_middle_drawer_of_the_cabinet.mp4
+Success: True
+Episodes: 47, Successes: 47 (100.0%)
+
+Task: open the middle drawer of the cabinet
+Starting episode 48...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=48--success=True--task=open_the_middle_drawer_of_the_cabinet.mp4
+Success: True
+Episodes: 48, Successes: 48 (100.0%)
+
+Task: open the middle drawer of the cabinet
+Starting episode 49...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=49--success=True--task=open_the_middle_drawer_of_the_cabinet.mp4
+Success: True
+Episodes: 49, Successes: 49 (100.0%)
+
+Task: open the middle drawer of the cabinet
+Starting episode 50...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=50--success=True--task=open_the_middle_drawer_of_the_cabinet.mp4
+Success: True
+Episodes: 50, Successes: 50 (100.0%)
+Task 0 success rate: 100.00%
+
+Task: put the bowl on the stove
+Starting episode 1...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=51--success=True--task=put_the_bowl_on_the_stove.mp4
+Success: True
+Episodes: 51, Successes: 51 (100.0%)
+
+Task: put the bowl on the stove
+Starting episode 2...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=52--success=True--task=put_the_bowl_on_the_stove.mp4
+Success: True
+Episodes: 52, Successes: 52 (100.0%)
+
+Task: put the bowl on the stove
+Starting episode 3...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=53--success=True--task=put_the_bowl_on_the_stove.mp4
+Success: True
+Episodes: 53, Successes: 53 (100.0%)
+
+Task: put the bowl on the stove
+Starting episode 4...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=54--success=True--task=put_the_bowl_on_the_stove.mp4
+Success: True
+Episodes: 54, Successes: 54 (100.0%)
+
+Task: put the bowl on the stove
+Starting episode 5...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=55--success=True--task=put_the_bowl_on_the_stove.mp4
+Success: True
+Episodes: 55, Successes: 55 (100.0%)
+
+Task: put the bowl on the stove
+Starting episode 6...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=56--success=True--task=put_the_bowl_on_the_stove.mp4
+Success: True
+Episodes: 56, Successes: 56 (100.0%)
+
+Task: put the bowl on the stove
+Starting episode 7...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=57--success=True--task=put_the_bowl_on_the_stove.mp4
+Success: True
+Episodes: 57, Successes: 57 (100.0%)
+
+Task: put the bowl on the stove
+Starting episode 8...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=58--success=True--task=put_the_bowl_on_the_stove.mp4
+Success: True
+Episodes: 58, Successes: 58 (100.0%)
+
+Task: put the bowl on the stove
+Starting episode 9...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=59--success=True--task=put_the_bowl_on_the_stove.mp4
+Success: True
+Episodes: 59, Successes: 59 (100.0%)
+
+Task: put the bowl on the stove
+Starting episode 10...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=60--success=True--task=put_the_bowl_on_the_stove.mp4
+Success: True
+Episodes: 60, Successes: 60 (100.0%)
+
+Task: put the bowl on the stove
+Starting episode 11...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=61--success=True--task=put_the_bowl_on_the_stove.mp4
+Success: True
+Episodes: 61, Successes: 61 (100.0%)
+
+Task: put the bowl on the stove
+Starting episode 12...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=62--success=True--task=put_the_bowl_on_the_stove.mp4
+Success: True
+Episodes: 62, Successes: 62 (100.0%)
+
+Task: put the bowl on the stove
+Starting episode 13...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=63--success=True--task=put_the_bowl_on_the_stove.mp4
+Success: True
+Episodes: 63, Successes: 63 (100.0%)
+
+Task: put the bowl on the stove
+Starting episode 14...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=64--success=True--task=put_the_bowl_on_the_stove.mp4
+Success: True
+Episodes: 64, Successes: 64 (100.0%)
+
+Task: put the bowl on the stove
+Starting episode 15...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=65--success=True--task=put_the_bowl_on_the_stove.mp4
+Success: True
+Episodes: 65, Successes: 65 (100.0%)
+
+Task: put the bowl on the stove
+Starting episode 16...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=66--success=True--task=put_the_bowl_on_the_stove.mp4
+Success: True
+Episodes: 66, Successes: 66 (100.0%)
+
+Task: put the bowl on the stove
+Starting episode 17...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=67--success=True--task=put_the_bowl_on_the_stove.mp4
+Success: True
+Episodes: 67, Successes: 67 (100.0%)
+
+Task: put the bowl on the stove
+Starting episode 18...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=68--success=True--task=put_the_bowl_on_the_stove.mp4
+Success: True
+Episodes: 68, Successes: 68 (100.0%)
+
+Task: put the bowl on the stove
+Starting episode 19...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=69--success=True--task=put_the_bowl_on_the_stove.mp4
+Success: True
+Episodes: 69, Successes: 69 (100.0%)
+
+Task: put the bowl on the stove
+Starting episode 20...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=70--success=True--task=put_the_bowl_on_the_stove.mp4
+Success: True
+Episodes: 70, Successes: 70 (100.0%)
+
+Task: put the bowl on the stove
+Starting episode 21...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=71--success=True--task=put_the_bowl_on_the_stove.mp4
+Success: True
+Episodes: 71, Successes: 71 (100.0%)
+
+Task: put the bowl on the stove
+Starting episode 22...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=72--success=True--task=put_the_bowl_on_the_stove.mp4
+Success: True
+Episodes: 72, Successes: 72 (100.0%)
+
+Task: put the bowl on the stove
+Starting episode 23...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=73--success=True--task=put_the_bowl_on_the_stove.mp4
+Success: True
+Episodes: 73, Successes: 73 (100.0%)
+
+Task: put the bowl on the stove
+Starting episode 24...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=74--success=True--task=put_the_bowl_on_the_stove.mp4
+Success: True
+Episodes: 74, Successes: 74 (100.0%)
+
+Task: put the bowl on the stove
+Starting episode 25...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=75--success=True--task=put_the_bowl_on_the_stove.mp4
+Success: True
+Episodes: 75, Successes: 75 (100.0%)
+
+Task: put the bowl on the stove
+Starting episode 26...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=76--success=True--task=put_the_bowl_on_the_stove.mp4
+Success: True
+Episodes: 76, Successes: 76 (100.0%)
+
+Task: put the bowl on the stove
+Starting episode 27...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=77--success=True--task=put_the_bowl_on_the_stove.mp4
+Success: True
+Episodes: 77, Successes: 77 (100.0%)
+
+Task: put the bowl on the stove
+Starting episode 28...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=78--success=True--task=put_the_bowl_on_the_stove.mp4
+Success: True
+Episodes: 78, Successes: 78 (100.0%)
+
+Task: put the bowl on the stove
+Starting episode 29...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=79--success=True--task=put_the_bowl_on_the_stove.mp4
+Success: True
+Episodes: 79, Successes: 79 (100.0%)
+
+Task: put the bowl on the stove
+Starting episode 30...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=80--success=True--task=put_the_bowl_on_the_stove.mp4
+Success: True
+Episodes: 80, Successes: 80 (100.0%)
+
+Task: put the bowl on the stove
+Starting episode 31...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=81--success=True--task=put_the_bowl_on_the_stove.mp4
+Success: True
+Episodes: 81, Successes: 81 (100.0%)
+
+Task: put the bowl on the stove
+Starting episode 32...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=82--success=True--task=put_the_bowl_on_the_stove.mp4
+Success: True
+Episodes: 82, Successes: 82 (100.0%)
+
+Task: put the bowl on the stove
+Starting episode 33...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=83--success=True--task=put_the_bowl_on_the_stove.mp4
+Success: True
+Episodes: 83, Successes: 83 (100.0%)
+
+Task: put the bowl on the stove
+Starting episode 34...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=84--success=True--task=put_the_bowl_on_the_stove.mp4
+Success: True
+Episodes: 84, Successes: 84 (100.0%)
+
+Task: put the bowl on the stove
+Starting episode 35...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=85--success=True--task=put_the_bowl_on_the_stove.mp4
+Success: True
+Episodes: 85, Successes: 85 (100.0%)
+
+Task: put the bowl on the stove
+Starting episode 36...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=86--success=True--task=put_the_bowl_on_the_stove.mp4
+Success: True
+Episodes: 86, Successes: 86 (100.0%)
+
+Task: put the bowl on the stove
+Starting episode 37...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=87--success=True--task=put_the_bowl_on_the_stove.mp4
+Success: True
+Episodes: 87, Successes: 87 (100.0%)
+
+Task: put the bowl on the stove
+Starting episode 38...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=88--success=True--task=put_the_bowl_on_the_stove.mp4
+Success: True
+Episodes: 88, Successes: 88 (100.0%)
+
+Task: put the bowl on the stove
+Starting episode 39...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=89--success=True--task=put_the_bowl_on_the_stove.mp4
+Success: True
+Episodes: 89, Successes: 89 (100.0%)
+
+Task: put the bowl on the stove
+Starting episode 40...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=90--success=True--task=put_the_bowl_on_the_stove.mp4
+Success: True
+Episodes: 90, Successes: 90 (100.0%)
+
+Task: put the bowl on the stove
+Starting episode 41...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=91--success=True--task=put_the_bowl_on_the_stove.mp4
+Success: True
+Episodes: 91, Successes: 91 (100.0%)
+
+Task: put the bowl on the stove
+Starting episode 42...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=92--success=True--task=put_the_bowl_on_the_stove.mp4
+Success: True
+Episodes: 92, Successes: 92 (100.0%)
+
+Task: put the bowl on the stove
+Starting episode 43...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=93--success=True--task=put_the_bowl_on_the_stove.mp4
+Success: True
+Episodes: 93, Successes: 93 (100.0%)
+
+Task: put the bowl on the stove
+Starting episode 44...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=94--success=True--task=put_the_bowl_on_the_stove.mp4
+Success: True
+Episodes: 94, Successes: 94 (100.0%)
+
+Task: put the bowl on the stove
+Starting episode 45...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=95--success=True--task=put_the_bowl_on_the_stove.mp4
+Success: True
+Episodes: 95, Successes: 95 (100.0%)
+
+Task: put the bowl on the stove
+Starting episode 46...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=96--success=True--task=put_the_bowl_on_the_stove.mp4
+Success: True
+Episodes: 96, Successes: 96 (100.0%)
+
+Task: put the bowl on the stove
+Starting episode 47...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=97--success=True--task=put_the_bowl_on_the_stove.mp4
+Success: True
+Episodes: 97, Successes: 97 (100.0%)
+
+Task: put the bowl on the stove
+Starting episode 48...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=98--success=True--task=put_the_bowl_on_the_stove.mp4
+Success: True
+Episodes: 98, Successes: 98 (100.0%)
+
+Task: put the bowl on the stove
+Starting episode 49...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=99--success=True--task=put_the_bowl_on_the_stove.mp4
+Success: True
+Episodes: 99, Successes: 99 (100.0%)
+
+Task: put the bowl on the stove
+Starting episode 50...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=100--success=True--task=put_the_bowl_on_the_stove.mp4
+Success: True
+Episodes: 100, Successes: 100 (100.0%)
+Task 1 success rate: 100.00%
+
+Task: put the wine bottle on top of the cabinet
+Starting episode 1...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=101--success=True--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 101, Successes: 101 (100.0%)
+
+Task: put the wine bottle on top of the cabinet
+Starting episode 2...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=102--success=True--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 102, Successes: 102 (100.0%)
+
+Task: put the wine bottle on top of the cabinet
+Starting episode 3...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=103--success=True--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 103, Successes: 103 (100.0%)
+
+Task: put the wine bottle on top of the cabinet
+Starting episode 4...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=104--success=True--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 104, Successes: 104 (100.0%)
+
+Task: put the wine bottle on top of the cabinet
+Starting episode 5...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=105--success=True--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 105, Successes: 105 (100.0%)
+
+Task: put the wine bottle on top of the cabinet
+Starting episode 6...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=106--success=False--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4
+Success: False
+Episodes: 106, Successes: 105 (99.1%)
+
+Task: put the wine bottle on top of the cabinet
+Starting episode 7...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=107--success=True--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 107, Successes: 106 (99.1%)
+
+Task: put the wine bottle on top of the cabinet
+Starting episode 8...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=108--success=True--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 108, Successes: 107 (99.1%)
+
+Task: put the wine bottle on top of the cabinet
+Starting episode 9...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=109--success=True--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 109, Successes: 108 (99.1%)
+
+Task: put the wine bottle on top of the cabinet
+Starting episode 10...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=110--success=True--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 110, Successes: 109 (99.1%)
+
+Task: put the wine bottle on top of the cabinet
+Starting episode 11...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=111--success=True--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 111, Successes: 110 (99.1%)
+
+Task: put the wine bottle on top of the cabinet
+Starting episode 12...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=112--success=True--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 112, Successes: 111 (99.1%)
+
+Task: put the wine bottle on top of the cabinet
+Starting episode 13...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=113--success=True--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 113, Successes: 112 (99.1%)
+
+Task: put the wine bottle on top of the cabinet
+Starting episode 14...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=114--success=True--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 114, Successes: 113 (99.1%)
+
+Task: put the wine bottle on top of the cabinet
+Starting episode 15...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=115--success=True--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 115, Successes: 114 (99.1%)
+
+Task: put the wine bottle on top of the cabinet
+Starting episode 16...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=116--success=True--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 116, Successes: 115 (99.1%)
+
+Task: put the wine bottle on top of the cabinet
+Starting episode 17...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=117--success=True--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 117, Successes: 116 (99.1%)
+
+Task: put the wine bottle on top of the cabinet
+Starting episode 18...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=118--success=True--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 118, Successes: 117 (99.2%)
+
+Task: put the wine bottle on top of the cabinet
+Starting episode 19...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=119--success=True--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 119, Successes: 118 (99.2%)
+
+Task: put the wine bottle on top of the cabinet
+Starting episode 20...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=120--success=True--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 120, Successes: 119 (99.2%)
+
+Task: put the wine bottle on top of the cabinet
+Starting episode 21...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=121--success=False--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4
+Success: False
+Episodes: 121, Successes: 119 (98.3%)
+
+Task: put the wine bottle on top of the cabinet
+Starting episode 22...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=122--success=True--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 122, Successes: 120 (98.4%)
+
+Task: put the wine bottle on top of the cabinet
+Starting episode 23...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=123--success=True--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 123, Successes: 121 (98.4%)
+
+Task: put the wine bottle on top of the cabinet
+Starting episode 24...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=124--success=True--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 124, Successes: 122 (98.4%)
+
+Task: put the wine bottle on top of the cabinet
+Starting episode 25...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=125--success=True--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 125, Successes: 123 (98.4%)
+
+Task: put the wine bottle on top of the cabinet
+Starting episode 26...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=126--success=False--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4
+Success: False
+Episodes: 126, Successes: 123 (97.6%)
+
+Task: put the wine bottle on top of the cabinet
+Starting episode 27...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=127--success=True--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 127, Successes: 124 (97.6%)
+
+Task: put the wine bottle on top of the cabinet
+Starting episode 28...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=128--success=True--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 128, Successes: 125 (97.7%)
+
+Task: put the wine bottle on top of the cabinet
+Starting episode 29...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=129--success=True--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 129, Successes: 126 (97.7%)
+
+Task: put the wine bottle on top of the cabinet
+Starting episode 30...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=130--success=True--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 130, Successes: 127 (97.7%)
+
+Task: put the wine bottle on top of the cabinet
+Starting episode 31...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=131--success=True--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 131, Successes: 128 (97.7%)
+
+Task: put the wine bottle on top of the cabinet
+Starting episode 32...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=132--success=False--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4
+Success: False
+Episodes: 132, Successes: 128 (97.0%)
+
+Task: put the wine bottle on top of the cabinet
+Starting episode 33...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=133--success=True--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 133, Successes: 129 (97.0%)
+
+Task: put the wine bottle on top of the cabinet
+Starting episode 34...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=134--success=True--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 134, Successes: 130 (97.0%)
+
+Task: put the wine bottle on top of the cabinet
+Starting episode 35...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=135--success=True--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 135, Successes: 131 (97.0%)
+
+Task: put the wine bottle on top of the cabinet
+Starting episode 36...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=136--success=True--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 136, Successes: 132 (97.1%)
+
+Task: put the wine bottle on top of the cabinet
+Starting episode 37...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=137--success=True--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 137, Successes: 133 (97.1%)
+
+Task: put the wine bottle on top of the cabinet
+Starting episode 38...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=138--success=True--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 138, Successes: 134 (97.1%)
+
+Task: put the wine bottle on top of the cabinet
+Starting episode 39...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=139--success=False--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4
+Success: False
+Episodes: 139, Successes: 134 (96.4%)
+
+Task: put the wine bottle on top of the cabinet
+Starting episode 40...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=140--success=True--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 140, Successes: 135 (96.4%)
+
+Task: put the wine bottle on top of the cabinet
+Starting episode 41...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=141--success=True--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 141, Successes: 136 (96.5%)
+
+Task: put the wine bottle on top of the cabinet
+Starting episode 42...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=142--success=True--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 142, Successes: 137 (96.5%)
+
+Task: put the wine bottle on top of the cabinet
+Starting episode 43...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=143--success=True--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 143, Successes: 138 (96.5%)
+
+Task: put the wine bottle on top of the cabinet
+Starting episode 44...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=144--success=True--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 144, Successes: 139 (96.5%)
+
+Task: put the wine bottle on top of the cabinet
+Starting episode 45...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=145--success=True--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 145, Successes: 140 (96.6%)
+
+Task: put the wine bottle on top of the cabinet
+Starting episode 46...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=146--success=True--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 146, Successes: 141 (96.6%)
+
+Task: put the wine bottle on top of the cabinet
+Starting episode 47...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=147--success=True--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 147, Successes: 142 (96.6%)
+
+Task: put the wine bottle on top of the cabinet
+Starting episode 48...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=148--success=True--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 148, Successes: 143 (96.6%)
+
+Task: put the wine bottle on top of the cabinet
+Starting episode 49...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=149--success=True--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 149, Successes: 144 (96.6%)
+
+Task: put the wine bottle on top of the cabinet
+Starting episode 50...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=150--success=True--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 150, Successes: 145 (96.7%)
+Task 2 success rate: 90.00%
+
+Task: open the top drawer and put the bowl inside
+Starting episode 1...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=151--success=True--task=open_the_top_drawer_and_put_the_bowl_inside.mp4
+Success: True
+Episodes: 151, Successes: 146 (96.7%)
+
+Task: open the top drawer and put the bowl inside
+Starting episode 2...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=152--success=True--task=open_the_top_drawer_and_put_the_bowl_inside.mp4
+Success: True
+Episodes: 152, Successes: 147 (96.7%)
+
+Task: open the top drawer and put the bowl inside
+Starting episode 3...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=153--success=True--task=open_the_top_drawer_and_put_the_bowl_inside.mp4
+Success: True
+Episodes: 153, Successes: 148 (96.7%)
+
+Task: open the top drawer and put the bowl inside
+Starting episode 4...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=154--success=True--task=open_the_top_drawer_and_put_the_bowl_inside.mp4
+Success: True
+Episodes: 154, Successes: 149 (96.8%)
+
+Task: open the top drawer and put the bowl inside
+Starting episode 5...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=155--success=True--task=open_the_top_drawer_and_put_the_bowl_inside.mp4
+Success: True
+Episodes: 155, Successes: 150 (96.8%)
+
+Task: open the top drawer and put the bowl inside
+Starting episode 6...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=156--success=False--task=open_the_top_drawer_and_put_the_bowl_inside.mp4
+Success: False
+Episodes: 156, Successes: 150 (96.2%)
+
+Task: open the top drawer and put the bowl inside
+Starting episode 7...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=157--success=True--task=open_the_top_drawer_and_put_the_bowl_inside.mp4
+Success: True
+Episodes: 157, Successes: 151 (96.2%)
+
+Task: open the top drawer and put the bowl inside
+Starting episode 8...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=158--success=True--task=open_the_top_drawer_and_put_the_bowl_inside.mp4
+Success: True
+Episodes: 158, Successes: 152 (96.2%)
+
+Task: open the top drawer and put the bowl inside
+Starting episode 9...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=159--success=True--task=open_the_top_drawer_and_put_the_bowl_inside.mp4
+Success: True
+Episodes: 159, Successes: 153 (96.2%)
+
+Task: open the top drawer and put the bowl inside
+Starting episode 10...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=160--success=True--task=open_the_top_drawer_and_put_the_bowl_inside.mp4
+Success: True
+Episodes: 160, Successes: 154 (96.2%)
+
+Task: open the top drawer and put the bowl inside
+Starting episode 11...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=161--success=True--task=open_the_top_drawer_and_put_the_bowl_inside.mp4
+Success: True
+Episodes: 161, Successes: 155 (96.3%)
+
+Task: open the top drawer and put the bowl inside
+Starting episode 12...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=162--success=True--task=open_the_top_drawer_and_put_the_bowl_inside.mp4
+Success: True
+Episodes: 162, Successes: 156 (96.3%)
+
+Task: open the top drawer and put the bowl inside
+Starting episode 13...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=163--success=True--task=open_the_top_drawer_and_put_the_bowl_inside.mp4
+Success: True
+Episodes: 163, Successes: 157 (96.3%)
+
+Task: open the top drawer and put the bowl inside
+Starting episode 14...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=164--success=True--task=open_the_top_drawer_and_put_the_bowl_inside.mp4
+Success: True
+Episodes: 164, Successes: 158 (96.3%)
+
+Task: open the top drawer and put the bowl inside
+Starting episode 15...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=165--success=True--task=open_the_top_drawer_and_put_the_bowl_inside.mp4
+Success: True
+Episodes: 165, Successes: 159 (96.4%)
+
+Task: open the top drawer and put the bowl inside
+Starting episode 16...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=166--success=True--task=open_the_top_drawer_and_put_the_bowl_inside.mp4
+Success: True
+Episodes: 166, Successes: 160 (96.4%)
+
+Task: open the top drawer and put the bowl inside
+Starting episode 17...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=167--success=False--task=open_the_top_drawer_and_put_the_bowl_inside.mp4
+Success: False
+Episodes: 167, Successes: 160 (95.8%)
+
+Task: open the top drawer and put the bowl inside
+Starting episode 18...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=168--success=True--task=open_the_top_drawer_and_put_the_bowl_inside.mp4
+Success: True
+Episodes: 168, Successes: 161 (95.8%)
+
+Task: open the top drawer and put the bowl inside
+Starting episode 19...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=169--success=True--task=open_the_top_drawer_and_put_the_bowl_inside.mp4
+Success: True
+Episodes: 169, Successes: 162 (95.9%)
+
+Task: open the top drawer and put the bowl inside
+Starting episode 20...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=170--success=False--task=open_the_top_drawer_and_put_the_bowl_inside.mp4
+Success: False
+Episodes: 170, Successes: 162 (95.3%)
+
+Task: open the top drawer and put the bowl inside
+Starting episode 21...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=171--success=False--task=open_the_top_drawer_and_put_the_bowl_inside.mp4
+Success: False
+Episodes: 171, Successes: 162 (94.7%)
+
+Task: open the top drawer and put the bowl inside
+Starting episode 22...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=172--success=True--task=open_the_top_drawer_and_put_the_bowl_inside.mp4
+Success: True
+Episodes: 172, Successes: 163 (94.8%)
+
+Task: open the top drawer and put the bowl inside
+Starting episode 23...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=173--success=True--task=open_the_top_drawer_and_put_the_bowl_inside.mp4
+Success: True
+Episodes: 173, Successes: 164 (94.8%)
+
+Task: open the top drawer and put the bowl inside
+Starting episode 24...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=174--success=True--task=open_the_top_drawer_and_put_the_bowl_inside.mp4
+Success: True
+Episodes: 174, Successes: 165 (94.8%)
+
+Task: open the top drawer and put the bowl inside
+Starting episode 25...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=175--success=True--task=open_the_top_drawer_and_put_the_bowl_inside.mp4
+Success: True
+Episodes: 175, Successes: 166 (94.9%)
+
+Task: open the top drawer and put the bowl inside
+Starting episode 26...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=176--success=True--task=open_the_top_drawer_and_put_the_bowl_inside.mp4
+Success: True
+Episodes: 176, Successes: 167 (94.9%)
+
+Task: open the top drawer and put the bowl inside
+Starting episode 27...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=177--success=True--task=open_the_top_drawer_and_put_the_bowl_inside.mp4
+Success: True
+Episodes: 177, Successes: 168 (94.9%)
+
+Task: open the top drawer and put the bowl inside
+Starting episode 28...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=178--success=True--task=open_the_top_drawer_and_put_the_bowl_inside.mp4
+Success: True
+Episodes: 178, Successes: 169 (94.9%)
+
+Task: open the top drawer and put the bowl inside
+Starting episode 29...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=179--success=True--task=open_the_top_drawer_and_put_the_bowl_inside.mp4
+Success: True
+Episodes: 179, Successes: 170 (95.0%)
+
+Task: open the top drawer and put the bowl inside
+Starting episode 30...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=180--success=True--task=open_the_top_drawer_and_put_the_bowl_inside.mp4
+Success: True
+Episodes: 180, Successes: 171 (95.0%)
+
+Task: open the top drawer and put the bowl inside
+Starting episode 31...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=181--success=True--task=open_the_top_drawer_and_put_the_bowl_inside.mp4
+Success: True
+Episodes: 181, Successes: 172 (95.0%)
+
+Task: open the top drawer and put the bowl inside
+Starting episode 32...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=182--success=True--task=open_the_top_drawer_and_put_the_bowl_inside.mp4
+Success: True
+Episodes: 182, Successes: 173 (95.1%)
+
+Task: open the top drawer and put the bowl inside
+Starting episode 33...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=183--success=True--task=open_the_top_drawer_and_put_the_bowl_inside.mp4
+Success: True
+Episodes: 183, Successes: 174 (95.1%)
+
+Task: open the top drawer and put the bowl inside
+Starting episode 34...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=184--success=True--task=open_the_top_drawer_and_put_the_bowl_inside.mp4
+Success: True
+Episodes: 184, Successes: 175 (95.1%)
+
+Task: open the top drawer and put the bowl inside
+Starting episode 35...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=185--success=True--task=open_the_top_drawer_and_put_the_bowl_inside.mp4
+Success: True
+Episodes: 185, Successes: 176 (95.1%)
+
+Task: open the top drawer and put the bowl inside
+Starting episode 36...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=186--success=False--task=open_the_top_drawer_and_put_the_bowl_inside.mp4
+Success: False
+Episodes: 186, Successes: 176 (94.6%)
+
+Task: open the top drawer and put the bowl inside
+Starting episode 37...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=187--success=True--task=open_the_top_drawer_and_put_the_bowl_inside.mp4
+Success: True
+Episodes: 187, Successes: 177 (94.7%)
+
+Task: open the top drawer and put the bowl inside
+Starting episode 38...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=188--success=True--task=open_the_top_drawer_and_put_the_bowl_inside.mp4
+Success: True
+Episodes: 188, Successes: 178 (94.7%)
+
+Task: open the top drawer and put the bowl inside
+Starting episode 39...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=189--success=True--task=open_the_top_drawer_and_put_the_bowl_inside.mp4
+Success: True
+Episodes: 189, Successes: 179 (94.7%)
+
+Task: open the top drawer and put the bowl inside
+Starting episode 40...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=190--success=True--task=open_the_top_drawer_and_put_the_bowl_inside.mp4
+Success: True
+Episodes: 190, Successes: 180 (94.7%)
+
+Task: open the top drawer and put the bowl inside
+Starting episode 41...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=191--success=True--task=open_the_top_drawer_and_put_the_bowl_inside.mp4
+Success: True
+Episodes: 191, Successes: 181 (94.8%)
+
+Task: open the top drawer and put the bowl inside
+Starting episode 42...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=192--success=True--task=open_the_top_drawer_and_put_the_bowl_inside.mp4
+Success: True
+Episodes: 192, Successes: 182 (94.8%)
+
+Task: open the top drawer and put the bowl inside
+Starting episode 43...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=193--success=True--task=open_the_top_drawer_and_put_the_bowl_inside.mp4
+Success: True
+Episodes: 193, Successes: 183 (94.8%)
+
+Task: open the top drawer and put the bowl inside
+Starting episode 44...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=194--success=True--task=open_the_top_drawer_and_put_the_bowl_inside.mp4
+Success: True
+Episodes: 194, Successes: 184 (94.8%)
+
+Task: open the top drawer and put the bowl inside
+Starting episode 45...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=195--success=True--task=open_the_top_drawer_and_put_the_bowl_inside.mp4
+Success: True
+Episodes: 195, Successes: 185 (94.9%)
+
+Task: open the top drawer and put the bowl inside
+Starting episode 46...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=196--success=False--task=open_the_top_drawer_and_put_the_bowl_inside.mp4
+Success: False
+Episodes: 196, Successes: 185 (94.4%)
+
+Task: open the top drawer and put the bowl inside
+Starting episode 47...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=197--success=True--task=open_the_top_drawer_and_put_the_bowl_inside.mp4
+Success: True
+Episodes: 197, Successes: 186 (94.4%)
+
+Task: open the top drawer and put the bowl inside
+Starting episode 48...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=198--success=True--task=open_the_top_drawer_and_put_the_bowl_inside.mp4
+Success: True
+Episodes: 198, Successes: 187 (94.4%)
+
+Task: open the top drawer and put the bowl inside
+Starting episode 49...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=199--success=True--task=open_the_top_drawer_and_put_the_bowl_inside.mp4
+Success: True
+Episodes: 199, Successes: 188 (94.5%)
+
+Task: open the top drawer and put the bowl inside
+Starting episode 50...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=200--success=True--task=open_the_top_drawer_and_put_the_bowl_inside.mp4
+Success: True
+Episodes: 200, Successes: 189 (94.5%)
+Task 3 success rate: 88.00%
+
+Task: put the bowl on top of the cabinet
+Starting episode 1...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=201--success=True--task=put_the_bowl_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 201, Successes: 190 (94.5%)
+
+Task: put the bowl on top of the cabinet
+Starting episode 2...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=202--success=True--task=put_the_bowl_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 202, Successes: 191 (94.6%)
+
+Task: put the bowl on top of the cabinet
+Starting episode 3...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=203--success=True--task=put_the_bowl_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 203, Successes: 192 (94.6%)
+
+Task: put the bowl on top of the cabinet
+Starting episode 4...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=204--success=True--task=put_the_bowl_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 204, Successes: 193 (94.6%)
+
+Task: put the bowl on top of the cabinet
+Starting episode 5...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=205--success=True--task=put_the_bowl_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 205, Successes: 194 (94.6%)
+
+Task: put the bowl on top of the cabinet
+Starting episode 6...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=206--success=True--task=put_the_bowl_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 206, Successes: 195 (94.7%)
+
+Task: put the bowl on top of the cabinet
+Starting episode 7...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=207--success=True--task=put_the_bowl_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 207, Successes: 196 (94.7%)
+
+Task: put the bowl on top of the cabinet
+Starting episode 8...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=208--success=True--task=put_the_bowl_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 208, Successes: 197 (94.7%)
+
+Task: put the bowl on top of the cabinet
+Starting episode 9...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=209--success=True--task=put_the_bowl_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 209, Successes: 198 (94.7%)
+
+Task: put the bowl on top of the cabinet
+Starting episode 10...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=210--success=True--task=put_the_bowl_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 210, Successes: 199 (94.8%)
+
+Task: put the bowl on top of the cabinet
+Starting episode 11...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=211--success=True--task=put_the_bowl_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 211, Successes: 200 (94.8%)
+
+Task: put the bowl on top of the cabinet
+Starting episode 12...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=212--success=True--task=put_the_bowl_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 212, Successes: 201 (94.8%)
+
+Task: put the bowl on top of the cabinet
+Starting episode 13...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=213--success=True--task=put_the_bowl_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 213, Successes: 202 (94.8%)
+
+Task: put the bowl on top of the cabinet
+Starting episode 14...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=214--success=True--task=put_the_bowl_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 214, Successes: 203 (94.9%)
+
+Task: put the bowl on top of the cabinet
+Starting episode 15...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=215--success=True--task=put_the_bowl_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 215, Successes: 204 (94.9%)
+
+Task: put the bowl on top of the cabinet
+Starting episode 16...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=216--success=True--task=put_the_bowl_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 216, Successes: 205 (94.9%)
+
+Task: put the bowl on top of the cabinet
+Starting episode 17...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=217--success=True--task=put_the_bowl_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 217, Successes: 206 (94.9%)
+
+Task: put the bowl on top of the cabinet
+Starting episode 18...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=218--success=True--task=put_the_bowl_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 218, Successes: 207 (95.0%)
+
+Task: put the bowl on top of the cabinet
+Starting episode 19...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=219--success=True--task=put_the_bowl_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 219, Successes: 208 (95.0%)
+
+Task: put the bowl on top of the cabinet
+Starting episode 20...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=220--success=True--task=put_the_bowl_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 220, Successes: 209 (95.0%)
+
+Task: put the bowl on top of the cabinet
+Starting episode 21...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=221--success=True--task=put_the_bowl_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 221, Successes: 210 (95.0%)
+
+Task: put the bowl on top of the cabinet
+Starting episode 22...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=222--success=True--task=put_the_bowl_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 222, Successes: 211 (95.0%)
+
+Task: put the bowl on top of the cabinet
+Starting episode 23...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=223--success=True--task=put_the_bowl_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 223, Successes: 212 (95.1%)
+
+Task: put the bowl on top of the cabinet
+Starting episode 24...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=224--success=True--task=put_the_bowl_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 224, Successes: 213 (95.1%)
+
+Task: put the bowl on top of the cabinet
+Starting episode 25...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=225--success=True--task=put_the_bowl_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 225, Successes: 214 (95.1%)
+
+Task: put the bowl on top of the cabinet
+Starting episode 26...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=226--success=True--task=put_the_bowl_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 226, Successes: 215 (95.1%)
+
+Task: put the bowl on top of the cabinet
+Starting episode 27...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=227--success=True--task=put_the_bowl_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 227, Successes: 216 (95.2%)
+
+Task: put the bowl on top of the cabinet
+Starting episode 28...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=228--success=True--task=put_the_bowl_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 228, Successes: 217 (95.2%)
+
+Task: put the bowl on top of the cabinet
+Starting episode 29...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=229--success=True--task=put_the_bowl_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 229, Successes: 218 (95.2%)
+
+Task: put the bowl on top of the cabinet
+Starting episode 30...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=230--success=True--task=put_the_bowl_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 230, Successes: 219 (95.2%)
+
+Task: put the bowl on top of the cabinet
+Starting episode 31...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=231--success=True--task=put_the_bowl_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 231, Successes: 220 (95.2%)
+
+Task: put the bowl on top of the cabinet
+Starting episode 32...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=232--success=True--task=put_the_bowl_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 232, Successes: 221 (95.3%)
+
+Task: put the bowl on top of the cabinet
+Starting episode 33...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=233--success=True--task=put_the_bowl_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 233, Successes: 222 (95.3%)
+
+Task: put the bowl on top of the cabinet
+Starting episode 34...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=234--success=True--task=put_the_bowl_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 234, Successes: 223 (95.3%)
+
+Task: put the bowl on top of the cabinet
+Starting episode 35...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=235--success=True--task=put_the_bowl_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 235, Successes: 224 (95.3%)
+
+Task: put the bowl on top of the cabinet
+Starting episode 36...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=236--success=True--task=put_the_bowl_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 236, Successes: 225 (95.3%)
+
+Task: put the bowl on top of the cabinet
+Starting episode 37...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=237--success=True--task=put_the_bowl_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 237, Successes: 226 (95.4%)
+
+Task: put the bowl on top of the cabinet
+Starting episode 38...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=238--success=True--task=put_the_bowl_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 238, Successes: 227 (95.4%)
+
+Task: put the bowl on top of the cabinet
+Starting episode 39...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=239--success=True--task=put_the_bowl_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 239, Successes: 228 (95.4%)
+
+Task: put the bowl on top of the cabinet
+Starting episode 40...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=240--success=True--task=put_the_bowl_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 240, Successes: 229 (95.4%)
+
+Task: put the bowl on top of the cabinet
+Starting episode 41...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=241--success=True--task=put_the_bowl_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 241, Successes: 230 (95.4%)
+
+Task: put the bowl on top of the cabinet
+Starting episode 42...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=242--success=True--task=put_the_bowl_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 242, Successes: 231 (95.5%)
+
+Task: put the bowl on top of the cabinet
+Starting episode 43...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=243--success=True--task=put_the_bowl_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 243, Successes: 232 (95.5%)
+
+Task: put the bowl on top of the cabinet
+Starting episode 44...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=244--success=True--task=put_the_bowl_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 244, Successes: 233 (95.5%)
+
+Task: put the bowl on top of the cabinet
+Starting episode 45...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=245--success=True--task=put_the_bowl_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 245, Successes: 234 (95.5%)
+
+Task: put the bowl on top of the cabinet
+Starting episode 46...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=246--success=True--task=put_the_bowl_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 246, Successes: 235 (95.5%)
+
+Task: put the bowl on top of the cabinet
+Starting episode 47...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=247--success=True--task=put_the_bowl_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 247, Successes: 236 (95.5%)
+
+Task: put the bowl on top of the cabinet
+Starting episode 48...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=248--success=True--task=put_the_bowl_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 248, Successes: 237 (95.6%)
+
+Task: put the bowl on top of the cabinet
+Starting episode 49...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=249--success=True--task=put_the_bowl_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 249, Successes: 238 (95.6%)
+
+Task: put the bowl on top of the cabinet
+Starting episode 50...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=250--success=True--task=put_the_bowl_on_top_of_the_cabinet.mp4
+Success: True
+Episodes: 250, Successes: 239 (95.6%)
+Task 4 success rate: 100.00%
+
+Task: push the plate to the front of the stove
+Starting episode 1...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=251--success=True--task=push_the_plate_to_the_front_of_the_stove.mp4
+Success: True
+Episodes: 251, Successes: 240 (95.6%)
+
+Task: push the plate to the front of the stove
+Starting episode 2...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=252--success=True--task=push_the_plate_to_the_front_of_the_stove.mp4
+Success: True
+Episodes: 252, Successes: 241 (95.6%)
+
+Task: push the plate to the front of the stove
+Starting episode 3...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=253--success=True--task=push_the_plate_to_the_front_of_the_stove.mp4
+Success: True
+Episodes: 253, Successes: 242 (95.7%)
+
+Task: push the plate to the front of the stove
+Starting episode 4...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=254--success=True--task=push_the_plate_to_the_front_of_the_stove.mp4
+Success: True
+Episodes: 254, Successes: 243 (95.7%)
+
+Task: push the plate to the front of the stove
+Starting episode 5...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=255--success=True--task=push_the_plate_to_the_front_of_the_stove.mp4
+Success: True
+Episodes: 255, Successes: 244 (95.7%)
+
+Task: push the plate to the front of the stove
+Starting episode 6...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=256--success=True--task=push_the_plate_to_the_front_of_the_stove.mp4
+Success: True
+Episodes: 256, Successes: 245 (95.7%)
+
+Task: push the plate to the front of the stove
+Starting episode 7...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=257--success=True--task=push_the_plate_to_the_front_of_the_stove.mp4
+Success: True
+Episodes: 257, Successes: 246 (95.7%)
+
+Task: push the plate to the front of the stove
+Starting episode 8...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=258--success=True--task=push_the_plate_to_the_front_of_the_stove.mp4
+Success: True
+Episodes: 258, Successes: 247 (95.7%)
+
+Task: push the plate to the front of the stove
+Starting episode 9...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=259--success=True--task=push_the_plate_to_the_front_of_the_stove.mp4
+Success: True
+Episodes: 259, Successes: 248 (95.8%)
+
+Task: push the plate to the front of the stove
+Starting episode 10...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=260--success=True--task=push_the_plate_to_the_front_of_the_stove.mp4
+Success: True
+Episodes: 260, Successes: 249 (95.8%)
+
+Task: push the plate to the front of the stove
+Starting episode 11...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=261--success=True--task=push_the_plate_to_the_front_of_the_stove.mp4
+Success: True
+Episodes: 261, Successes: 250 (95.8%)
+
+Task: push the plate to the front of the stove
+Starting episode 12...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=262--success=True--task=push_the_plate_to_the_front_of_the_stove.mp4
+Success: True
+Episodes: 262, Successes: 251 (95.8%)
+
+Task: push the plate to the front of the stove
+Starting episode 13...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=263--success=True--task=push_the_plate_to_the_front_of_the_stove.mp4
+Success: True
+Episodes: 263, Successes: 252 (95.8%)
+
+Task: push the plate to the front of the stove
+Starting episode 14...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=264--success=True--task=push_the_plate_to_the_front_of_the_stove.mp4
+Success: True
+Episodes: 264, Successes: 253 (95.8%)
+
+Task: push the plate to the front of the stove
+Starting episode 15...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=265--success=True--task=push_the_plate_to_the_front_of_the_stove.mp4
+Success: True
+Episodes: 265, Successes: 254 (95.8%)
+
+Task: push the plate to the front of the stove
+Starting episode 16...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=266--success=True--task=push_the_plate_to_the_front_of_the_stove.mp4
+Success: True
+Episodes: 266, Successes: 255 (95.9%)
+
+Task: push the plate to the front of the stove
+Starting episode 17...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=267--success=True--task=push_the_plate_to_the_front_of_the_stove.mp4
+Success: True
+Episodes: 267, Successes: 256 (95.9%)
+
+Task: push the plate to the front of the stove
+Starting episode 18...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=268--success=True--task=push_the_plate_to_the_front_of_the_stove.mp4
+Success: True
+Episodes: 268, Successes: 257 (95.9%)
+
+Task: push the plate to the front of the stove
+Starting episode 19...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=269--success=True--task=push_the_plate_to_the_front_of_the_stove.mp4
+Success: True
+Episodes: 269, Successes: 258 (95.9%)
+
+Task: push the plate to the front of the stove
+Starting episode 20...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=270--success=True--task=push_the_plate_to_the_front_of_the_stove.mp4
+Success: True
+Episodes: 270, Successes: 259 (95.9%)
+
+Task: push the plate to the front of the stove
+Starting episode 21...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=271--success=True--task=push_the_plate_to_the_front_of_the_stove.mp4
+Success: True
+Episodes: 271, Successes: 260 (95.9%)
+
+Task: push the plate to the front of the stove
+Starting episode 22...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=272--success=True--task=push_the_plate_to_the_front_of_the_stove.mp4
+Success: True
+Episodes: 272, Successes: 261 (96.0%)
+
+Task: push the plate to the front of the stove
+Starting episode 23...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=273--success=True--task=push_the_plate_to_the_front_of_the_stove.mp4
+Success: True
+Episodes: 273, Successes: 262 (96.0%)
+
+Task: push the plate to the front of the stove
+Starting episode 24...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=274--success=True--task=push_the_plate_to_the_front_of_the_stove.mp4
+Success: True
+Episodes: 274, Successes: 263 (96.0%)
+
+Task: push the plate to the front of the stove
+Starting episode 25...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=275--success=True--task=push_the_plate_to_the_front_of_the_stove.mp4
+Success: True
+Episodes: 275, Successes: 264 (96.0%)
+
+Task: push the plate to the front of the stove
+Starting episode 26...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=276--success=True--task=push_the_plate_to_the_front_of_the_stove.mp4
+Success: True
+Episodes: 276, Successes: 265 (96.0%)
+
+Task: push the plate to the front of the stove
+Starting episode 27...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=277--success=True--task=push_the_plate_to_the_front_of_the_stove.mp4
+Success: True
+Episodes: 277, Successes: 266 (96.0%)
+
+Task: push the plate to the front of the stove
+Starting episode 28...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=278--success=True--task=push_the_plate_to_the_front_of_the_stove.mp4
+Success: True
+Episodes: 278, Successes: 267 (96.0%)
+
+Task: push the plate to the front of the stove
+Starting episode 29...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=279--success=True--task=push_the_plate_to_the_front_of_the_stove.mp4
+Success: True
+Episodes: 279, Successes: 268 (96.1%)
+
+Task: push the plate to the front of the stove
+Starting episode 30...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=280--success=True--task=push_the_plate_to_the_front_of_the_stove.mp4
+Success: True
+Episodes: 280, Successes: 269 (96.1%)
+
+Task: push the plate to the front of the stove
+Starting episode 31...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=281--success=True--task=push_the_plate_to_the_front_of_the_stove.mp4
+Success: True
+Episodes: 281, Successes: 270 (96.1%)
+
+Task: push the plate to the front of the stove
+Starting episode 32...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=282--success=True--task=push_the_plate_to_the_front_of_the_stove.mp4
+Success: True
+Episodes: 282, Successes: 271 (96.1%)
+
+Task: push the plate to the front of the stove
+Starting episode 33...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=283--success=True--task=push_the_plate_to_the_front_of_the_stove.mp4
+Success: True
+Episodes: 283, Successes: 272 (96.1%)
+
+Task: push the plate to the front of the stove
+Starting episode 34...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=284--success=True--task=push_the_plate_to_the_front_of_the_stove.mp4
+Success: True
+Episodes: 284, Successes: 273 (96.1%)
+
+Task: push the plate to the front of the stove
+Starting episode 35...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=285--success=True--task=push_the_plate_to_the_front_of_the_stove.mp4
+Success: True
+Episodes: 285, Successes: 274 (96.1%)
+
+Task: push the plate to the front of the stove
+Starting episode 36...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=286--success=True--task=push_the_plate_to_the_front_of_the_stove.mp4
+Success: True
+Episodes: 286, Successes: 275 (96.2%)
+
+Task: push the plate to the front of the stove
+Starting episode 37...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=287--success=True--task=push_the_plate_to_the_front_of_the_stove.mp4
+Success: True
+Episodes: 287, Successes: 276 (96.2%)
+
+Task: push the plate to the front of the stove
+Starting episode 38...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=288--success=True--task=push_the_plate_to_the_front_of_the_stove.mp4
+Success: True
+Episodes: 288, Successes: 277 (96.2%)
+
+Task: push the plate to the front of the stove
+Starting episode 39...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=289--success=True--task=push_the_plate_to_the_front_of_the_stove.mp4
+Success: True
+Episodes: 289, Successes: 278 (96.2%)
+
+Task: push the plate to the front of the stove
+Starting episode 40...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=290--success=True--task=push_the_plate_to_the_front_of_the_stove.mp4
+Success: True
+Episodes: 290, Successes: 279 (96.2%)
+
+Task: push the plate to the front of the stove
+Starting episode 41...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=291--success=True--task=push_the_plate_to_the_front_of_the_stove.mp4
+Success: True
+Episodes: 291, Successes: 280 (96.2%)
+
+Task: push the plate to the front of the stove
+Starting episode 42...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=292--success=True--task=push_the_plate_to_the_front_of_the_stove.mp4
+Success: True
+Episodes: 292, Successes: 281 (96.2%)
+
+Task: push the plate to the front of the stove
+Starting episode 43...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=293--success=True--task=push_the_plate_to_the_front_of_the_stove.mp4
+Success: True
+Episodes: 293, Successes: 282 (96.2%)
+
+Task: push the plate to the front of the stove
+Starting episode 44...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=294--success=True--task=push_the_plate_to_the_front_of_the_stove.mp4
+Success: True
+Episodes: 294, Successes: 283 (96.3%)
+
+Task: push the plate to the front of the stove
+Starting episode 45...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=295--success=True--task=push_the_plate_to_the_front_of_the_stove.mp4
+Success: True
+Episodes: 295, Successes: 284 (96.3%)
+
+Task: push the plate to the front of the stove
+Starting episode 46...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=296--success=True--task=push_the_plate_to_the_front_of_the_stove.mp4
+Success: True
+Episodes: 296, Successes: 285 (96.3%)
+
+Task: push the plate to the front of the stove
+Starting episode 47...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=297--success=True--task=push_the_plate_to_the_front_of_the_stove.mp4
+Success: True
+Episodes: 297, Successes: 286 (96.3%)
+
+Task: push the plate to the front of the stove
+Starting episode 48...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=298--success=True--task=push_the_plate_to_the_front_of_the_stove.mp4
+Success: True
+Episodes: 298, Successes: 287 (96.3%)
+
+Task: push the plate to the front of the stove
+Starting episode 49...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=299--success=True--task=push_the_plate_to_the_front_of_the_stove.mp4
+Success: True
+Episodes: 299, Successes: 288 (96.3%)
+
+Task: push the plate to the front of the stove
+Starting episode 50...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=300--success=True--task=push_the_plate_to_the_front_of_the_stove.mp4
+Success: True
+Episodes: 300, Successes: 289 (96.3%)
+Task 5 success rate: 100.00%
+
+Task: put the cream cheese in the bowl
+Starting episode 1...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=301--success=True--task=put_the_cream_cheese_in_the_bowl.mp4
+Success: True
+Episodes: 301, Successes: 290 (96.3%)
+
+Task: put the cream cheese in the bowl
+Starting episode 2...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=302--success=True--task=put_the_cream_cheese_in_the_bowl.mp4
+Success: True
+Episodes: 302, Successes: 291 (96.4%)
+
+Task: put the cream cheese in the bowl
+Starting episode 3...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=303--success=True--task=put_the_cream_cheese_in_the_bowl.mp4
+Success: True
+Episodes: 303, Successes: 292 (96.4%)
+
+Task: put the cream cheese in the bowl
+Starting episode 4...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=304--success=True--task=put_the_cream_cheese_in_the_bowl.mp4
+Success: True
+Episodes: 304, Successes: 293 (96.4%)
+
+Task: put the cream cheese in the bowl
+Starting episode 5...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=305--success=True--task=put_the_cream_cheese_in_the_bowl.mp4
+Success: True
+Episodes: 305, Successes: 294 (96.4%)
+
+Task: put the cream cheese in the bowl
+Starting episode 6...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=306--success=True--task=put_the_cream_cheese_in_the_bowl.mp4
+Success: True
+Episodes: 306, Successes: 295 (96.4%)
+
+Task: put the cream cheese in the bowl
+Starting episode 7...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=307--success=True--task=put_the_cream_cheese_in_the_bowl.mp4
+Success: True
+Episodes: 307, Successes: 296 (96.4%)
+
+Task: put the cream cheese in the bowl
+Starting episode 8...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=308--success=True--task=put_the_cream_cheese_in_the_bowl.mp4
+Success: True
+Episodes: 308, Successes: 297 (96.4%)
+
+Task: put the cream cheese in the bowl
+Starting episode 9...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=309--success=True--task=put_the_cream_cheese_in_the_bowl.mp4
+Success: True
+Episodes: 309, Successes: 298 (96.4%)
+
+Task: put the cream cheese in the bowl
+Starting episode 10...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=310--success=True--task=put_the_cream_cheese_in_the_bowl.mp4
+Success: True
+Episodes: 310, Successes: 299 (96.5%)
+
+Task: put the cream cheese in the bowl
+Starting episode 11...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=311--success=True--task=put_the_cream_cheese_in_the_bowl.mp4
+Success: True
+Episodes: 311, Successes: 300 (96.5%)
+
+Task: put the cream cheese in the bowl
+Starting episode 12...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=312--success=True--task=put_the_cream_cheese_in_the_bowl.mp4
+Success: True
+Episodes: 312, Successes: 301 (96.5%)
+
+Task: put the cream cheese in the bowl
+Starting episode 13...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=313--success=True--task=put_the_cream_cheese_in_the_bowl.mp4
+Success: True
+Episodes: 313, Successes: 302 (96.5%)
+
+Task: put the cream cheese in the bowl
+Starting episode 14...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=314--success=True--task=put_the_cream_cheese_in_the_bowl.mp4
+Success: True
+Episodes: 314, Successes: 303 (96.5%)
+
+Task: put the cream cheese in the bowl
+Starting episode 15...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=315--success=True--task=put_the_cream_cheese_in_the_bowl.mp4
+Success: True
+Episodes: 315, Successes: 304 (96.5%)
+
+Task: put the cream cheese in the bowl
+Starting episode 16...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=316--success=True--task=put_the_cream_cheese_in_the_bowl.mp4
+Success: True
+Episodes: 316, Successes: 305 (96.5%)
+
+Task: put the cream cheese in the bowl
+Starting episode 17...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=317--success=True--task=put_the_cream_cheese_in_the_bowl.mp4
+Success: True
+Episodes: 317, Successes: 306 (96.5%)
+
+Task: put the cream cheese in the bowl
+Starting episode 18...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=318--success=True--task=put_the_cream_cheese_in_the_bowl.mp4
+Success: True
+Episodes: 318, Successes: 307 (96.5%)
+
+Task: put the cream cheese in the bowl
+Starting episode 19...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=319--success=True--task=put_the_cream_cheese_in_the_bowl.mp4
+Success: True
+Episodes: 319, Successes: 308 (96.6%)
+
+Task: put the cream cheese in the bowl
+Starting episode 20...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=320--success=True--task=put_the_cream_cheese_in_the_bowl.mp4
+Success: True
+Episodes: 320, Successes: 309 (96.6%)
+
+Task: put the cream cheese in the bowl
+Starting episode 21...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=321--success=True--task=put_the_cream_cheese_in_the_bowl.mp4
+Success: True
+Episodes: 321, Successes: 310 (96.6%)
+
+Task: put the cream cheese in the bowl
+Starting episode 22...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=322--success=True--task=put_the_cream_cheese_in_the_bowl.mp4
+Success: True
+Episodes: 322, Successes: 311 (96.6%)
+
+Task: put the cream cheese in the bowl
+Starting episode 23...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=323--success=True--task=put_the_cream_cheese_in_the_bowl.mp4
+Success: True
+Episodes: 323, Successes: 312 (96.6%)
+
+Task: put the cream cheese in the bowl
+Starting episode 24...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=324--success=True--task=put_the_cream_cheese_in_the_bowl.mp4
+Success: True
+Episodes: 324, Successes: 313 (96.6%)
+
+Task: put the cream cheese in the bowl
+Starting episode 25...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=325--success=True--task=put_the_cream_cheese_in_the_bowl.mp4
+Success: True
+Episodes: 325, Successes: 314 (96.6%)
+
+Task: put the cream cheese in the bowl
+Starting episode 26...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=326--success=True--task=put_the_cream_cheese_in_the_bowl.mp4
+Success: True
+Episodes: 326, Successes: 315 (96.6%)
+
+Task: put the cream cheese in the bowl
+Starting episode 27...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=327--success=True--task=put_the_cream_cheese_in_the_bowl.mp4
+Success: True
+Episodes: 327, Successes: 316 (96.6%)
+
+Task: put the cream cheese in the bowl
+Starting episode 28...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=328--success=True--task=put_the_cream_cheese_in_the_bowl.mp4
+Success: True
+Episodes: 328, Successes: 317 (96.6%)
+
+Task: put the cream cheese in the bowl
+Starting episode 29...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=329--success=True--task=put_the_cream_cheese_in_the_bowl.mp4
+Success: True
+Episodes: 329, Successes: 318 (96.7%)
+
+Task: put the cream cheese in the bowl
+Starting episode 30...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=330--success=True--task=put_the_cream_cheese_in_the_bowl.mp4
+Success: True
+Episodes: 330, Successes: 319 (96.7%)
+
+Task: put the cream cheese in the bowl
+Starting episode 31...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=331--success=True--task=put_the_cream_cheese_in_the_bowl.mp4
+Success: True
+Episodes: 331, Successes: 320 (96.7%)
+
+Task: put the cream cheese in the bowl
+Starting episode 32...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=332--success=True--task=put_the_cream_cheese_in_the_bowl.mp4
+Success: True
+Episodes: 332, Successes: 321 (96.7%)
+
+Task: put the cream cheese in the bowl
+Starting episode 33...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=333--success=True--task=put_the_cream_cheese_in_the_bowl.mp4
+Success: True
+Episodes: 333, Successes: 322 (96.7%)
+
+Task: put the cream cheese in the bowl
+Starting episode 34...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=334--success=True--task=put_the_cream_cheese_in_the_bowl.mp4
+Success: True
+Episodes: 334, Successes: 323 (96.7%)
+
+Task: put the cream cheese in the bowl
+Starting episode 35...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=335--success=True--task=put_the_cream_cheese_in_the_bowl.mp4
+Success: True
+Episodes: 335, Successes: 324 (96.7%)
+
+Task: put the cream cheese in the bowl
+Starting episode 36...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=336--success=True--task=put_the_cream_cheese_in_the_bowl.mp4
+Success: True
+Episodes: 336, Successes: 325 (96.7%)
+
+Task: put the cream cheese in the bowl
+Starting episode 37...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=337--success=True--task=put_the_cream_cheese_in_the_bowl.mp4
+Success: True
+Episodes: 337, Successes: 326 (96.7%)
+
+Task: put the cream cheese in the bowl
+Starting episode 38...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=338--success=True--task=put_the_cream_cheese_in_the_bowl.mp4
+Success: True
+Episodes: 338, Successes: 327 (96.7%)
+
+Task: put the cream cheese in the bowl
+Starting episode 39...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=339--success=True--task=put_the_cream_cheese_in_the_bowl.mp4
+Success: True
+Episodes: 339, Successes: 328 (96.8%)
+
+Task: put the cream cheese in the bowl
+Starting episode 40...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=340--success=True--task=put_the_cream_cheese_in_the_bowl.mp4
+Success: True
+Episodes: 340, Successes: 329 (96.8%)
+
+Task: put the cream cheese in the bowl
+Starting episode 41...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=341--success=True--task=put_the_cream_cheese_in_the_bowl.mp4
+Success: True
+Episodes: 341, Successes: 330 (96.8%)
+
+Task: put the cream cheese in the bowl
+Starting episode 42...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=342--success=True--task=put_the_cream_cheese_in_the_bowl.mp4
+Success: True
+Episodes: 342, Successes: 331 (96.8%)
+
+Task: put the cream cheese in the bowl
+Starting episode 43...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=343--success=True--task=put_the_cream_cheese_in_the_bowl.mp4
+Success: True
+Episodes: 343, Successes: 332 (96.8%)
+
+Task: put the cream cheese in the bowl
+Starting episode 44...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=344--success=True--task=put_the_cream_cheese_in_the_bowl.mp4
+Success: True
+Episodes: 344, Successes: 333 (96.8%)
+
+Task: put the cream cheese in the bowl
+Starting episode 45...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=345--success=True--task=put_the_cream_cheese_in_the_bowl.mp4
+Success: True
+Episodes: 345, Successes: 334 (96.8%)
+
+Task: put the cream cheese in the bowl
+Starting episode 46...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=346--success=True--task=put_the_cream_cheese_in_the_bowl.mp4
+Success: True
+Episodes: 346, Successes: 335 (96.8%)
+
+Task: put the cream cheese in the bowl
+Starting episode 47...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=347--success=True--task=put_the_cream_cheese_in_the_bowl.mp4
+Success: True
+Episodes: 347, Successes: 336 (96.8%)
+
+Task: put the cream cheese in the bowl
+Starting episode 48...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=348--success=True--task=put_the_cream_cheese_in_the_bowl.mp4
+Success: True
+Episodes: 348, Successes: 337 (96.8%)
+
+Task: put the cream cheese in the bowl
+Starting episode 49...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=349--success=True--task=put_the_cream_cheese_in_the_bowl.mp4
+Success: True
+Episodes: 349, Successes: 338 (96.8%)
+
+Task: put the cream cheese in the bowl
+Starting episode 50...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=350--success=True--task=put_the_cream_cheese_in_the_bowl.mp4
+Success: True
+Episodes: 350, Successes: 339 (96.9%)
+Task 6 success rate: 100.00%
+
+Task: turn on the stove
+Starting episode 1...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=351--success=True--task=turn_on_the_stove.mp4
+Success: True
+Episodes: 351, Successes: 340 (96.9%)
+
+Task: turn on the stove
+Starting episode 2...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=352--success=True--task=turn_on_the_stove.mp4
+Success: True
+Episodes: 352, Successes: 341 (96.9%)
+
+Task: turn on the stove
+Starting episode 3...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=353--success=True--task=turn_on_the_stove.mp4
+Success: True
+Episodes: 353, Successes: 342 (96.9%)
+
+Task: turn on the stove
+Starting episode 4...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=354--success=True--task=turn_on_the_stove.mp4
+Success: True
+Episodes: 354, Successes: 343 (96.9%)
+
+Task: turn on the stove
+Starting episode 5...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=355--success=True--task=turn_on_the_stove.mp4
+Success: True
+Episodes: 355, Successes: 344 (96.9%)
+
+Task: turn on the stove
+Starting episode 6...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=356--success=True--task=turn_on_the_stove.mp4
+Success: True
+Episodes: 356, Successes: 345 (96.9%)
+
+Task: turn on the stove
+Starting episode 7...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=357--success=True--task=turn_on_the_stove.mp4
+Success: True
+Episodes: 357, Successes: 346 (96.9%)
+
+Task: turn on the stove
+Starting episode 8...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=358--success=True--task=turn_on_the_stove.mp4
+Success: True
+Episodes: 358, Successes: 347 (96.9%)
+
+Task: turn on the stove
+Starting episode 9...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=359--success=True--task=turn_on_the_stove.mp4
+Success: True
+Episodes: 359, Successes: 348 (96.9%)
+
+Task: turn on the stove
+Starting episode 10...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=360--success=True--task=turn_on_the_stove.mp4
+Success: True
+Episodes: 360, Successes: 349 (96.9%)
+
+Task: turn on the stove
+Starting episode 11...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=361--success=True--task=turn_on_the_stove.mp4
+Success: True
+Episodes: 361, Successes: 350 (97.0%)
+
+Task: turn on the stove
+Starting episode 12...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=362--success=True--task=turn_on_the_stove.mp4
+Success: True
+Episodes: 362, Successes: 351 (97.0%)
+
+Task: turn on the stove
+Starting episode 13...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=363--success=True--task=turn_on_the_stove.mp4
+Success: True
+Episodes: 363, Successes: 352 (97.0%)
+
+Task: turn on the stove
+Starting episode 14...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=364--success=True--task=turn_on_the_stove.mp4
+Success: True
+Episodes: 364, Successes: 353 (97.0%)
+
+Task: turn on the stove
+Starting episode 15...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=365--success=True--task=turn_on_the_stove.mp4
+Success: True
+Episodes: 365, Successes: 354 (97.0%)
+
+Task: turn on the stove
+Starting episode 16...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=366--success=True--task=turn_on_the_stove.mp4
+Success: True
+Episodes: 366, Successes: 355 (97.0%)
+
+Task: turn on the stove
+Starting episode 17...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=367--success=True--task=turn_on_the_stove.mp4
+Success: True
+Episodes: 367, Successes: 356 (97.0%)
+
+Task: turn on the stove
+Starting episode 18...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=368--success=True--task=turn_on_the_stove.mp4
+Success: True
+Episodes: 368, Successes: 357 (97.0%)
+
+Task: turn on the stove
+Starting episode 19...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=369--success=True--task=turn_on_the_stove.mp4
+Success: True
+Episodes: 369, Successes: 358 (97.0%)
+
+Task: turn on the stove
+Starting episode 20...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=370--success=True--task=turn_on_the_stove.mp4
+Success: True
+Episodes: 370, Successes: 359 (97.0%)
+
+Task: turn on the stove
+Starting episode 21...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=371--success=True--task=turn_on_the_stove.mp4
+Success: True
+Episodes: 371, Successes: 360 (97.0%)
+
+Task: turn on the stove
+Starting episode 22...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=372--success=True--task=turn_on_the_stove.mp4
+Success: True
+Episodes: 372, Successes: 361 (97.0%)
+
+Task: turn on the stove
+Starting episode 23...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=373--success=True--task=turn_on_the_stove.mp4
+Success: True
+Episodes: 373, Successes: 362 (97.1%)
+
+Task: turn on the stove
+Starting episode 24...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=374--success=True--task=turn_on_the_stove.mp4
+Success: True
+Episodes: 374, Successes: 363 (97.1%)
+
+Task: turn on the stove
+Starting episode 25...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=375--success=True--task=turn_on_the_stove.mp4
+Success: True
+Episodes: 375, Successes: 364 (97.1%)
+
+Task: turn on the stove
+Starting episode 26...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=376--success=True--task=turn_on_the_stove.mp4
+Success: True
+Episodes: 376, Successes: 365 (97.1%)
+
+Task: turn on the stove
+Starting episode 27...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=377--success=True--task=turn_on_the_stove.mp4
+Success: True
+Episodes: 377, Successes: 366 (97.1%)
+
+Task: turn on the stove
+Starting episode 28...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=378--success=True--task=turn_on_the_stove.mp4
+Success: True
+Episodes: 378, Successes: 367 (97.1%)
+
+Task: turn on the stove
+Starting episode 29...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=379--success=True--task=turn_on_the_stove.mp4
+Success: True
+Episodes: 379, Successes: 368 (97.1%)
+
+Task: turn on the stove
+Starting episode 30...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=380--success=True--task=turn_on_the_stove.mp4
+Success: True
+Episodes: 380, Successes: 369 (97.1%)
+
+Task: turn on the stove
+Starting episode 31...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=381--success=True--task=turn_on_the_stove.mp4
+Success: True
+Episodes: 381, Successes: 370 (97.1%)
+
+Task: turn on the stove
+Starting episode 32...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=382--success=True--task=turn_on_the_stove.mp4
+Success: True
+Episodes: 382, Successes: 371 (97.1%)
+
+Task: turn on the stove
+Starting episode 33...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=383--success=True--task=turn_on_the_stove.mp4
+Success: True
+Episodes: 383, Successes: 372 (97.1%)
+
+Task: turn on the stove
+Starting episode 34...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=384--success=True--task=turn_on_the_stove.mp4
+Success: True
+Episodes: 384, Successes: 373 (97.1%)
+
+Task: turn on the stove
+Starting episode 35...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=385--success=True--task=turn_on_the_stove.mp4
+Success: True
+Episodes: 385, Successes: 374 (97.1%)
+
+Task: turn on the stove
+Starting episode 36...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=386--success=True--task=turn_on_the_stove.mp4
+Success: True
+Episodes: 386, Successes: 375 (97.2%)
+
+Task: turn on the stove
+Starting episode 37...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=387--success=True--task=turn_on_the_stove.mp4
+Success: True
+Episodes: 387, Successes: 376 (97.2%)
+
+Task: turn on the stove
+Starting episode 38...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=388--success=True--task=turn_on_the_stove.mp4
+Success: True
+Episodes: 388, Successes: 377 (97.2%)
+
+Task: turn on the stove
+Starting episode 39...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=389--success=True--task=turn_on_the_stove.mp4
+Success: True
+Episodes: 389, Successes: 378 (97.2%)
+
+Task: turn on the stove
+Starting episode 40...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=390--success=True--task=turn_on_the_stove.mp4
+Success: True
+Episodes: 390, Successes: 379 (97.2%)
+
+Task: turn on the stove
+Starting episode 41...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=391--success=True--task=turn_on_the_stove.mp4
+Success: True
+Episodes: 391, Successes: 380 (97.2%)
+
+Task: turn on the stove
+Starting episode 42...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=392--success=True--task=turn_on_the_stove.mp4
+Success: True
+Episodes: 392, Successes: 381 (97.2%)
+
+Task: turn on the stove
+Starting episode 43...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=393--success=True--task=turn_on_the_stove.mp4
+Success: True
+Episodes: 393, Successes: 382 (97.2%)
+
+Task: turn on the stove
+Starting episode 44...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=394--success=True--task=turn_on_the_stove.mp4
+Success: True
+Episodes: 394, Successes: 383 (97.2%)
+
+Task: turn on the stove
+Starting episode 45...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=395--success=True--task=turn_on_the_stove.mp4
+Success: True
+Episodes: 395, Successes: 384 (97.2%)
+
+Task: turn on the stove
+Starting episode 46...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=396--success=True--task=turn_on_the_stove.mp4
+Success: True
+Episodes: 396, Successes: 385 (97.2%)
+
+Task: turn on the stove
+Starting episode 47...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=397--success=True--task=turn_on_the_stove.mp4
+Success: True
+Episodes: 397, Successes: 386 (97.2%)
+
+Task: turn on the stove
+Starting episode 48...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=398--success=True--task=turn_on_the_stove.mp4
+Success: True
+Episodes: 398, Successes: 387 (97.2%)
+
+Task: turn on the stove
+Starting episode 49...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=399--success=True--task=turn_on_the_stove.mp4
+Success: True
+Episodes: 399, Successes: 388 (97.2%)
+
+Task: turn on the stove
+Starting episode 50...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=400--success=True--task=turn_on_the_stove.mp4
+Success: True
+Episodes: 400, Successes: 389 (97.2%)
+Task 7 success rate: 100.00%
+
+Task: put the bowl on the plate
+Starting episode 1...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=401--success=True--task=put_the_bowl_on_the_plate.mp4
+Success: True
+Episodes: 401, Successes: 390 (97.3%)
+
+Task: put the bowl on the plate
+Starting episode 2...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=402--success=True--task=put_the_bowl_on_the_plate.mp4
+Success: True
+Episodes: 402, Successes: 391 (97.3%)
+
+Task: put the bowl on the plate
+Starting episode 3...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=403--success=True--task=put_the_bowl_on_the_plate.mp4
+Success: True
+Episodes: 403, Successes: 392 (97.3%)
+
+Task: put the bowl on the plate
+Starting episode 4...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=404--success=True--task=put_the_bowl_on_the_plate.mp4
+Success: True
+Episodes: 404, Successes: 393 (97.3%)
+
+Task: put the bowl on the plate
+Starting episode 5...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=405--success=True--task=put_the_bowl_on_the_plate.mp4
+Success: True
+Episodes: 405, Successes: 394 (97.3%)
+
+Task: put the bowl on the plate
+Starting episode 6...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=406--success=True--task=put_the_bowl_on_the_plate.mp4
+Success: True
+Episodes: 406, Successes: 395 (97.3%)
+
+Task: put the bowl on the plate
+Starting episode 7...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=407--success=True--task=put_the_bowl_on_the_plate.mp4
+Success: True
+Episodes: 407, Successes: 396 (97.3%)
+
+Task: put the bowl on the plate
+Starting episode 8...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=408--success=True--task=put_the_bowl_on_the_plate.mp4
+Success: True
+Episodes: 408, Successes: 397 (97.3%)
+
+Task: put the bowl on the plate
+Starting episode 9...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=409--success=True--task=put_the_bowl_on_the_plate.mp4
+Success: True
+Episodes: 409, Successes: 398 (97.3%)
+
+Task: put the bowl on the plate
+Starting episode 10...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=410--success=True--task=put_the_bowl_on_the_plate.mp4
+Success: True
+Episodes: 410, Successes: 399 (97.3%)
+
+Task: put the bowl on the plate
+Starting episode 11...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=411--success=True--task=put_the_bowl_on_the_plate.mp4
+Success: True
+Episodes: 411, Successes: 400 (97.3%)
+
+Task: put the bowl on the plate
+Starting episode 12...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=412--success=True--task=put_the_bowl_on_the_plate.mp4
+Success: True
+Episodes: 412, Successes: 401 (97.3%)
+
+Task: put the bowl on the plate
+Starting episode 13...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=413--success=True--task=put_the_bowl_on_the_plate.mp4
+Success: True
+Episodes: 413, Successes: 402 (97.3%)
+
+Task: put the bowl on the plate
+Starting episode 14...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=414--success=True--task=put_the_bowl_on_the_plate.mp4
+Success: True
+Episodes: 414, Successes: 403 (97.3%)
+
+Task: put the bowl on the plate
+Starting episode 15...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=415--success=True--task=put_the_bowl_on_the_plate.mp4
+Success: True
+Episodes: 415, Successes: 404 (97.3%)
+
+Task: put the bowl on the plate
+Starting episode 16...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=416--success=True--task=put_the_bowl_on_the_plate.mp4
+Success: True
+Episodes: 416, Successes: 405 (97.4%)
+
+Task: put the bowl on the plate
+Starting episode 17...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=417--success=True--task=put_the_bowl_on_the_plate.mp4
+Success: True
+Episodes: 417, Successes: 406 (97.4%)
+
+Task: put the bowl on the plate
+Starting episode 18...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=418--success=True--task=put_the_bowl_on_the_plate.mp4
+Success: True
+Episodes: 418, Successes: 407 (97.4%)
+
+Task: put the bowl on the plate
+Starting episode 19...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=419--success=True--task=put_the_bowl_on_the_plate.mp4
+Success: True
+Episodes: 419, Successes: 408 (97.4%)
+
+Task: put the bowl on the plate
+Starting episode 20...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=420--success=True--task=put_the_bowl_on_the_plate.mp4
+Success: True
+Episodes: 420, Successes: 409 (97.4%)
+
+Task: put the bowl on the plate
+Starting episode 21...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=421--success=True--task=put_the_bowl_on_the_plate.mp4
+Success: True
+Episodes: 421, Successes: 410 (97.4%)
+
+Task: put the bowl on the plate
+Starting episode 22...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=422--success=True--task=put_the_bowl_on_the_plate.mp4
+Success: True
+Episodes: 422, Successes: 411 (97.4%)
+
+Task: put the bowl on the plate
+Starting episode 23...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=423--success=True--task=put_the_bowl_on_the_plate.mp4
+Success: True
+Episodes: 423, Successes: 412 (97.4%)
+
+Task: put the bowl on the plate
+Starting episode 24...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=424--success=True--task=put_the_bowl_on_the_plate.mp4
+Success: True
+Episodes: 424, Successes: 413 (97.4%)
+
+Task: put the bowl on the plate
+Starting episode 25...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=425--success=True--task=put_the_bowl_on_the_plate.mp4
+Success: True
+Episodes: 425, Successes: 414 (97.4%)
+
+Task: put the bowl on the plate
+Starting episode 26...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=426--success=True--task=put_the_bowl_on_the_plate.mp4
+Success: True
+Episodes: 426, Successes: 415 (97.4%)
+
+Task: put the bowl on the plate
+Starting episode 27...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=427--success=True--task=put_the_bowl_on_the_plate.mp4
+Success: True
+Episodes: 427, Successes: 416 (97.4%)
+
+Task: put the bowl on the plate
+Starting episode 28...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=428--success=True--task=put_the_bowl_on_the_plate.mp4
+Success: True
+Episodes: 428, Successes: 417 (97.4%)
+
+Task: put the bowl on the plate
+Starting episode 29...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=429--success=True--task=put_the_bowl_on_the_plate.mp4
+Success: True
+Episodes: 429, Successes: 418 (97.4%)
+
+Task: put the bowl on the plate
+Starting episode 30...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=430--success=True--task=put_the_bowl_on_the_plate.mp4
+Success: True
+Episodes: 430, Successes: 419 (97.4%)
+
+Task: put the bowl on the plate
+Starting episode 31...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=431--success=True--task=put_the_bowl_on_the_plate.mp4
+Success: True
+Episodes: 431, Successes: 420 (97.4%)
+
+Task: put the bowl on the plate
+Starting episode 32...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=432--success=True--task=put_the_bowl_on_the_plate.mp4
+Success: True
+Episodes: 432, Successes: 421 (97.5%)
+
+Task: put the bowl on the plate
+Starting episode 33...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=433--success=True--task=put_the_bowl_on_the_plate.mp4
+Success: True
+Episodes: 433, Successes: 422 (97.5%)
+
+Task: put the bowl on the plate
+Starting episode 34...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=434--success=True--task=put_the_bowl_on_the_plate.mp4
+Success: True
+Episodes: 434, Successes: 423 (97.5%)
+
+Task: put the bowl on the plate
+Starting episode 35...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=435--success=True--task=put_the_bowl_on_the_plate.mp4
+Success: True
+Episodes: 435, Successes: 424 (97.5%)
+
+Task: put the bowl on the plate
+Starting episode 36...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=436--success=True--task=put_the_bowl_on_the_plate.mp4
+Success: True
+Episodes: 436, Successes: 425 (97.5%)
+
+Task: put the bowl on the plate
+Starting episode 37...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=437--success=True--task=put_the_bowl_on_the_plate.mp4
+Success: True
+Episodes: 437, Successes: 426 (97.5%)
+
+Task: put the bowl on the plate
+Starting episode 38...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=438--success=True--task=put_the_bowl_on_the_plate.mp4
+Success: True
+Episodes: 438, Successes: 427 (97.5%)
+
+Task: put the bowl on the plate
+Starting episode 39...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=439--success=True--task=put_the_bowl_on_the_plate.mp4
+Success: True
+Episodes: 439, Successes: 428 (97.5%)
+
+Task: put the bowl on the plate
+Starting episode 40...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=440--success=True--task=put_the_bowl_on_the_plate.mp4
+Success: True
+Episodes: 440, Successes: 429 (97.5%)
+
+Task: put the bowl on the plate
+Starting episode 41...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=441--success=True--task=put_the_bowl_on_the_plate.mp4
+Success: True
+Episodes: 441, Successes: 430 (97.5%)
+
+Task: put the bowl on the plate
+Starting episode 42...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=442--success=True--task=put_the_bowl_on_the_plate.mp4
+Success: True
+Episodes: 442, Successes: 431 (97.5%)
+
+Task: put the bowl on the plate
+Starting episode 43...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=443--success=True--task=put_the_bowl_on_the_plate.mp4
+Success: True
+Episodes: 443, Successes: 432 (97.5%)
+
+Task: put the bowl on the plate
+Starting episode 44...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=444--success=True--task=put_the_bowl_on_the_plate.mp4
+Success: True
+Episodes: 444, Successes: 433 (97.5%)
+
+Task: put the bowl on the plate
+Starting episode 45...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=445--success=True--task=put_the_bowl_on_the_plate.mp4
+Success: True
+Episodes: 445, Successes: 434 (97.5%)
+
+Task: put the bowl on the plate
+Starting episode 46...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=446--success=True--task=put_the_bowl_on_the_plate.mp4
+Success: True
+Episodes: 446, Successes: 435 (97.5%)
+
+Task: put the bowl on the plate
+Starting episode 47...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=447--success=True--task=put_the_bowl_on_the_plate.mp4
+Success: True
+Episodes: 447, Successes: 436 (97.5%)
+
+Task: put the bowl on the plate
+Starting episode 48...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=448--success=True--task=put_the_bowl_on_the_plate.mp4
+Success: True
+Episodes: 448, Successes: 437 (97.5%)
+
+Task: put the bowl on the plate
+Starting episode 49...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=449--success=True--task=put_the_bowl_on_the_plate.mp4
+Success: True
+Episodes: 449, Successes: 438 (97.6%)
+
+Task: put the bowl on the plate
+Starting episode 50...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=450--success=True--task=put_the_bowl_on_the_plate.mp4
+Success: True
+Episodes: 450, Successes: 439 (97.6%)
+Task 8 success rate: 100.00%
+
+Task: put the wine bottle on the rack
+Starting episode 1...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=451--success=True--task=put_the_wine_bottle_on_the_rack.mp4
+Success: True
+Episodes: 451, Successes: 440 (97.6%)
+
+Task: put the wine bottle on the rack
+Starting episode 2...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=452--success=True--task=put_the_wine_bottle_on_the_rack.mp4
+Success: True
+Episodes: 452, Successes: 441 (97.6%)
+
+Task: put the wine bottle on the rack
+Starting episode 3...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=453--success=True--task=put_the_wine_bottle_on_the_rack.mp4
+Success: True
+Episodes: 453, Successes: 442 (97.6%)
+
+Task: put the wine bottle on the rack
+Starting episode 4...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=454--success=True--task=put_the_wine_bottle_on_the_rack.mp4
+Success: True
+Episodes: 454, Successes: 443 (97.6%)
+
+Task: put the wine bottle on the rack
+Starting episode 5...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=455--success=True--task=put_the_wine_bottle_on_the_rack.mp4
+Success: True
+Episodes: 455, Successes: 444 (97.6%)
+
+Task: put the wine bottle on the rack
+Starting episode 6...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=456--success=True--task=put_the_wine_bottle_on_the_rack.mp4
+Success: True
+Episodes: 456, Successes: 445 (97.6%)
+
+Task: put the wine bottle on the rack
+Starting episode 7...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=457--success=False--task=put_the_wine_bottle_on_the_rack.mp4
+Success: False
+Episodes: 457, Successes: 445 (97.4%)
+
+Task: put the wine bottle on the rack
+Starting episode 8...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=458--success=True--task=put_the_wine_bottle_on_the_rack.mp4
+Success: True
+Episodes: 458, Successes: 446 (97.4%)
+
+Task: put the wine bottle on the rack
+Starting episode 9...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=459--success=True--task=put_the_wine_bottle_on_the_rack.mp4
+Success: True
+Episodes: 459, Successes: 447 (97.4%)
+
+Task: put the wine bottle on the rack
+Starting episode 10...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=460--success=True--task=put_the_wine_bottle_on_the_rack.mp4
+Success: True
+Episodes: 460, Successes: 448 (97.4%)
+
+Task: put the wine bottle on the rack
+Starting episode 11...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=461--success=True--task=put_the_wine_bottle_on_the_rack.mp4
+Success: True
+Episodes: 461, Successes: 449 (97.4%)
+
+Task: put the wine bottle on the rack
+Starting episode 12...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=462--success=True--task=put_the_wine_bottle_on_the_rack.mp4
+Success: True
+Episodes: 462, Successes: 450 (97.4%)
+
+Task: put the wine bottle on the rack
+Starting episode 13...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=463--success=True--task=put_the_wine_bottle_on_the_rack.mp4
+Success: True
+Episodes: 463, Successes: 451 (97.4%)
+
+Task: put the wine bottle on the rack
+Starting episode 14...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=464--success=True--task=put_the_wine_bottle_on_the_rack.mp4
+Success: True
+Episodes: 464, Successes: 452 (97.4%)
+
+Task: put the wine bottle on the rack
+Starting episode 15...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=465--success=True--task=put_the_wine_bottle_on_the_rack.mp4
+Success: True
+Episodes: 465, Successes: 453 (97.4%)
+
+Task: put the wine bottle on the rack
+Starting episode 16...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=466--success=True--task=put_the_wine_bottle_on_the_rack.mp4
+Success: True
+Episodes: 466, Successes: 454 (97.4%)
+
+Task: put the wine bottle on the rack
+Starting episode 17...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=467--success=True--task=put_the_wine_bottle_on_the_rack.mp4
+Success: True
+Episodes: 467, Successes: 455 (97.4%)
+
+Task: put the wine bottle on the rack
+Starting episode 18...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=468--success=True--task=put_the_wine_bottle_on_the_rack.mp4
+Success: True
+Episodes: 468, Successes: 456 (97.4%)
+
+Task: put the wine bottle on the rack
+Starting episode 19...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=469--success=True--task=put_the_wine_bottle_on_the_rack.mp4
+Success: True
+Episodes: 469, Successes: 457 (97.4%)
+
+Task: put the wine bottle on the rack
+Starting episode 20...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=470--success=True--task=put_the_wine_bottle_on_the_rack.mp4
+Success: True
+Episodes: 470, Successes: 458 (97.4%)
+
+Task: put the wine bottle on the rack
+Starting episode 21...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=471--success=True--task=put_the_wine_bottle_on_the_rack.mp4
+Success: True
+Episodes: 471, Successes: 459 (97.5%)
+
+Task: put the wine bottle on the rack
+Starting episode 22...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=472--success=True--task=put_the_wine_bottle_on_the_rack.mp4
+Success: True
+Episodes: 472, Successes: 460 (97.5%)
+
+Task: put the wine bottle on the rack
+Starting episode 23...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=473--success=True--task=put_the_wine_bottle_on_the_rack.mp4
+Success: True
+Episodes: 473, Successes: 461 (97.5%)
+
+Task: put the wine bottle on the rack
+Starting episode 24...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=474--success=True--task=put_the_wine_bottle_on_the_rack.mp4
+Success: True
+Episodes: 474, Successes: 462 (97.5%)
+
+Task: put the wine bottle on the rack
+Starting episode 25...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=475--success=True--task=put_the_wine_bottle_on_the_rack.mp4
+Success: True
+Episodes: 475, Successes: 463 (97.5%)
+
+Task: put the wine bottle on the rack
+Starting episode 26...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=476--success=True--task=put_the_wine_bottle_on_the_rack.mp4
+Success: True
+Episodes: 476, Successes: 464 (97.5%)
+
+Task: put the wine bottle on the rack
+Starting episode 27...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=477--success=True--task=put_the_wine_bottle_on_the_rack.mp4
+Success: True
+Episodes: 477, Successes: 465 (97.5%)
+
+Task: put the wine bottle on the rack
+Starting episode 28...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=478--success=True--task=put_the_wine_bottle_on_the_rack.mp4
+Success: True
+Episodes: 478, Successes: 466 (97.5%)
+
+Task: put the wine bottle on the rack
+Starting episode 29...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=479--success=True--task=put_the_wine_bottle_on_the_rack.mp4
+Success: True
+Episodes: 479, Successes: 467 (97.5%)
+
+Task: put the wine bottle on the rack
+Starting episode 30...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=480--success=True--task=put_the_wine_bottle_on_the_rack.mp4
+Success: True
+Episodes: 480, Successes: 468 (97.5%)
+
+Task: put the wine bottle on the rack
+Starting episode 31...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=481--success=True--task=put_the_wine_bottle_on_the_rack.mp4
+Success: True
+Episodes: 481, Successes: 469 (97.5%)
+
+Task: put the wine bottle on the rack
+Starting episode 32...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=482--success=True--task=put_the_wine_bottle_on_the_rack.mp4
+Success: True
+Episodes: 482, Successes: 470 (97.5%)
+
+Task: put the wine bottle on the rack
+Starting episode 33...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=483--success=True--task=put_the_wine_bottle_on_the_rack.mp4
+Success: True
+Episodes: 483, Successes: 471 (97.5%)
+
+Task: put the wine bottle on the rack
+Starting episode 34...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=484--success=True--task=put_the_wine_bottle_on_the_rack.mp4
+Success: True
+Episodes: 484, Successes: 472 (97.5%)
+
+Task: put the wine bottle on the rack
+Starting episode 35...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=485--success=True--task=put_the_wine_bottle_on_the_rack.mp4
+Success: True
+Episodes: 485, Successes: 473 (97.5%)
+
+Task: put the wine bottle on the rack
+Starting episode 36...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=486--success=True--task=put_the_wine_bottle_on_the_rack.mp4
+Success: True
+Episodes: 486, Successes: 474 (97.5%)
+
+Task: put the wine bottle on the rack
+Starting episode 37...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=487--success=True--task=put_the_wine_bottle_on_the_rack.mp4
+Success: True
+Episodes: 487, Successes: 475 (97.5%)
+
+Task: put the wine bottle on the rack
+Starting episode 38...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=488--success=True--task=put_the_wine_bottle_on_the_rack.mp4
+Success: True
+Episodes: 488, Successes: 476 (97.5%)
+
+Task: put the wine bottle on the rack
+Starting episode 39...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=489--success=True--task=put_the_wine_bottle_on_the_rack.mp4
+Success: True
+Episodes: 489, Successes: 477 (97.5%)
+
+Task: put the wine bottle on the rack
+Starting episode 40...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=490--success=True--task=put_the_wine_bottle_on_the_rack.mp4
+Success: True
+Episodes: 490, Successes: 478 (97.6%)
+
+Task: put the wine bottle on the rack
+Starting episode 41...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=491--success=True--task=put_the_wine_bottle_on_the_rack.mp4
+Success: True
+Episodes: 491, Successes: 479 (97.6%)
+
+Task: put the wine bottle on the rack
+Starting episode 42...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=492--success=True--task=put_the_wine_bottle_on_the_rack.mp4
+Success: True
+Episodes: 492, Successes: 480 (97.6%)
+
+Task: put the wine bottle on the rack
+Starting episode 43...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=493--success=True--task=put_the_wine_bottle_on_the_rack.mp4
+Success: True
+Episodes: 493, Successes: 481 (97.6%)
+
+Task: put the wine bottle on the rack
+Starting episode 44...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=494--success=True--task=put_the_wine_bottle_on_the_rack.mp4
+Success: True
+Episodes: 494, Successes: 482 (97.6%)
+
+Task: put the wine bottle on the rack
+Starting episode 45...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=495--success=True--task=put_the_wine_bottle_on_the_rack.mp4
+Success: True
+Episodes: 495, Successes: 483 (97.6%)
+
+Task: put the wine bottle on the rack
+Starting episode 46...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=496--success=True--task=put_the_wine_bottle_on_the_rack.mp4
+Success: True
+Episodes: 496, Successes: 484 (97.6%)
+
+Task: put the wine bottle on the rack
+Starting episode 47...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=497--success=True--task=put_the_wine_bottle_on_the_rack.mp4
+Success: True
+Episodes: 497, Successes: 485 (97.6%)
+
+Task: put the wine bottle on the rack
+Starting episode 48...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=498--success=True--task=put_the_wine_bottle_on_the_rack.mp4
+Success: True
+Episodes: 498, Successes: 486 (97.6%)
+
+Task: put the wine bottle on the rack
+Starting episode 49...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=499--success=True--task=put_the_wine_bottle_on_the_rack.mp4
+Success: True
+Episodes: 499, Successes: 487 (97.6%)
+
+Task: put the wine bottle on the rack
+Starting episode 50...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_goal/2026_09_30/2026_09_30-08_20_14--episode=500--success=True--task=put_the_wine_bottle_on_the_rack.mp4
+Success: True
+Episodes: 500, Successes: 488 (97.6%)
+Task 9 success rate: 98.00%
+
+==================================================
+Final Results:
+  Total episodes: 500
+  Total successes: 488
+  Overall success rate: 97.60%
+==================================================

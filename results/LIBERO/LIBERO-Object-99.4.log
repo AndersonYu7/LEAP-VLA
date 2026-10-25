@@ -1,0 +1,3020 @@
+Task suite: libero_object (10 tasks)
+Trials per task: 50
+Open-loop steps: 8 (exec_horizon: 8)
+
+Task: pick up the alphabet soup and place it in the basket
+Starting episode 1...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=1--success=True--task=pick_up_the_alphabet_soup_and_place_it_in_the_bask.mp4
+Success: True
+Episodes: 1, Successes: 1 (100.0%)
+
+Task: pick up the alphabet soup and place it in the basket
+Starting episode 2...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=2--success=True--task=pick_up_the_alphabet_soup_and_place_it_in_the_bask.mp4
+Success: True
+Episodes: 2, Successes: 2 (100.0%)
+
+Task: pick up the alphabet soup and place it in the basket
+Starting episode 3...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=3--success=True--task=pick_up_the_alphabet_soup_and_place_it_in_the_bask.mp4
+Success: True
+Episodes: 3, Successes: 3 (100.0%)
+
+Task: pick up the alphabet soup and place it in the basket
+Starting episode 4...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=4--success=True--task=pick_up_the_alphabet_soup_and_place_it_in_the_bask.mp4
+Success: True
+Episodes: 4, Successes: 4 (100.0%)
+
+Task: pick up the alphabet soup and place it in the basket
+Starting episode 5...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=5--success=True--task=pick_up_the_alphabet_soup_and_place_it_in_the_bask.mp4
+Success: True
+Episodes: 5, Successes: 5 (100.0%)
+
+Task: pick up the alphabet soup and place it in the basket
+Starting episode 6...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=6--success=True--task=pick_up_the_alphabet_soup_and_place_it_in_the_bask.mp4
+Success: True
+Episodes: 6, Successes: 6 (100.0%)
+
+Task: pick up the alphabet soup and place it in the basket
+Starting episode 7...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=7--success=True--task=pick_up_the_alphabet_soup_and_place_it_in_the_bask.mp4
+Success: True
+Episodes: 7, Successes: 7 (100.0%)
+
+Task: pick up the alphabet soup and place it in the basket
+Starting episode 8...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=8--success=True--task=pick_up_the_alphabet_soup_and_place_it_in_the_bask.mp4
+Success: True
+Episodes: 8, Successes: 8 (100.0%)
+
+Task: pick up the alphabet soup and place it in the basket
+Starting episode 9...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=9--success=True--task=pick_up_the_alphabet_soup_and_place_it_in_the_bask.mp4
+Success: True
+Episodes: 9, Successes: 9 (100.0%)
+
+Task: pick up the alphabet soup and place it in the basket
+Starting episode 10...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=10--success=True--task=pick_up_the_alphabet_soup_and_place_it_in_the_bask.mp4
+Success: True
+Episodes: 10, Successes: 10 (100.0%)
+
+Task: pick up the alphabet soup and place it in the basket
+Starting episode 11...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=11--success=True--task=pick_up_the_alphabet_soup_and_place_it_in_the_bask.mp4
+Success: True
+Episodes: 11, Successes: 11 (100.0%)
+
+Task: pick up the alphabet soup and place it in the basket
+Starting episode 12...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=12--success=True--task=pick_up_the_alphabet_soup_and_place_it_in_the_bask.mp4
+Success: True
+Episodes: 12, Successes: 12 (100.0%)
+
+Task: pick up the alphabet soup and place it in the basket
+Starting episode 13...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=13--success=True--task=pick_up_the_alphabet_soup_and_place_it_in_the_bask.mp4
+Success: True
+Episodes: 13, Successes: 13 (100.0%)
+
+Task: pick up the alphabet soup and place it in the basket
+Starting episode 14...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=14--success=True--task=pick_up_the_alphabet_soup_and_place_it_in_the_bask.mp4
+Success: True
+Episodes: 14, Successes: 14 (100.0%)
+
+Task: pick up the alphabet soup and place it in the basket
+Starting episode 15...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=15--success=True--task=pick_up_the_alphabet_soup_and_place_it_in_the_bask.mp4
+Success: True
+Episodes: 15, Successes: 15 (100.0%)
+
+Task: pick up the alphabet soup and place it in the basket
+Starting episode 16...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=16--success=True--task=pick_up_the_alphabet_soup_and_place_it_in_the_bask.mp4
+Success: True
+Episodes: 16, Successes: 16 (100.0%)
+
+Task: pick up the alphabet soup and place it in the basket
+Starting episode 17...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=17--success=True--task=pick_up_the_alphabet_soup_and_place_it_in_the_bask.mp4
+Success: True
+Episodes: 17, Successes: 17 (100.0%)
+
+Task: pick up the alphabet soup and place it in the basket
+Starting episode 18...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=18--success=True--task=pick_up_the_alphabet_soup_and_place_it_in_the_bask.mp4
+Success: True
+Episodes: 18, Successes: 18 (100.0%)
+
+Task: pick up the alphabet soup and place it in the basket
+Starting episode 19...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=19--success=True--task=pick_up_the_alphabet_soup_and_place_it_in_the_bask.mp4
+Success: True
+Episodes: 19, Successes: 19 (100.0%)
+
+Task: pick up the alphabet soup and place it in the basket
+Starting episode 20...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=20--success=True--task=pick_up_the_alphabet_soup_and_place_it_in_the_bask.mp4
+Success: True
+Episodes: 20, Successes: 20 (100.0%)
+
+Task: pick up the alphabet soup and place it in the basket
+Starting episode 21...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=21--success=True--task=pick_up_the_alphabet_soup_and_place_it_in_the_bask.mp4
+Success: True
+Episodes: 21, Successes: 21 (100.0%)
+
+Task: pick up the alphabet soup and place it in the basket
+Starting episode 22...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=22--success=False--task=pick_up_the_alphabet_soup_and_place_it_in_the_bask.mp4
+Success: False
+Episodes: 22, Successes: 21 (95.5%)
+
+Task: pick up the alphabet soup and place it in the basket
+Starting episode 23...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=23--success=True--task=pick_up_the_alphabet_soup_and_place_it_in_the_bask.mp4
+Success: True
+Episodes: 23, Successes: 22 (95.7%)
+
+Task: pick up the alphabet soup and place it in the basket
+Starting episode 24...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=24--success=True--task=pick_up_the_alphabet_soup_and_place_it_in_the_bask.mp4
+Success: True
+Episodes: 24, Successes: 23 (95.8%)
+
+Task: pick up the alphabet soup and place it in the basket
+Starting episode 25...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=25--success=True--task=pick_up_the_alphabet_soup_and_place_it_in_the_bask.mp4
+Success: True
+Episodes: 25, Successes: 24 (96.0%)
+
+Task: pick up the alphabet soup and place it in the basket
+Starting episode 26...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=26--success=True--task=pick_up_the_alphabet_soup_and_place_it_in_the_bask.mp4
+Success: True
+Episodes: 26, Successes: 25 (96.2%)
+
+Task: pick up the alphabet soup and place it in the basket
+Starting episode 27...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=27--success=True--task=pick_up_the_alphabet_soup_and_place_it_in_the_bask.mp4
+Success: True
+Episodes: 27, Successes: 26 (96.3%)
+
+Task: pick up the alphabet soup and place it in the basket
+Starting episode 28...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=28--success=True--task=pick_up_the_alphabet_soup_and_place_it_in_the_bask.mp4
+Success: True
+Episodes: 28, Successes: 27 (96.4%)
+
+Task: pick up the alphabet soup and place it in the basket
+Starting episode 29...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=29--success=True--task=pick_up_the_alphabet_soup_and_place_it_in_the_bask.mp4
+Success: True
+Episodes: 29, Successes: 28 (96.6%)
+
+Task: pick up the alphabet soup and place it in the basket
+Starting episode 30...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=30--success=True--task=pick_up_the_alphabet_soup_and_place_it_in_the_bask.mp4
+Success: True
+Episodes: 30, Successes: 29 (96.7%)
+
+Task: pick up the alphabet soup and place it in the basket
+Starting episode 31...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=31--success=True--task=pick_up_the_alphabet_soup_and_place_it_in_the_bask.mp4
+Success: True
+Episodes: 31, Successes: 30 (96.8%)
+
+Task: pick up the alphabet soup and place it in the basket
+Starting episode 32...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=32--success=True--task=pick_up_the_alphabet_soup_and_place_it_in_the_bask.mp4
+Success: True
+Episodes: 32, Successes: 31 (96.9%)
+
+Task: pick up the alphabet soup and place it in the basket
+Starting episode 33...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=33--success=True--task=pick_up_the_alphabet_soup_and_place_it_in_the_bask.mp4
+Success: True
+Episodes: 33, Successes: 32 (97.0%)
+
+Task: pick up the alphabet soup and place it in the basket
+Starting episode 34...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=34--success=True--task=pick_up_the_alphabet_soup_and_place_it_in_the_bask.mp4
+Success: True
+Episodes: 34, Successes: 33 (97.1%)
+
+Task: pick up the alphabet soup and place it in the basket
+Starting episode 35...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=35--success=True--task=pick_up_the_alphabet_soup_and_place_it_in_the_bask.mp4
+Success: True
+Episodes: 35, Successes: 34 (97.1%)
+
+Task: pick up the alphabet soup and place it in the basket
+Starting episode 36...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=36--success=True--task=pick_up_the_alphabet_soup_and_place_it_in_the_bask.mp4
+Success: True
+Episodes: 36, Successes: 35 (97.2%)
+
+Task: pick up the alphabet soup and place it in the basket
+Starting episode 37...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=37--success=True--task=pick_up_the_alphabet_soup_and_place_it_in_the_bask.mp4
+Success: True
+Episodes: 37, Successes: 36 (97.3%)
+
+Task: pick up the alphabet soup and place it in the basket
+Starting episode 38...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=38--success=True--task=pick_up_the_alphabet_soup_and_place_it_in_the_bask.mp4
+Success: True
+Episodes: 38, Successes: 37 (97.4%)
+
+Task: pick up the alphabet soup and place it in the basket
+Starting episode 39...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=39--success=True--task=pick_up_the_alphabet_soup_and_place_it_in_the_bask.mp4
+Success: True
+Episodes: 39, Successes: 38 (97.4%)
+
+Task: pick up the alphabet soup and place it in the basket
+Starting episode 40...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=40--success=True--task=pick_up_the_alphabet_soup_and_place_it_in_the_bask.mp4
+Success: True
+Episodes: 40, Successes: 39 (97.5%)
+
+Task: pick up the alphabet soup and place it in the basket
+Starting episode 41...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=41--success=True--task=pick_up_the_alphabet_soup_and_place_it_in_the_bask.mp4
+Success: True
+Episodes: 41, Successes: 40 (97.6%)
+
+Task: pick up the alphabet soup and place it in the basket
+Starting episode 42...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=42--success=True--task=pick_up_the_alphabet_soup_and_place_it_in_the_bask.mp4
+Success: True
+Episodes: 42, Successes: 41 (97.6%)
+
+Task: pick up the alphabet soup and place it in the basket
+Starting episode 43...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=43--success=True--task=pick_up_the_alphabet_soup_and_place_it_in_the_bask.mp4
+Success: True
+Episodes: 43, Successes: 42 (97.7%)
+
+Task: pick up the alphabet soup and place it in the basket
+Starting episode 44...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=44--success=True--task=pick_up_the_alphabet_soup_and_place_it_in_the_bask.mp4
+Success: True
+Episodes: 44, Successes: 43 (97.7%)
+
+Task: pick up the alphabet soup and place it in the basket
+Starting episode 45...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=45--success=True--task=pick_up_the_alphabet_soup_and_place_it_in_the_bask.mp4
+Success: True
+Episodes: 45, Successes: 44 (97.8%)
+
+Task: pick up the alphabet soup and place it in the basket
+Starting episode 46...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=46--success=True--task=pick_up_the_alphabet_soup_and_place_it_in_the_bask.mp4
+Success: True
+Episodes: 46, Successes: 45 (97.8%)
+
+Task: pick up the alphabet soup and place it in the basket
+Starting episode 47...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=47--success=True--task=pick_up_the_alphabet_soup_and_place_it_in_the_bask.mp4
+Success: True
+Episodes: 47, Successes: 46 (97.9%)
+
+Task: pick up the alphabet soup and place it in the basket
+Starting episode 48...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=48--success=True--task=pick_up_the_alphabet_soup_and_place_it_in_the_bask.mp4
+Success: True
+Episodes: 48, Successes: 47 (97.9%)
+
+Task: pick up the alphabet soup and place it in the basket
+Starting episode 49...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=49--success=True--task=pick_up_the_alphabet_soup_and_place_it_in_the_bask.mp4
+Success: True
+Episodes: 49, Successes: 48 (98.0%)
+
+Task: pick up the alphabet soup and place it in the basket
+Starting episode 50...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=50--success=True--task=pick_up_the_alphabet_soup_and_place_it_in_the_bask.mp4
+Success: True
+Episodes: 50, Successes: 49 (98.0%)
+Task 0 success rate: 98.00%
+
+Task: pick up the cream cheese and place it in the basket
+Starting episode 1...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=51--success=True--task=pick_up_the_cream_cheese_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 51, Successes: 50 (98.0%)
+
+Task: pick up the cream cheese and place it in the basket
+Starting episode 2...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=52--success=True--task=pick_up_the_cream_cheese_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 52, Successes: 51 (98.1%)
+
+Task: pick up the cream cheese and place it in the basket
+Starting episode 3...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=53--success=True--task=pick_up_the_cream_cheese_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 53, Successes: 52 (98.1%)
+
+Task: pick up the cream cheese and place it in the basket
+Starting episode 4...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=54--success=True--task=pick_up_the_cream_cheese_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 54, Successes: 53 (98.1%)
+
+Task: pick up the cream cheese and place it in the basket
+Starting episode 5...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=55--success=True--task=pick_up_the_cream_cheese_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 55, Successes: 54 (98.2%)
+
+Task: pick up the cream cheese and place it in the basket
+Starting episode 6...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=56--success=True--task=pick_up_the_cream_cheese_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 56, Successes: 55 (98.2%)
+
+Task: pick up the cream cheese and place it in the basket
+Starting episode 7...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=57--success=True--task=pick_up_the_cream_cheese_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 57, Successes: 56 (98.2%)
+
+Task: pick up the cream cheese and place it in the basket
+Starting episode 8...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=58--success=True--task=pick_up_the_cream_cheese_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 58, Successes: 57 (98.3%)
+
+Task: pick up the cream cheese and place it in the basket
+Starting episode 9...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=59--success=True--task=pick_up_the_cream_cheese_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 59, Successes: 58 (98.3%)
+
+Task: pick up the cream cheese and place it in the basket
+Starting episode 10...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=60--success=True--task=pick_up_the_cream_cheese_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 60, Successes: 59 (98.3%)
+
+Task: pick up the cream cheese and place it in the basket
+Starting episode 11...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=61--success=True--task=pick_up_the_cream_cheese_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 61, Successes: 60 (98.4%)
+
+Task: pick up the cream cheese and place it in the basket
+Starting episode 12...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=62--success=True--task=pick_up_the_cream_cheese_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 62, Successes: 61 (98.4%)
+
+Task: pick up the cream cheese and place it in the basket
+Starting episode 13...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=63--success=True--task=pick_up_the_cream_cheese_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 63, Successes: 62 (98.4%)
+
+Task: pick up the cream cheese and place it in the basket
+Starting episode 14...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=64--success=True--task=pick_up_the_cream_cheese_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 64, Successes: 63 (98.4%)
+
+Task: pick up the cream cheese and place it in the basket
+Starting episode 15...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=65--success=True--task=pick_up_the_cream_cheese_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 65, Successes: 64 (98.5%)
+
+Task: pick up the cream cheese and place it in the basket
+Starting episode 16...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=66--success=True--task=pick_up_the_cream_cheese_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 66, Successes: 65 (98.5%)
+
+Task: pick up the cream cheese and place it in the basket
+Starting episode 17...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=67--success=True--task=pick_up_the_cream_cheese_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 67, Successes: 66 (98.5%)
+
+Task: pick up the cream cheese and place it in the basket
+Starting episode 18...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=68--success=True--task=pick_up_the_cream_cheese_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 68, Successes: 67 (98.5%)
+
+Task: pick up the cream cheese and place it in the basket
+Starting episode 19...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=69--success=True--task=pick_up_the_cream_cheese_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 69, Successes: 68 (98.6%)
+
+Task: pick up the cream cheese and place it in the basket
+Starting episode 20...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=70--success=True--task=pick_up_the_cream_cheese_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 70, Successes: 69 (98.6%)
+
+Task: pick up the cream cheese and place it in the basket
+Starting episode 21...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=71--success=True--task=pick_up_the_cream_cheese_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 71, Successes: 70 (98.6%)
+
+Task: pick up the cream cheese and place it in the basket
+Starting episode 22...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=72--success=True--task=pick_up_the_cream_cheese_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 72, Successes: 71 (98.6%)
+
+Task: pick up the cream cheese and place it in the basket
+Starting episode 23...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=73--success=True--task=pick_up_the_cream_cheese_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 73, Successes: 72 (98.6%)
+
+Task: pick up the cream cheese and place it in the basket
+Starting episode 24...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=74--success=True--task=pick_up_the_cream_cheese_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 74, Successes: 73 (98.6%)
+
+Task: pick up the cream cheese and place it in the basket
+Starting episode 25...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=75--success=True--task=pick_up_the_cream_cheese_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 75, Successes: 74 (98.7%)
+
+Task: pick up the cream cheese and place it in the basket
+Starting episode 26...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=76--success=True--task=pick_up_the_cream_cheese_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 76, Successes: 75 (98.7%)
+
+Task: pick up the cream cheese and place it in the basket
+Starting episode 27...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=77--success=True--task=pick_up_the_cream_cheese_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 77, Successes: 76 (98.7%)
+
+Task: pick up the cream cheese and place it in the basket
+Starting episode 28...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=78--success=True--task=pick_up_the_cream_cheese_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 78, Successes: 77 (98.7%)
+
+Task: pick up the cream cheese and place it in the basket
+Starting episode 29...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=79--success=True--task=pick_up_the_cream_cheese_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 79, Successes: 78 (98.7%)
+
+Task: pick up the cream cheese and place it in the basket
+Starting episode 30...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=80--success=True--task=pick_up_the_cream_cheese_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 80, Successes: 79 (98.8%)
+
+Task: pick up the cream cheese and place it in the basket
+Starting episode 31...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=81--success=True--task=pick_up_the_cream_cheese_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 81, Successes: 80 (98.8%)
+
+Task: pick up the cream cheese and place it in the basket
+Starting episode 32...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=82--success=True--task=pick_up_the_cream_cheese_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 82, Successes: 81 (98.8%)
+
+Task: pick up the cream cheese and place it in the basket
+Starting episode 33...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=83--success=True--task=pick_up_the_cream_cheese_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 83, Successes: 82 (98.8%)
+
+Task: pick up the cream cheese and place it in the basket
+Starting episode 34...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=84--success=True--task=pick_up_the_cream_cheese_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 84, Successes: 83 (98.8%)
+
+Task: pick up the cream cheese and place it in the basket
+Starting episode 35...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=85--success=True--task=pick_up_the_cream_cheese_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 85, Successes: 84 (98.8%)
+
+Task: pick up the cream cheese and place it in the basket
+Starting episode 36...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=86--success=True--task=pick_up_the_cream_cheese_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 86, Successes: 85 (98.8%)
+
+Task: pick up the cream cheese and place it in the basket
+Starting episode 37...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=87--success=True--task=pick_up_the_cream_cheese_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 87, Successes: 86 (98.9%)
+
+Task: pick up the cream cheese and place it in the basket
+Starting episode 38...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=88--success=True--task=pick_up_the_cream_cheese_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 88, Successes: 87 (98.9%)
+
+Task: pick up the cream cheese and place it in the basket
+Starting episode 39...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=89--success=True--task=pick_up_the_cream_cheese_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 89, Successes: 88 (98.9%)
+
+Task: pick up the cream cheese and place it in the basket
+Starting episode 40...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=90--success=True--task=pick_up_the_cream_cheese_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 90, Successes: 89 (98.9%)
+
+Task: pick up the cream cheese and place it in the basket
+Starting episode 41...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=91--success=True--task=pick_up_the_cream_cheese_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 91, Successes: 90 (98.9%)
+
+Task: pick up the cream cheese and place it in the basket
+Starting episode 42...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=92--success=True--task=pick_up_the_cream_cheese_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 92, Successes: 91 (98.9%)
+
+Task: pick up the cream cheese and place it in the basket
+Starting episode 43...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=93--success=True--task=pick_up_the_cream_cheese_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 93, Successes: 92 (98.9%)
+
+Task: pick up the cream cheese and place it in the basket
+Starting episode 44...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=94--success=True--task=pick_up_the_cream_cheese_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 94, Successes: 93 (98.9%)
+
+Task: pick up the cream cheese and place it in the basket
+Starting episode 45...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=95--success=True--task=pick_up_the_cream_cheese_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 95, Successes: 94 (98.9%)
+
+Task: pick up the cream cheese and place it in the basket
+Starting episode 46...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=96--success=True--task=pick_up_the_cream_cheese_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 96, Successes: 95 (99.0%)
+
+Task: pick up the cream cheese and place it in the basket
+Starting episode 47...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=97--success=True--task=pick_up_the_cream_cheese_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 97, Successes: 96 (99.0%)
+
+Task: pick up the cream cheese and place it in the basket
+Starting episode 48...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=98--success=True--task=pick_up_the_cream_cheese_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 98, Successes: 97 (99.0%)
+
+Task: pick up the cream cheese and place it in the basket
+Starting episode 49...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=99--success=True--task=pick_up_the_cream_cheese_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 99, Successes: 98 (99.0%)
+
+Task: pick up the cream cheese and place it in the basket
+Starting episode 50...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=100--success=True--task=pick_up_the_cream_cheese_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 100, Successes: 99 (99.0%)
+Task 1 success rate: 100.00%
+
+Task: pick up the salad dressing and place it in the basket
+Starting episode 1...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=101--success=True--task=pick_up_the_salad_dressing_and_place_it_in_the_bas.mp4
+Success: True
+Episodes: 101, Successes: 100 (99.0%)
+
+Task: pick up the salad dressing and place it in the basket
+Starting episode 2...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=102--success=True--task=pick_up_the_salad_dressing_and_place_it_in_the_bas.mp4
+Success: True
+Episodes: 102, Successes: 101 (99.0%)
+
+Task: pick up the salad dressing and place it in the basket
+Starting episode 3...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=103--success=True--task=pick_up_the_salad_dressing_and_place_it_in_the_bas.mp4
+Success: True
+Episodes: 103, Successes: 102 (99.0%)
+
+Task: pick up the salad dressing and place it in the basket
+Starting episode 4...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=104--success=True--task=pick_up_the_salad_dressing_and_place_it_in_the_bas.mp4
+Success: True
+Episodes: 104, Successes: 103 (99.0%)
+
+Task: pick up the salad dressing and place it in the basket
+Starting episode 5...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=105--success=True--task=pick_up_the_salad_dressing_and_place_it_in_the_bas.mp4
+Success: True
+Episodes: 105, Successes: 104 (99.0%)
+
+Task: pick up the salad dressing and place it in the basket
+Starting episode 6...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=106--success=True--task=pick_up_the_salad_dressing_and_place_it_in_the_bas.mp4
+Success: True
+Episodes: 106, Successes: 105 (99.1%)
+
+Task: pick up the salad dressing and place it in the basket
+Starting episode 7...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=107--success=True--task=pick_up_the_salad_dressing_and_place_it_in_the_bas.mp4
+Success: True
+Episodes: 107, Successes: 106 (99.1%)
+
+Task: pick up the salad dressing and place it in the basket
+Starting episode 8...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=108--success=True--task=pick_up_the_salad_dressing_and_place_it_in_the_bas.mp4
+Success: True
+Episodes: 108, Successes: 107 (99.1%)
+
+Task: pick up the salad dressing and place it in the basket
+Starting episode 9...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=109--success=True--task=pick_up_the_salad_dressing_and_place_it_in_the_bas.mp4
+Success: True
+Episodes: 109, Successes: 108 (99.1%)
+
+Task: pick up the salad dressing and place it in the basket
+Starting episode 10...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=110--success=True--task=pick_up_the_salad_dressing_and_place_it_in_the_bas.mp4
+Success: True
+Episodes: 110, Successes: 109 (99.1%)
+
+Task: pick up the salad dressing and place it in the basket
+Starting episode 11...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=111--success=True--task=pick_up_the_salad_dressing_and_place_it_in_the_bas.mp4
+Success: True
+Episodes: 111, Successes: 110 (99.1%)
+
+Task: pick up the salad dressing and place it in the basket
+Starting episode 12...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=112--success=True--task=pick_up_the_salad_dressing_and_place_it_in_the_bas.mp4
+Success: True
+Episodes: 112, Successes: 111 (99.1%)
+
+Task: pick up the salad dressing and place it in the basket
+Starting episode 13...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=113--success=True--task=pick_up_the_salad_dressing_and_place_it_in_the_bas.mp4
+Success: True
+Episodes: 113, Successes: 112 (99.1%)
+
+Task: pick up the salad dressing and place it in the basket
+Starting episode 14...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=114--success=True--task=pick_up_the_salad_dressing_and_place_it_in_the_bas.mp4
+Success: True
+Episodes: 114, Successes: 113 (99.1%)
+
+Task: pick up the salad dressing and place it in the basket
+Starting episode 15...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=115--success=True--task=pick_up_the_salad_dressing_and_place_it_in_the_bas.mp4
+Success: True
+Episodes: 115, Successes: 114 (99.1%)
+
+Task: pick up the salad dressing and place it in the basket
+Starting episode 16...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=116--success=True--task=pick_up_the_salad_dressing_and_place_it_in_the_bas.mp4
+Success: True
+Episodes: 116, Successes: 115 (99.1%)
+
+Task: pick up the salad dressing and place it in the basket
+Starting episode 17...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=117--success=True--task=pick_up_the_salad_dressing_and_place_it_in_the_bas.mp4
+Success: True
+Episodes: 117, Successes: 116 (99.1%)
+
+Task: pick up the salad dressing and place it in the basket
+Starting episode 18...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=118--success=True--task=pick_up_the_salad_dressing_and_place_it_in_the_bas.mp4
+Success: True
+Episodes: 118, Successes: 117 (99.2%)
+
+Task: pick up the salad dressing and place it in the basket
+Starting episode 19...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=119--success=True--task=pick_up_the_salad_dressing_and_place_it_in_the_bas.mp4
+Success: True
+Episodes: 119, Successes: 118 (99.2%)
+
+Task: pick up the salad dressing and place it in the basket
+Starting episode 20...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=120--success=True--task=pick_up_the_salad_dressing_and_place_it_in_the_bas.mp4
+Success: True
+Episodes: 120, Successes: 119 (99.2%)
+
+Task: pick up the salad dressing and place it in the basket
+Starting episode 21...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=121--success=True--task=pick_up_the_salad_dressing_and_place_it_in_the_bas.mp4
+Success: True
+Episodes: 121, Successes: 120 (99.2%)
+
+Task: pick up the salad dressing and place it in the basket
+Starting episode 22...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=122--success=True--task=pick_up_the_salad_dressing_and_place_it_in_the_bas.mp4
+Success: True
+Episodes: 122, Successes: 121 (99.2%)
+
+Task: pick up the salad dressing and place it in the basket
+Starting episode 23...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=123--success=True--task=pick_up_the_salad_dressing_and_place_it_in_the_bas.mp4
+Success: True
+Episodes: 123, Successes: 122 (99.2%)
+
+Task: pick up the salad dressing and place it in the basket
+Starting episode 24...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=124--success=True--task=pick_up_the_salad_dressing_and_place_it_in_the_bas.mp4
+Success: True
+Episodes: 124, Successes: 123 (99.2%)
+
+Task: pick up the salad dressing and place it in the basket
+Starting episode 25...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=125--success=True--task=pick_up_the_salad_dressing_and_place_it_in_the_bas.mp4
+Success: True
+Episodes: 125, Successes: 124 (99.2%)
+
+Task: pick up the salad dressing and place it in the basket
+Starting episode 26...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=126--success=True--task=pick_up_the_salad_dressing_and_place_it_in_the_bas.mp4
+Success: True
+Episodes: 126, Successes: 125 (99.2%)
+
+Task: pick up the salad dressing and place it in the basket
+Starting episode 27...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=127--success=True--task=pick_up_the_salad_dressing_and_place_it_in_the_bas.mp4
+Success: True
+Episodes: 127, Successes: 126 (99.2%)
+
+Task: pick up the salad dressing and place it in the basket
+Starting episode 28...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=128--success=True--task=pick_up_the_salad_dressing_and_place_it_in_the_bas.mp4
+Success: True
+Episodes: 128, Successes: 127 (99.2%)
+
+Task: pick up the salad dressing and place it in the basket
+Starting episode 29...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=129--success=True--task=pick_up_the_salad_dressing_and_place_it_in_the_bas.mp4
+Success: True
+Episodes: 129, Successes: 128 (99.2%)
+
+Task: pick up the salad dressing and place it in the basket
+Starting episode 30...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=130--success=True--task=pick_up_the_salad_dressing_and_place_it_in_the_bas.mp4
+Success: True
+Episodes: 130, Successes: 129 (99.2%)
+
+Task: pick up the salad dressing and place it in the basket
+Starting episode 31...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=131--success=True--task=pick_up_the_salad_dressing_and_place_it_in_the_bas.mp4
+Success: True
+Episodes: 131, Successes: 130 (99.2%)
+
+Task: pick up the salad dressing and place it in the basket
+Starting episode 32...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=132--success=True--task=pick_up_the_salad_dressing_and_place_it_in_the_bas.mp4
+Success: True
+Episodes: 132, Successes: 131 (99.2%)
+
+Task: pick up the salad dressing and place it in the basket
+Starting episode 33...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=133--success=True--task=pick_up_the_salad_dressing_and_place_it_in_the_bas.mp4
+Success: True
+Episodes: 133, Successes: 132 (99.2%)
+
+Task: pick up the salad dressing and place it in the basket
+Starting episode 34...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=134--success=True--task=pick_up_the_salad_dressing_and_place_it_in_the_bas.mp4
+Success: True
+Episodes: 134, Successes: 133 (99.3%)
+
+Task: pick up the salad dressing and place it in the basket
+Starting episode 35...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=135--success=True--task=pick_up_the_salad_dressing_and_place_it_in_the_bas.mp4
+Success: True
+Episodes: 135, Successes: 134 (99.3%)
+
+Task: pick up the salad dressing and place it in the basket
+Starting episode 36...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=136--success=True--task=pick_up_the_salad_dressing_and_place_it_in_the_bas.mp4
+Success: True
+Episodes: 136, Successes: 135 (99.3%)
+
+Task: pick up the salad dressing and place it in the basket
+Starting episode 37...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=137--success=True--task=pick_up_the_salad_dressing_and_place_it_in_the_bas.mp4
+Success: True
+Episodes: 137, Successes: 136 (99.3%)
+
+Task: pick up the salad dressing and place it in the basket
+Starting episode 38...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=138--success=True--task=pick_up_the_salad_dressing_and_place_it_in_the_bas.mp4
+Success: True
+Episodes: 138, Successes: 137 (99.3%)
+
+Task: pick up the salad dressing and place it in the basket
+Starting episode 39...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=139--success=True--task=pick_up_the_salad_dressing_and_place_it_in_the_bas.mp4
+Success: True
+Episodes: 139, Successes: 138 (99.3%)
+
+Task: pick up the salad dressing and place it in the basket
+Starting episode 40...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=140--success=True--task=pick_up_the_salad_dressing_and_place_it_in_the_bas.mp4
+Success: True
+Episodes: 140, Successes: 139 (99.3%)
+
+Task: pick up the salad dressing and place it in the basket
+Starting episode 41...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=141--success=True--task=pick_up_the_salad_dressing_and_place_it_in_the_bas.mp4
+Success: True
+Episodes: 141, Successes: 140 (99.3%)
+
+Task: pick up the salad dressing and place it in the basket
+Starting episode 42...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=142--success=True--task=pick_up_the_salad_dressing_and_place_it_in_the_bas.mp4
+Success: True
+Episodes: 142, Successes: 141 (99.3%)
+
+Task: pick up the salad dressing and place it in the basket
+Starting episode 43...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=143--success=True--task=pick_up_the_salad_dressing_and_place_it_in_the_bas.mp4
+Success: True
+Episodes: 143, Successes: 142 (99.3%)
+
+Task: pick up the salad dressing and place it in the basket
+Starting episode 44...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=144--success=True--task=pick_up_the_salad_dressing_and_place_it_in_the_bas.mp4
+Success: True
+Episodes: 144, Successes: 143 (99.3%)
+
+Task: pick up the salad dressing and place it in the basket
+Starting episode 45...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=145--success=True--task=pick_up_the_salad_dressing_and_place_it_in_the_bas.mp4
+Success: True
+Episodes: 145, Successes: 144 (99.3%)
+
+Task: pick up the salad dressing and place it in the basket
+Starting episode 46...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=146--success=True--task=pick_up_the_salad_dressing_and_place_it_in_the_bas.mp4
+Success: True
+Episodes: 146, Successes: 145 (99.3%)
+
+Task: pick up the salad dressing and place it in the basket
+Starting episode 47...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=147--success=True--task=pick_up_the_salad_dressing_and_place_it_in_the_bas.mp4
+Success: True
+Episodes: 147, Successes: 146 (99.3%)
+
+Task: pick up the salad dressing and place it in the basket
+Starting episode 48...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=148--success=True--task=pick_up_the_salad_dressing_and_place_it_in_the_bas.mp4
+Success: True
+Episodes: 148, Successes: 147 (99.3%)
+
+Task: pick up the salad dressing and place it in the basket
+Starting episode 49...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=149--success=True--task=pick_up_the_salad_dressing_and_place_it_in_the_bas.mp4
+Success: True
+Episodes: 149, Successes: 148 (99.3%)
+
+Task: pick up the salad dressing and place it in the basket
+Starting episode 50...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=150--success=True--task=pick_up_the_salad_dressing_and_place_it_in_the_bas.mp4
+Success: True
+Episodes: 150, Successes: 149 (99.3%)
+Task 2 success rate: 100.00%
+
+Task: pick up the bbq sauce and place it in the basket
+Starting episode 1...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=151--success=True--task=pick_up_the_bbq_sauce_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 151, Successes: 150 (99.3%)
+
+Task: pick up the bbq sauce and place it in the basket
+Starting episode 2...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=152--success=True--task=pick_up_the_bbq_sauce_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 152, Successes: 151 (99.3%)
+
+Task: pick up the bbq sauce and place it in the basket
+Starting episode 3...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=153--success=True--task=pick_up_the_bbq_sauce_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 153, Successes: 152 (99.3%)
+
+Task: pick up the bbq sauce and place it in the basket
+Starting episode 4...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=154--success=True--task=pick_up_the_bbq_sauce_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 154, Successes: 153 (99.4%)
+
+Task: pick up the bbq sauce and place it in the basket
+Starting episode 5...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=155--success=True--task=pick_up_the_bbq_sauce_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 155, Successes: 154 (99.4%)
+
+Task: pick up the bbq sauce and place it in the basket
+Starting episode 6...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=156--success=True--task=pick_up_the_bbq_sauce_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 156, Successes: 155 (99.4%)
+
+Task: pick up the bbq sauce and place it in the basket
+Starting episode 7...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=157--success=True--task=pick_up_the_bbq_sauce_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 157, Successes: 156 (99.4%)
+
+Task: pick up the bbq sauce and place it in the basket
+Starting episode 8...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=158--success=True--task=pick_up_the_bbq_sauce_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 158, Successes: 157 (99.4%)
+
+Task: pick up the bbq sauce and place it in the basket
+Starting episode 9...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=159--success=True--task=pick_up_the_bbq_sauce_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 159, Successes: 158 (99.4%)
+
+Task: pick up the bbq sauce and place it in the basket
+Starting episode 10...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=160--success=True--task=pick_up_the_bbq_sauce_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 160, Successes: 159 (99.4%)
+
+Task: pick up the bbq sauce and place it in the basket
+Starting episode 11...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=161--success=True--task=pick_up_the_bbq_sauce_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 161, Successes: 160 (99.4%)
+
+Task: pick up the bbq sauce and place it in the basket
+Starting episode 12...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=162--success=True--task=pick_up_the_bbq_sauce_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 162, Successes: 161 (99.4%)
+
+Task: pick up the bbq sauce and place it in the basket
+Starting episode 13...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=163--success=True--task=pick_up_the_bbq_sauce_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 163, Successes: 162 (99.4%)
+
+Task: pick up the bbq sauce and place it in the basket
+Starting episode 14...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=164--success=True--task=pick_up_the_bbq_sauce_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 164, Successes: 163 (99.4%)
+
+Task: pick up the bbq sauce and place it in the basket
+Starting episode 15...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=165--success=True--task=pick_up_the_bbq_sauce_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 165, Successes: 164 (99.4%)
+
+Task: pick up the bbq sauce and place it in the basket
+Starting episode 16...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=166--success=True--task=pick_up_the_bbq_sauce_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 166, Successes: 165 (99.4%)
+
+Task: pick up the bbq sauce and place it in the basket
+Starting episode 17...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=167--success=True--task=pick_up_the_bbq_sauce_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 167, Successes: 166 (99.4%)
+
+Task: pick up the bbq sauce and place it in the basket
+Starting episode 18...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=168--success=True--task=pick_up_the_bbq_sauce_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 168, Successes: 167 (99.4%)
+
+Task: pick up the bbq sauce and place it in the basket
+Starting episode 19...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=169--success=True--task=pick_up_the_bbq_sauce_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 169, Successes: 168 (99.4%)
+
+Task: pick up the bbq sauce and place it in the basket
+Starting episode 20...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=170--success=True--task=pick_up_the_bbq_sauce_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 170, Successes: 169 (99.4%)
+
+Task: pick up the bbq sauce and place it in the basket
+Starting episode 21...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=171--success=True--task=pick_up_the_bbq_sauce_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 171, Successes: 170 (99.4%)
+
+Task: pick up the bbq sauce and place it in the basket
+Starting episode 22...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=172--success=True--task=pick_up_the_bbq_sauce_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 172, Successes: 171 (99.4%)
+
+Task: pick up the bbq sauce and place it in the basket
+Starting episode 23...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=173--success=True--task=pick_up_the_bbq_sauce_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 173, Successes: 172 (99.4%)
+
+Task: pick up the bbq sauce and place it in the basket
+Starting episode 24...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=174--success=True--task=pick_up_the_bbq_sauce_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 174, Successes: 173 (99.4%)
+
+Task: pick up the bbq sauce and place it in the basket
+Starting episode 25...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=175--success=True--task=pick_up_the_bbq_sauce_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 175, Successes: 174 (99.4%)
+
+Task: pick up the bbq sauce and place it in the basket
+Starting episode 26...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=176--success=True--task=pick_up_the_bbq_sauce_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 176, Successes: 175 (99.4%)
+
+Task: pick up the bbq sauce and place it in the basket
+Starting episode 27...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=177--success=True--task=pick_up_the_bbq_sauce_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 177, Successes: 176 (99.4%)
+
+Task: pick up the bbq sauce and place it in the basket
+Starting episode 28...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=178--success=True--task=pick_up_the_bbq_sauce_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 178, Successes: 177 (99.4%)
+
+Task: pick up the bbq sauce and place it in the basket
+Starting episode 29...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=179--success=True--task=pick_up_the_bbq_sauce_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 179, Successes: 178 (99.4%)
+
+Task: pick up the bbq sauce and place it in the basket
+Starting episode 30...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=180--success=True--task=pick_up_the_bbq_sauce_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 180, Successes: 179 (99.4%)
+
+Task: pick up the bbq sauce and place it in the basket
+Starting episode 31...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=181--success=False--task=pick_up_the_bbq_sauce_and_place_it_in_the_basket.mp4
+Success: False
+Episodes: 181, Successes: 179 (98.9%)
+
+Task: pick up the bbq sauce and place it in the basket
+Starting episode 32...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=182--success=True--task=pick_up_the_bbq_sauce_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 182, Successes: 180 (98.9%)
+
+Task: pick up the bbq sauce and place it in the basket
+Starting episode 33...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=183--success=True--task=pick_up_the_bbq_sauce_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 183, Successes: 181 (98.9%)
+
+Task: pick up the bbq sauce and place it in the basket
+Starting episode 34...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=184--success=True--task=pick_up_the_bbq_sauce_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 184, Successes: 182 (98.9%)
+
+Task: pick up the bbq sauce and place it in the basket
+Starting episode 35...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=185--success=True--task=pick_up_the_bbq_sauce_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 185, Successes: 183 (98.9%)
+
+Task: pick up the bbq sauce and place it in the basket
+Starting episode 36...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=186--success=True--task=pick_up_the_bbq_sauce_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 186, Successes: 184 (98.9%)
+
+Task: pick up the bbq sauce and place it in the basket
+Starting episode 37...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=187--success=True--task=pick_up_the_bbq_sauce_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 187, Successes: 185 (98.9%)
+
+Task: pick up the bbq sauce and place it in the basket
+Starting episode 38...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=188--success=False--task=pick_up_the_bbq_sauce_and_place_it_in_the_basket.mp4
+Success: False
+Episodes: 188, Successes: 185 (98.4%)
+
+Task: pick up the bbq sauce and place it in the basket
+Starting episode 39...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=189--success=True--task=pick_up_the_bbq_sauce_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 189, Successes: 186 (98.4%)
+
+Task: pick up the bbq sauce and place it in the basket
+Starting episode 40...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=190--success=True--task=pick_up_the_bbq_sauce_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 190, Successes: 187 (98.4%)
+
+Task: pick up the bbq sauce and place it in the basket
+Starting episode 41...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=191--success=True--task=pick_up_the_bbq_sauce_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 191, Successes: 188 (98.4%)
+
+Task: pick up the bbq sauce and place it in the basket
+Starting episode 42...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=192--success=True--task=pick_up_the_bbq_sauce_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 192, Successes: 189 (98.4%)
+
+Task: pick up the bbq sauce and place it in the basket
+Starting episode 43...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=193--success=True--task=pick_up_the_bbq_sauce_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 193, Successes: 190 (98.4%)
+
+Task: pick up the bbq sauce and place it in the basket
+Starting episode 44...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=194--success=True--task=pick_up_the_bbq_sauce_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 194, Successes: 191 (98.5%)
+
+Task: pick up the bbq sauce and place it in the basket
+Starting episode 45...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=195--success=True--task=pick_up_the_bbq_sauce_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 195, Successes: 192 (98.5%)
+
+Task: pick up the bbq sauce and place it in the basket
+Starting episode 46...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=196--success=True--task=pick_up_the_bbq_sauce_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 196, Successes: 193 (98.5%)
+
+Task: pick up the bbq sauce and place it in the basket
+Starting episode 47...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=197--success=True--task=pick_up_the_bbq_sauce_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 197, Successes: 194 (98.5%)
+
+Task: pick up the bbq sauce and place it in the basket
+Starting episode 48...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=198--success=True--task=pick_up_the_bbq_sauce_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 198, Successes: 195 (98.5%)
+
+Task: pick up the bbq sauce and place it in the basket
+Starting episode 49...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=199--success=True--task=pick_up_the_bbq_sauce_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 199, Successes: 196 (98.5%)
+
+Task: pick up the bbq sauce and place it in the basket
+Starting episode 50...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=200--success=True--task=pick_up_the_bbq_sauce_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 200, Successes: 197 (98.5%)
+Task 3 success rate: 96.00%
+
+Task: pick up the ketchup and place it in the basket
+Starting episode 1...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=201--success=True--task=pick_up_the_ketchup_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 201, Successes: 198 (98.5%)
+
+Task: pick up the ketchup and place it in the basket
+Starting episode 2...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=202--success=True--task=pick_up_the_ketchup_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 202, Successes: 199 (98.5%)
+
+Task: pick up the ketchup and place it in the basket
+Starting episode 3...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=203--success=True--task=pick_up_the_ketchup_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 203, Successes: 200 (98.5%)
+
+Task: pick up the ketchup and place it in the basket
+Starting episode 4...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=204--success=True--task=pick_up_the_ketchup_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 204, Successes: 201 (98.5%)
+
+Task: pick up the ketchup and place it in the basket
+Starting episode 5...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=205--success=True--task=pick_up_the_ketchup_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 205, Successes: 202 (98.5%)
+
+Task: pick up the ketchup and place it in the basket
+Starting episode 6...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=206--success=True--task=pick_up_the_ketchup_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 206, Successes: 203 (98.5%)
+
+Task: pick up the ketchup and place it in the basket
+Starting episode 7...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=207--success=True--task=pick_up_the_ketchup_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 207, Successes: 204 (98.6%)
+
+Task: pick up the ketchup and place it in the basket
+Starting episode 8...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=208--success=True--task=pick_up_the_ketchup_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 208, Successes: 205 (98.6%)
+
+Task: pick up the ketchup and place it in the basket
+Starting episode 9...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=209--success=True--task=pick_up_the_ketchup_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 209, Successes: 206 (98.6%)
+
+Task: pick up the ketchup and place it in the basket
+Starting episode 10...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=210--success=True--task=pick_up_the_ketchup_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 210, Successes: 207 (98.6%)
+
+Task: pick up the ketchup and place it in the basket
+Starting episode 11...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=211--success=True--task=pick_up_the_ketchup_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 211, Successes: 208 (98.6%)
+
+Task: pick up the ketchup and place it in the basket
+Starting episode 12...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=212--success=True--task=pick_up_the_ketchup_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 212, Successes: 209 (98.6%)
+
+Task: pick up the ketchup and place it in the basket
+Starting episode 13...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=213--success=True--task=pick_up_the_ketchup_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 213, Successes: 210 (98.6%)
+
+Task: pick up the ketchup and place it in the basket
+Starting episode 14...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=214--success=True--task=pick_up_the_ketchup_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 214, Successes: 211 (98.6%)
+
+Task: pick up the ketchup and place it in the basket
+Starting episode 15...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=215--success=True--task=pick_up_the_ketchup_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 215, Successes: 212 (98.6%)
+
+Task: pick up the ketchup and place it in the basket
+Starting episode 16...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=216--success=True--task=pick_up_the_ketchup_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 216, Successes: 213 (98.6%)
+
+Task: pick up the ketchup and place it in the basket
+Starting episode 17...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=217--success=True--task=pick_up_the_ketchup_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 217, Successes: 214 (98.6%)
+
+Task: pick up the ketchup and place it in the basket
+Starting episode 18...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=218--success=True--task=pick_up_the_ketchup_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 218, Successes: 215 (98.6%)
+
+Task: pick up the ketchup and place it in the basket
+Starting episode 19...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=219--success=True--task=pick_up_the_ketchup_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 219, Successes: 216 (98.6%)
+
+Task: pick up the ketchup and place it in the basket
+Starting episode 20...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=220--success=True--task=pick_up_the_ketchup_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 220, Successes: 217 (98.6%)
+
+Task: pick up the ketchup and place it in the basket
+Starting episode 21...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=221--success=True--task=pick_up_the_ketchup_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 221, Successes: 218 (98.6%)
+
+Task: pick up the ketchup and place it in the basket
+Starting episode 22...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=222--success=True--task=pick_up_the_ketchup_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 222, Successes: 219 (98.6%)
+
+Task: pick up the ketchup and place it in the basket
+Starting episode 23...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=223--success=True--task=pick_up_the_ketchup_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 223, Successes: 220 (98.7%)
+
+Task: pick up the ketchup and place it in the basket
+Starting episode 24...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=224--success=True--task=pick_up_the_ketchup_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 224, Successes: 221 (98.7%)
+
+Task: pick up the ketchup and place it in the basket
+Starting episode 25...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=225--success=True--task=pick_up_the_ketchup_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 225, Successes: 222 (98.7%)
+
+Task: pick up the ketchup and place it in the basket
+Starting episode 26...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=226--success=True--task=pick_up_the_ketchup_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 226, Successes: 223 (98.7%)
+
+Task: pick up the ketchup and place it in the basket
+Starting episode 27...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=227--success=True--task=pick_up_the_ketchup_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 227, Successes: 224 (98.7%)
+
+Task: pick up the ketchup and place it in the basket
+Starting episode 28...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=228--success=True--task=pick_up_the_ketchup_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 228, Successes: 225 (98.7%)
+
+Task: pick up the ketchup and place it in the basket
+Starting episode 29...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=229--success=True--task=pick_up_the_ketchup_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 229, Successes: 226 (98.7%)
+
+Task: pick up the ketchup and place it in the basket
+Starting episode 30...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=230--success=True--task=pick_up_the_ketchup_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 230, Successes: 227 (98.7%)
+
+Task: pick up the ketchup and place it in the basket
+Starting episode 31...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=231--success=True--task=pick_up_the_ketchup_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 231, Successes: 228 (98.7%)
+
+Task: pick up the ketchup and place it in the basket
+Starting episode 32...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=232--success=True--task=pick_up_the_ketchup_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 232, Successes: 229 (98.7%)
+
+Task: pick up the ketchup and place it in the basket
+Starting episode 33...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=233--success=True--task=pick_up_the_ketchup_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 233, Successes: 230 (98.7%)
+
+Task: pick up the ketchup and place it in the basket
+Starting episode 34...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=234--success=True--task=pick_up_the_ketchup_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 234, Successes: 231 (98.7%)
+
+Task: pick up the ketchup and place it in the basket
+Starting episode 35...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=235--success=True--task=pick_up_the_ketchup_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 235, Successes: 232 (98.7%)
+
+Task: pick up the ketchup and place it in the basket
+Starting episode 36...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=236--success=True--task=pick_up_the_ketchup_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 236, Successes: 233 (98.7%)
+
+Task: pick up the ketchup and place it in the basket
+Starting episode 37...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=237--success=True--task=pick_up_the_ketchup_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 237, Successes: 234 (98.7%)
+
+Task: pick up the ketchup and place it in the basket
+Starting episode 38...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=238--success=True--task=pick_up_the_ketchup_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 238, Successes: 235 (98.7%)
+
+Task: pick up the ketchup and place it in the basket
+Starting episode 39...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=239--success=True--task=pick_up_the_ketchup_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 239, Successes: 236 (98.7%)
+
+Task: pick up the ketchup and place it in the basket
+Starting episode 40...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=240--success=True--task=pick_up_the_ketchup_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 240, Successes: 237 (98.8%)
+
+Task: pick up the ketchup and place it in the basket
+Starting episode 41...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=241--success=True--task=pick_up_the_ketchup_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 241, Successes: 238 (98.8%)
+
+Task: pick up the ketchup and place it in the basket
+Starting episode 42...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=242--success=True--task=pick_up_the_ketchup_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 242, Successes: 239 (98.8%)
+
+Task: pick up the ketchup and place it in the basket
+Starting episode 43...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=243--success=True--task=pick_up_the_ketchup_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 243, Successes: 240 (98.8%)
+
+Task: pick up the ketchup and place it in the basket
+Starting episode 44...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=244--success=True--task=pick_up_the_ketchup_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 244, Successes: 241 (98.8%)
+
+Task: pick up the ketchup and place it in the basket
+Starting episode 45...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=245--success=True--task=pick_up_the_ketchup_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 245, Successes: 242 (98.8%)
+
+Task: pick up the ketchup and place it in the basket
+Starting episode 46...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=246--success=True--task=pick_up_the_ketchup_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 246, Successes: 243 (98.8%)
+
+Task: pick up the ketchup and place it in the basket
+Starting episode 47...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=247--success=True--task=pick_up_the_ketchup_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 247, Successes: 244 (98.8%)
+
+Task: pick up the ketchup and place it in the basket
+Starting episode 48...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=248--success=True--task=pick_up_the_ketchup_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 248, Successes: 245 (98.8%)
+
+Task: pick up the ketchup and place it in the basket
+Starting episode 49...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=249--success=True--task=pick_up_the_ketchup_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 249, Successes: 246 (98.8%)
+
+Task: pick up the ketchup and place it in the basket
+Starting episode 50...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=250--success=True--task=pick_up_the_ketchup_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 250, Successes: 247 (98.8%)
+Task 4 success rate: 100.00%
+
+Task: pick up the tomato sauce and place it in the basket
+Starting episode 1...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=251--success=True--task=pick_up_the_tomato_sauce_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 251, Successes: 248 (98.8%)
+
+Task: pick up the tomato sauce and place it in the basket
+Starting episode 2...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=252--success=True--task=pick_up_the_tomato_sauce_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 252, Successes: 249 (98.8%)
+
+Task: pick up the tomato sauce and place it in the basket
+Starting episode 3...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=253--success=True--task=pick_up_the_tomato_sauce_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 253, Successes: 250 (98.8%)
+
+Task: pick up the tomato sauce and place it in the basket
+Starting episode 4...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=254--success=True--task=pick_up_the_tomato_sauce_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 254, Successes: 251 (98.8%)
+
+Task: pick up the tomato sauce and place it in the basket
+Starting episode 5...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=255--success=True--task=pick_up_the_tomato_sauce_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 255, Successes: 252 (98.8%)
+
+Task: pick up the tomato sauce and place it in the basket
+Starting episode 6...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=256--success=True--task=pick_up_the_tomato_sauce_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 256, Successes: 253 (98.8%)
+
+Task: pick up the tomato sauce and place it in the basket
+Starting episode 7...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=257--success=True--task=pick_up_the_tomato_sauce_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 257, Successes: 254 (98.8%)
+
+Task: pick up the tomato sauce and place it in the basket
+Starting episode 8...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=258--success=True--task=pick_up_the_tomato_sauce_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 258, Successes: 255 (98.8%)
+
+Task: pick up the tomato sauce and place it in the basket
+Starting episode 9...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=259--success=True--task=pick_up_the_tomato_sauce_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 259, Successes: 256 (98.8%)
+
+Task: pick up the tomato sauce and place it in the basket
+Starting episode 10...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=260--success=True--task=pick_up_the_tomato_sauce_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 260, Successes: 257 (98.8%)
+
+Task: pick up the tomato sauce and place it in the basket
+Starting episode 11...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=261--success=True--task=pick_up_the_tomato_sauce_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 261, Successes: 258 (98.9%)
+
+Task: pick up the tomato sauce and place it in the basket
+Starting episode 12...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=262--success=True--task=pick_up_the_tomato_sauce_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 262, Successes: 259 (98.9%)
+
+Task: pick up the tomato sauce and place it in the basket
+Starting episode 13...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=263--success=True--task=pick_up_the_tomato_sauce_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 263, Successes: 260 (98.9%)
+
+Task: pick up the tomato sauce and place it in the basket
+Starting episode 14...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=264--success=True--task=pick_up_the_tomato_sauce_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 264, Successes: 261 (98.9%)
+
+Task: pick up the tomato sauce and place it in the basket
+Starting episode 15...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=265--success=True--task=pick_up_the_tomato_sauce_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 265, Successes: 262 (98.9%)
+
+Task: pick up the tomato sauce and place it in the basket
+Starting episode 16...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=266--success=True--task=pick_up_the_tomato_sauce_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 266, Successes: 263 (98.9%)
+
+Task: pick up the tomato sauce and place it in the basket
+Starting episode 17...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=267--success=True--task=pick_up_the_tomato_sauce_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 267, Successes: 264 (98.9%)
+
+Task: pick up the tomato sauce and place it in the basket
+Starting episode 18...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=268--success=True--task=pick_up_the_tomato_sauce_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 268, Successes: 265 (98.9%)
+
+Task: pick up the tomato sauce and place it in the basket
+Starting episode 19...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=269--success=True--task=pick_up_the_tomato_sauce_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 269, Successes: 266 (98.9%)
+
+Task: pick up the tomato sauce and place it in the basket
+Starting episode 20...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=270--success=True--task=pick_up_the_tomato_sauce_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 270, Successes: 267 (98.9%)
+
+Task: pick up the tomato sauce and place it in the basket
+Starting episode 21...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=271--success=True--task=pick_up_the_tomato_sauce_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 271, Successes: 268 (98.9%)
+
+Task: pick up the tomato sauce and place it in the basket
+Starting episode 22...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=272--success=True--task=pick_up_the_tomato_sauce_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 272, Successes: 269 (98.9%)
+
+Task: pick up the tomato sauce and place it in the basket
+Starting episode 23...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=273--success=True--task=pick_up_the_tomato_sauce_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 273, Successes: 270 (98.9%)
+
+Task: pick up the tomato sauce and place it in the basket
+Starting episode 24...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=274--success=True--task=pick_up_the_tomato_sauce_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 274, Successes: 271 (98.9%)
+
+Task: pick up the tomato sauce and place it in the basket
+Starting episode 25...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=275--success=True--task=pick_up_the_tomato_sauce_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 275, Successes: 272 (98.9%)
+
+Task: pick up the tomato sauce and place it in the basket
+Starting episode 26...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=276--success=True--task=pick_up_the_tomato_sauce_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 276, Successes: 273 (98.9%)
+
+Task: pick up the tomato sauce and place it in the basket
+Starting episode 27...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=277--success=True--task=pick_up_the_tomato_sauce_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 277, Successes: 274 (98.9%)
+
+Task: pick up the tomato sauce and place it in the basket
+Starting episode 28...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=278--success=True--task=pick_up_the_tomato_sauce_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 278, Successes: 275 (98.9%)
+
+Task: pick up the tomato sauce and place it in the basket
+Starting episode 29...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=279--success=True--task=pick_up_the_tomato_sauce_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 279, Successes: 276 (98.9%)
+
+Task: pick up the tomato sauce and place it in the basket
+Starting episode 30...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=280--success=True--task=pick_up_the_tomato_sauce_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 280, Successes: 277 (98.9%)
+
+Task: pick up the tomato sauce and place it in the basket
+Starting episode 31...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=281--success=True--task=pick_up_the_tomato_sauce_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 281, Successes: 278 (98.9%)
+
+Task: pick up the tomato sauce and place it in the basket
+Starting episode 32...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=282--success=True--task=pick_up_the_tomato_sauce_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 282, Successes: 279 (98.9%)
+
+Task: pick up the tomato sauce and place it in the basket
+Starting episode 33...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=283--success=True--task=pick_up_the_tomato_sauce_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 283, Successes: 280 (98.9%)
+
+Task: pick up the tomato sauce and place it in the basket
+Starting episode 34...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=284--success=True--task=pick_up_the_tomato_sauce_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 284, Successes: 281 (98.9%)
+
+Task: pick up the tomato sauce and place it in the basket
+Starting episode 35...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=285--success=True--task=pick_up_the_tomato_sauce_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 285, Successes: 282 (98.9%)
+
+Task: pick up the tomato sauce and place it in the basket
+Starting episode 36...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=286--success=True--task=pick_up_the_tomato_sauce_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 286, Successes: 283 (99.0%)
+
+Task: pick up the tomato sauce and place it in the basket
+Starting episode 37...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=287--success=True--task=pick_up_the_tomato_sauce_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 287, Successes: 284 (99.0%)
+
+Task: pick up the tomato sauce and place it in the basket
+Starting episode 38...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=288--success=True--task=pick_up_the_tomato_sauce_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 288, Successes: 285 (99.0%)
+
+Task: pick up the tomato sauce and place it in the basket
+Starting episode 39...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=289--success=True--task=pick_up_the_tomato_sauce_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 289, Successes: 286 (99.0%)
+
+Task: pick up the tomato sauce and place it in the basket
+Starting episode 40...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=290--success=True--task=pick_up_the_tomato_sauce_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 290, Successes: 287 (99.0%)
+
+Task: pick up the tomato sauce and place it in the basket
+Starting episode 41...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=291--success=True--task=pick_up_the_tomato_sauce_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 291, Successes: 288 (99.0%)
+
+Task: pick up the tomato sauce and place it in the basket
+Starting episode 42...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=292--success=True--task=pick_up_the_tomato_sauce_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 292, Successes: 289 (99.0%)
+
+Task: pick up the tomato sauce and place it in the basket
+Starting episode 43...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=293--success=True--task=pick_up_the_tomato_sauce_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 293, Successes: 290 (99.0%)
+
+Task: pick up the tomato sauce and place it in the basket
+Starting episode 44...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=294--success=True--task=pick_up_the_tomato_sauce_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 294, Successes: 291 (99.0%)
+
+Task: pick up the tomato sauce and place it in the basket
+Starting episode 45...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=295--success=True--task=pick_up_the_tomato_sauce_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 295, Successes: 292 (99.0%)
+
+Task: pick up the tomato sauce and place it in the basket
+Starting episode 46...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=296--success=True--task=pick_up_the_tomato_sauce_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 296, Successes: 293 (99.0%)
+
+Task: pick up the tomato sauce and place it in the basket
+Starting episode 47...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=297--success=True--task=pick_up_the_tomato_sauce_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 297, Successes: 294 (99.0%)
+
+Task: pick up the tomato sauce and place it in the basket
+Starting episode 48...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=298--success=True--task=pick_up_the_tomato_sauce_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 298, Successes: 295 (99.0%)
+
+Task: pick up the tomato sauce and place it in the basket
+Starting episode 49...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=299--success=True--task=pick_up_the_tomato_sauce_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 299, Successes: 296 (99.0%)
+
+Task: pick up the tomato sauce and place it in the basket
+Starting episode 50...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=300--success=True--task=pick_up_the_tomato_sauce_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 300, Successes: 297 (99.0%)
+Task 5 success rate: 100.00%
+
+Task: pick up the butter and place it in the basket
+Starting episode 1...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=301--success=True--task=pick_up_the_butter_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 301, Successes: 298 (99.0%)
+
+Task: pick up the butter and place it in the basket
+Starting episode 2...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=302--success=True--task=pick_up_the_butter_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 302, Successes: 299 (99.0%)
+
+Task: pick up the butter and place it in the basket
+Starting episode 3...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=303--success=True--task=pick_up_the_butter_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 303, Successes: 300 (99.0%)
+
+Task: pick up the butter and place it in the basket
+Starting episode 4...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=304--success=True--task=pick_up_the_butter_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 304, Successes: 301 (99.0%)
+
+Task: pick up the butter and place it in the basket
+Starting episode 5...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=305--success=True--task=pick_up_the_butter_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 305, Successes: 302 (99.0%)
+
+Task: pick up the butter and place it in the basket
+Starting episode 6...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=306--success=True--task=pick_up_the_butter_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 306, Successes: 303 (99.0%)
+
+Task: pick up the butter and place it in the basket
+Starting episode 7...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=307--success=True--task=pick_up_the_butter_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 307, Successes: 304 (99.0%)
+
+Task: pick up the butter and place it in the basket
+Starting episode 8...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=308--success=True--task=pick_up_the_butter_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 308, Successes: 305 (99.0%)
+
+Task: pick up the butter and place it in the basket
+Starting episode 9...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=309--success=True--task=pick_up_the_butter_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 309, Successes: 306 (99.0%)
+
+Task: pick up the butter and place it in the basket
+Starting episode 10...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=310--success=True--task=pick_up_the_butter_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 310, Successes: 307 (99.0%)
+
+Task: pick up the butter and place it in the basket
+Starting episode 11...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=311--success=True--task=pick_up_the_butter_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 311, Successes: 308 (99.0%)
+
+Task: pick up the butter and place it in the basket
+Starting episode 12...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=312--success=True--task=pick_up_the_butter_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 312, Successes: 309 (99.0%)
+
+Task: pick up the butter and place it in the basket
+Starting episode 13...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=313--success=True--task=pick_up_the_butter_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 313, Successes: 310 (99.0%)
+
+Task: pick up the butter and place it in the basket
+Starting episode 14...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=314--success=True--task=pick_up_the_butter_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 314, Successes: 311 (99.0%)
+
+Task: pick up the butter and place it in the basket
+Starting episode 15...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=315--success=True--task=pick_up_the_butter_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 315, Successes: 312 (99.0%)
+
+Task: pick up the butter and place it in the basket
+Starting episode 16...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=316--success=True--task=pick_up_the_butter_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 316, Successes: 313 (99.1%)
+
+Task: pick up the butter and place it in the basket
+Starting episode 17...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=317--success=True--task=pick_up_the_butter_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 317, Successes: 314 (99.1%)
+
+Task: pick up the butter and place it in the basket
+Starting episode 18...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=318--success=True--task=pick_up_the_butter_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 318, Successes: 315 (99.1%)
+
+Task: pick up the butter and place it in the basket
+Starting episode 19...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=319--success=True--task=pick_up_the_butter_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 319, Successes: 316 (99.1%)
+
+Task: pick up the butter and place it in the basket
+Starting episode 20...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=320--success=True--task=pick_up_the_butter_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 320, Successes: 317 (99.1%)
+
+Task: pick up the butter and place it in the basket
+Starting episode 21...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=321--success=True--task=pick_up_the_butter_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 321, Successes: 318 (99.1%)
+
+Task: pick up the butter and place it in the basket
+Starting episode 22...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=322--success=True--task=pick_up_the_butter_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 322, Successes: 319 (99.1%)
+
+Task: pick up the butter and place it in the basket
+Starting episode 23...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=323--success=True--task=pick_up_the_butter_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 323, Successes: 320 (99.1%)
+
+Task: pick up the butter and place it in the basket
+Starting episode 24...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=324--success=True--task=pick_up_the_butter_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 324, Successes: 321 (99.1%)
+
+Task: pick up the butter and place it in the basket
+Starting episode 25...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=325--success=True--task=pick_up_the_butter_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 325, Successes: 322 (99.1%)
+
+Task: pick up the butter and place it in the basket
+Starting episode 26...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=326--success=True--task=pick_up_the_butter_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 326, Successes: 323 (99.1%)
+
+Task: pick up the butter and place it in the basket
+Starting episode 27...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=327--success=True--task=pick_up_the_butter_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 327, Successes: 324 (99.1%)
+
+Task: pick up the butter and place it in the basket
+Starting episode 28...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=328--success=True--task=pick_up_the_butter_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 328, Successes: 325 (99.1%)
+
+Task: pick up the butter and place it in the basket
+Starting episode 29...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=329--success=True--task=pick_up_the_butter_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 329, Successes: 326 (99.1%)
+
+Task: pick up the butter and place it in the basket
+Starting episode 30...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=330--success=True--task=pick_up_the_butter_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 330, Successes: 327 (99.1%)
+
+Task: pick up the butter and place it in the basket
+Starting episode 31...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=331--success=True--task=pick_up_the_butter_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 331, Successes: 328 (99.1%)
+
+Task: pick up the butter and place it in the basket
+Starting episode 32...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=332--success=True--task=pick_up_the_butter_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 332, Successes: 329 (99.1%)
+
+Task: pick up the butter and place it in the basket
+Starting episode 33...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=333--success=True--task=pick_up_the_butter_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 333, Successes: 330 (99.1%)
+
+Task: pick up the butter and place it in the basket
+Starting episode 34...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=334--success=True--task=pick_up_the_butter_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 334, Successes: 331 (99.1%)
+
+Task: pick up the butter and place it in the basket
+Starting episode 35...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=335--success=True--task=pick_up_the_butter_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 335, Successes: 332 (99.1%)
+
+Task: pick up the butter and place it in the basket
+Starting episode 36...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=336--success=True--task=pick_up_the_butter_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 336, Successes: 333 (99.1%)
+
+Task: pick up the butter and place it in the basket
+Starting episode 37...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=337--success=True--task=pick_up_the_butter_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 337, Successes: 334 (99.1%)
+
+Task: pick up the butter and place it in the basket
+Starting episode 38...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=338--success=True--task=pick_up_the_butter_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 338, Successes: 335 (99.1%)
+
+Task: pick up the butter and place it in the basket
+Starting episode 39...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=339--success=True--task=pick_up_the_butter_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 339, Successes: 336 (99.1%)
+
+Task: pick up the butter and place it in the basket
+Starting episode 40...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=340--success=True--task=pick_up_the_butter_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 340, Successes: 337 (99.1%)
+
+Task: pick up the butter and place it in the basket
+Starting episode 41...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=341--success=True--task=pick_up_the_butter_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 341, Successes: 338 (99.1%)
+
+Task: pick up the butter and place it in the basket
+Starting episode 42...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=342--success=True--task=pick_up_the_butter_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 342, Successes: 339 (99.1%)
+
+Task: pick up the butter and place it in the basket
+Starting episode 43...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=343--success=True--task=pick_up_the_butter_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 343, Successes: 340 (99.1%)
+
+Task: pick up the butter and place it in the basket
+Starting episode 44...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=344--success=True--task=pick_up_the_butter_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 344, Successes: 341 (99.1%)
+
+Task: pick up the butter and place it in the basket
+Starting episode 45...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=345--success=True--task=pick_up_the_butter_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 345, Successes: 342 (99.1%)
+
+Task: pick up the butter and place it in the basket
+Starting episode 46...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=346--success=True--task=pick_up_the_butter_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 346, Successes: 343 (99.1%)
+
+Task: pick up the butter and place it in the basket
+Starting episode 47...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=347--success=True--task=pick_up_the_butter_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 347, Successes: 344 (99.1%)
+
+Task: pick up the butter and place it in the basket
+Starting episode 48...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=348--success=True--task=pick_up_the_butter_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 348, Successes: 345 (99.1%)
+
+Task: pick up the butter and place it in the basket
+Starting episode 49...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=349--success=True--task=pick_up_the_butter_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 349, Successes: 346 (99.1%)
+
+Task: pick up the butter and place it in the basket
+Starting episode 50...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=350--success=True--task=pick_up_the_butter_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 350, Successes: 347 (99.1%)
+Task 6 success rate: 100.00%
+
+Task: pick up the milk and place it in the basket
+Starting episode 1...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=351--success=True--task=pick_up_the_milk_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 351, Successes: 348 (99.1%)
+
+Task: pick up the milk and place it in the basket
+Starting episode 2...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=352--success=True--task=pick_up_the_milk_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 352, Successes: 349 (99.1%)
+
+Task: pick up the milk and place it in the basket
+Starting episode 3...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=353--success=True--task=pick_up_the_milk_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 353, Successes: 350 (99.2%)
+
+Task: pick up the milk and place it in the basket
+Starting episode 4...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=354--success=True--task=pick_up_the_milk_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 354, Successes: 351 (99.2%)
+
+Task: pick up the milk and place it in the basket
+Starting episode 5...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=355--success=True--task=pick_up_the_milk_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 355, Successes: 352 (99.2%)
+
+Task: pick up the milk and place it in the basket
+Starting episode 6...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=356--success=True--task=pick_up_the_milk_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 356, Successes: 353 (99.2%)
+
+Task: pick up the milk and place it in the basket
+Starting episode 7...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=357--success=True--task=pick_up_the_milk_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 357, Successes: 354 (99.2%)
+
+Task: pick up the milk and place it in the basket
+Starting episode 8...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=358--success=True--task=pick_up_the_milk_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 358, Successes: 355 (99.2%)
+
+Task: pick up the milk and place it in the basket
+Starting episode 9...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=359--success=True--task=pick_up_the_milk_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 359, Successes: 356 (99.2%)
+
+Task: pick up the milk and place it in the basket
+Starting episode 10...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=360--success=True--task=pick_up_the_milk_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 360, Successes: 357 (99.2%)
+
+Task: pick up the milk and place it in the basket
+Starting episode 11...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=361--success=True--task=pick_up_the_milk_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 361, Successes: 358 (99.2%)
+
+Task: pick up the milk and place it in the basket
+Starting episode 12...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=362--success=True--task=pick_up_the_milk_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 362, Successes: 359 (99.2%)
+
+Task: pick up the milk and place it in the basket
+Starting episode 13...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=363--success=True--task=pick_up_the_milk_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 363, Successes: 360 (99.2%)
+
+Task: pick up the milk and place it in the basket
+Starting episode 14...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=364--success=True--task=pick_up_the_milk_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 364, Successes: 361 (99.2%)
+
+Task: pick up the milk and place it in the basket
+Starting episode 15...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=365--success=True--task=pick_up_the_milk_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 365, Successes: 362 (99.2%)
+
+Task: pick up the milk and place it in the basket
+Starting episode 16...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=366--success=True--task=pick_up_the_milk_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 366, Successes: 363 (99.2%)
+
+Task: pick up the milk and place it in the basket
+Starting episode 17...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=367--success=True--task=pick_up_the_milk_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 367, Successes: 364 (99.2%)
+
+Task: pick up the milk and place it in the basket
+Starting episode 18...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=368--success=True--task=pick_up_the_milk_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 368, Successes: 365 (99.2%)
+
+Task: pick up the milk and place it in the basket
+Starting episode 19...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=369--success=True--task=pick_up_the_milk_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 369, Successes: 366 (99.2%)
+
+Task: pick up the milk and place it in the basket
+Starting episode 20...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=370--success=True--task=pick_up_the_milk_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 370, Successes: 367 (99.2%)
+
+Task: pick up the milk and place it in the basket
+Starting episode 21...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=371--success=True--task=pick_up_the_milk_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 371, Successes: 368 (99.2%)
+
+Task: pick up the milk and place it in the basket
+Starting episode 22...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=372--success=True--task=pick_up_the_milk_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 372, Successes: 369 (99.2%)
+
+Task: pick up the milk and place it in the basket
+Starting episode 23...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=373--success=True--task=pick_up_the_milk_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 373, Successes: 370 (99.2%)
+
+Task: pick up the milk and place it in the basket
+Starting episode 24...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=374--success=True--task=pick_up_the_milk_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 374, Successes: 371 (99.2%)
+
+Task: pick up the milk and place it in the basket
+Starting episode 25...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=375--success=True--task=pick_up_the_milk_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 375, Successes: 372 (99.2%)
+
+Task: pick up the milk and place it in the basket
+Starting episode 26...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=376--success=True--task=pick_up_the_milk_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 376, Successes: 373 (99.2%)
+
+Task: pick up the milk and place it in the basket
+Starting episode 27...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=377--success=True--task=pick_up_the_milk_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 377, Successes: 374 (99.2%)
+
+Task: pick up the milk and place it in the basket
+Starting episode 28...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=378--success=True--task=pick_up_the_milk_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 378, Successes: 375 (99.2%)
+
+Task: pick up the milk and place it in the basket
+Starting episode 29...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=379--success=True--task=pick_up_the_milk_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 379, Successes: 376 (99.2%)
+
+Task: pick up the milk and place it in the basket
+Starting episode 30...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=380--success=True--task=pick_up_the_milk_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 380, Successes: 377 (99.2%)
+
+Task: pick up the milk and place it in the basket
+Starting episode 31...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=381--success=True--task=pick_up_the_milk_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 381, Successes: 378 (99.2%)
+
+Task: pick up the milk and place it in the basket
+Starting episode 32...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=382--success=True--task=pick_up_the_milk_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 382, Successes: 379 (99.2%)
+
+Task: pick up the milk and place it in the basket
+Starting episode 33...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=383--success=True--task=pick_up_the_milk_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 383, Successes: 380 (99.2%)
+
+Task: pick up the milk and place it in the basket
+Starting episode 34...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=384--success=True--task=pick_up_the_milk_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 384, Successes: 381 (99.2%)
+
+Task: pick up the milk and place it in the basket
+Starting episode 35...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=385--success=True--task=pick_up_the_milk_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 385, Successes: 382 (99.2%)
+
+Task: pick up the milk and place it in the basket
+Starting episode 36...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=386--success=True--task=pick_up_the_milk_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 386, Successes: 383 (99.2%)
+
+Task: pick up the milk and place it in the basket
+Starting episode 37...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=387--success=True--task=pick_up_the_milk_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 387, Successes: 384 (99.2%)
+
+Task: pick up the milk and place it in the basket
+Starting episode 38...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=388--success=True--task=pick_up_the_milk_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 388, Successes: 385 (99.2%)
+
+Task: pick up the milk and place it in the basket
+Starting episode 39...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=389--success=True--task=pick_up_the_milk_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 389, Successes: 386 (99.2%)
+
+Task: pick up the milk and place it in the basket
+Starting episode 40...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=390--success=True--task=pick_up_the_milk_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 390, Successes: 387 (99.2%)
+
+Task: pick up the milk and place it in the basket
+Starting episode 41...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=391--success=True--task=pick_up_the_milk_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 391, Successes: 388 (99.2%)
+
+Task: pick up the milk and place it in the basket
+Starting episode 42...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=392--success=True--task=pick_up_the_milk_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 392, Successes: 389 (99.2%)
+
+Task: pick up the milk and place it in the basket
+Starting episode 43...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=393--success=True--task=pick_up_the_milk_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 393, Successes: 390 (99.2%)
+
+Task: pick up the milk and place it in the basket
+Starting episode 44...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=394--success=True--task=pick_up_the_milk_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 394, Successes: 391 (99.2%)
+
+Task: pick up the milk and place it in the basket
+Starting episode 45...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=395--success=True--task=pick_up_the_milk_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 395, Successes: 392 (99.2%)
+
+Task: pick up the milk and place it in the basket
+Starting episode 46...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=396--success=True--task=pick_up_the_milk_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 396, Successes: 393 (99.2%)
+
+Task: pick up the milk and place it in the basket
+Starting episode 47...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=397--success=True--task=pick_up_the_milk_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 397, Successes: 394 (99.2%)
+
+Task: pick up the milk and place it in the basket
+Starting episode 48...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=398--success=True--task=pick_up_the_milk_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 398, Successes: 395 (99.2%)
+
+Task: pick up the milk and place it in the basket
+Starting episode 49...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=399--success=True--task=pick_up_the_milk_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 399, Successes: 396 (99.2%)
+
+Task: pick up the milk and place it in the basket
+Starting episode 50...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=400--success=True--task=pick_up_the_milk_and_place_it_in_the_basket.mp4
+Success: True
+Episodes: 400, Successes: 397 (99.2%)
+Task 7 success rate: 100.00%
+
+Task: pick up the chocolate pudding and place it in the basket
+Starting episode 1...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=401--success=True--task=pick_up_the_chocolate_pudding_and_place_it_in_the_.mp4
+Success: True
+Episodes: 401, Successes: 398 (99.3%)
+
+Task: pick up the chocolate pudding and place it in the basket
+Starting episode 2...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=402--success=True--task=pick_up_the_chocolate_pudding_and_place_it_in_the_.mp4
+Success: True
+Episodes: 402, Successes: 399 (99.3%)
+
+Task: pick up the chocolate pudding and place it in the basket
+Starting episode 3...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=403--success=True--task=pick_up_the_chocolate_pudding_and_place_it_in_the_.mp4
+Success: True
+Episodes: 403, Successes: 400 (99.3%)
+
+Task: pick up the chocolate pudding and place it in the basket
+Starting episode 4...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=404--success=True--task=pick_up_the_chocolate_pudding_and_place_it_in_the_.mp4
+Success: True
+Episodes: 404, Successes: 401 (99.3%)
+
+Task: pick up the chocolate pudding and place it in the basket
+Starting episode 5...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=405--success=True--task=pick_up_the_chocolate_pudding_and_place_it_in_the_.mp4
+Success: True
+Episodes: 405, Successes: 402 (99.3%)
+
+Task: pick up the chocolate pudding and place it in the basket
+Starting episode 6...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=406--success=True--task=pick_up_the_chocolate_pudding_and_place_it_in_the_.mp4
+Success: True
+Episodes: 406, Successes: 403 (99.3%)
+
+Task: pick up the chocolate pudding and place it in the basket
+Starting episode 7...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=407--success=True--task=pick_up_the_chocolate_pudding_and_place_it_in_the_.mp4
+Success: True
+Episodes: 407, Successes: 404 (99.3%)
+
+Task: pick up the chocolate pudding and place it in the basket
+Starting episode 8...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=408--success=True--task=pick_up_the_chocolate_pudding_and_place_it_in_the_.mp4
+Success: True
+Episodes: 408, Successes: 405 (99.3%)
+
+Task: pick up the chocolate pudding and place it in the basket
+Starting episode 9...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=409--success=True--task=pick_up_the_chocolate_pudding_and_place_it_in_the_.mp4
+Success: True
+Episodes: 409, Successes: 406 (99.3%)
+
+Task: pick up the chocolate pudding and place it in the basket
+Starting episode 10...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=410--success=True--task=pick_up_the_chocolate_pudding_and_place_it_in_the_.mp4
+Success: True
+Episodes: 410, Successes: 407 (99.3%)
+
+Task: pick up the chocolate pudding and place it in the basket
+Starting episode 11...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=411--success=True--task=pick_up_the_chocolate_pudding_and_place_it_in_the_.mp4
+Success: True
+Episodes: 411, Successes: 408 (99.3%)
+
+Task: pick up the chocolate pudding and place it in the basket
+Starting episode 12...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=412--success=True--task=pick_up_the_chocolate_pudding_and_place_it_in_the_.mp4
+Success: True
+Episodes: 412, Successes: 409 (99.3%)
+
+Task: pick up the chocolate pudding and place it in the basket
+Starting episode 13...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=413--success=True--task=pick_up_the_chocolate_pudding_and_place_it_in_the_.mp4
+Success: True
+Episodes: 413, Successes: 410 (99.3%)
+
+Task: pick up the chocolate pudding and place it in the basket
+Starting episode 14...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=414--success=True--task=pick_up_the_chocolate_pudding_and_place_it_in_the_.mp4
+Success: True
+Episodes: 414, Successes: 411 (99.3%)
+
+Task: pick up the chocolate pudding and place it in the basket
+Starting episode 15...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=415--success=True--task=pick_up_the_chocolate_pudding_and_place_it_in_the_.mp4
+Success: True
+Episodes: 415, Successes: 412 (99.3%)
+
+Task: pick up the chocolate pudding and place it in the basket
+Starting episode 16...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=416--success=True--task=pick_up_the_chocolate_pudding_and_place_it_in_the_.mp4
+Success: True
+Episodes: 416, Successes: 413 (99.3%)
+
+Task: pick up the chocolate pudding and place it in the basket
+Starting episode 17...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=417--success=True--task=pick_up_the_chocolate_pudding_and_place_it_in_the_.mp4
+Success: True
+Episodes: 417, Successes: 414 (99.3%)
+
+Task: pick up the chocolate pudding and place it in the basket
+Starting episode 18...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=418--success=True--task=pick_up_the_chocolate_pudding_and_place_it_in_the_.mp4
+Success: True
+Episodes: 418, Successes: 415 (99.3%)
+
+Task: pick up the chocolate pudding and place it in the basket
+Starting episode 19...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=419--success=True--task=pick_up_the_chocolate_pudding_and_place_it_in_the_.mp4
+Success: True
+Episodes: 419, Successes: 416 (99.3%)
+
+Task: pick up the chocolate pudding and place it in the basket
+Starting episode 20...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=420--success=True--task=pick_up_the_chocolate_pudding_and_place_it_in_the_.mp4
+Success: True
+Episodes: 420, Successes: 417 (99.3%)
+
+Task: pick up the chocolate pudding and place it in the basket
+Starting episode 21...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=421--success=True--task=pick_up_the_chocolate_pudding_and_place_it_in_the_.mp4
+Success: True
+Episodes: 421, Successes: 418 (99.3%)
+
+Task: pick up the chocolate pudding and place it in the basket
+Starting episode 22...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=422--success=True--task=pick_up_the_chocolate_pudding_and_place_it_in_the_.mp4
+Success: True
+Episodes: 422, Successes: 419 (99.3%)
+
+Task: pick up the chocolate pudding and place it in the basket
+Starting episode 23...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=423--success=True--task=pick_up_the_chocolate_pudding_and_place_it_in_the_.mp4
+Success: True
+Episodes: 423, Successes: 420 (99.3%)
+
+Task: pick up the chocolate pudding and place it in the basket
+Starting episode 24...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=424--success=True--task=pick_up_the_chocolate_pudding_and_place_it_in_the_.mp4
+Success: True
+Episodes: 424, Successes: 421 (99.3%)
+
+Task: pick up the chocolate pudding and place it in the basket
+Starting episode 25...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=425--success=True--task=pick_up_the_chocolate_pudding_and_place_it_in_the_.mp4
+Success: True
+Episodes: 425, Successes: 422 (99.3%)
+
+Task: pick up the chocolate pudding and place it in the basket
+Starting episode 26...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=426--success=True--task=pick_up_the_chocolate_pudding_and_place_it_in_the_.mp4
+Success: True
+Episodes: 426, Successes: 423 (99.3%)
+
+Task: pick up the chocolate pudding and place it in the basket
+Starting episode 27...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=427--success=True--task=pick_up_the_chocolate_pudding_and_place_it_in_the_.mp4
+Success: True
+Episodes: 427, Successes: 424 (99.3%)
+
+Task: pick up the chocolate pudding and place it in the basket
+Starting episode 28...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=428--success=True--task=pick_up_the_chocolate_pudding_and_place_it_in_the_.mp4
+Success: True
+Episodes: 428, Successes: 425 (99.3%)
+
+Task: pick up the chocolate pudding and place it in the basket
+Starting episode 29...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=429--success=True--task=pick_up_the_chocolate_pudding_and_place_it_in_the_.mp4
+Success: True
+Episodes: 429, Successes: 426 (99.3%)
+
+Task: pick up the chocolate pudding and place it in the basket
+Starting episode 30...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=430--success=True--task=pick_up_the_chocolate_pudding_and_place_it_in_the_.mp4
+Success: True
+Episodes: 430, Successes: 427 (99.3%)
+
+Task: pick up the chocolate pudding and place it in the basket
+Starting episode 31...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=431--success=True--task=pick_up_the_chocolate_pudding_and_place_it_in_the_.mp4
+Success: True
+Episodes: 431, Successes: 428 (99.3%)
+
+Task: pick up the chocolate pudding and place it in the basket
+Starting episode 32...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=432--success=True--task=pick_up_the_chocolate_pudding_and_place_it_in_the_.mp4
+Success: True
+Episodes: 432, Successes: 429 (99.3%)
+
+Task: pick up the chocolate pudding and place it in the basket
+Starting episode 33...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=433--success=True--task=pick_up_the_chocolate_pudding_and_place_it_in_the_.mp4
+Success: True
+Episodes: 433, Successes: 430 (99.3%)
+
+Task: pick up the chocolate pudding and place it in the basket
+Starting episode 34...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=434--success=True--task=pick_up_the_chocolate_pudding_and_place_it_in_the_.mp4
+Success: True
+Episodes: 434, Successes: 431 (99.3%)
+
+Task: pick up the chocolate pudding and place it in the basket
+Starting episode 35...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=435--success=True--task=pick_up_the_chocolate_pudding_and_place_it_in_the_.mp4
+Success: True
+Episodes: 435, Successes: 432 (99.3%)
+
+Task: pick up the chocolate pudding and place it in the basket
+Starting episode 36...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=436--success=True--task=pick_up_the_chocolate_pudding_and_place_it_in_the_.mp4
+Success: True
+Episodes: 436, Successes: 433 (99.3%)
+
+Task: pick up the chocolate pudding and place it in the basket
+Starting episode 37...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=437--success=True--task=pick_up_the_chocolate_pudding_and_place_it_in_the_.mp4
+Success: True
+Episodes: 437, Successes: 434 (99.3%)
+
+Task: pick up the chocolate pudding and place it in the basket
+Starting episode 38...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=438--success=True--task=pick_up_the_chocolate_pudding_and_place_it_in_the_.mp4
+Success: True
+Episodes: 438, Successes: 435 (99.3%)
+
+Task: pick up the chocolate pudding and place it in the basket
+Starting episode 39...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=439--success=True--task=pick_up_the_chocolate_pudding_and_place_it_in_the_.mp4
+Success: True
+Episodes: 439, Successes: 436 (99.3%)
+
+Task: pick up the chocolate pudding and place it in the basket
+Starting episode 40...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=440--success=True--task=pick_up_the_chocolate_pudding_and_place_it_in_the_.mp4
+Success: True
+Episodes: 440, Successes: 437 (99.3%)
+
+Task: pick up the chocolate pudding and place it in the basket
+Starting episode 41...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=441--success=True--task=pick_up_the_chocolate_pudding_and_place_it_in_the_.mp4
+Success: True
+Episodes: 441, Successes: 438 (99.3%)
+
+Task: pick up the chocolate pudding and place it in the basket
+Starting episode 42...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=442--success=True--task=pick_up_the_chocolate_pudding_and_place_it_in_the_.mp4
+Success: True
+Episodes: 442, Successes: 439 (99.3%)
+
+Task: pick up the chocolate pudding and place it in the basket
+Starting episode 43...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=443--success=True--task=pick_up_the_chocolate_pudding_and_place_it_in_the_.mp4
+Success: True
+Episodes: 443, Successes: 440 (99.3%)
+
+Task: pick up the chocolate pudding and place it in the basket
+Starting episode 44...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=444--success=True--task=pick_up_the_chocolate_pudding_and_place_it_in_the_.mp4
+Success: True
+Episodes: 444, Successes: 441 (99.3%)
+
+Task: pick up the chocolate pudding and place it in the basket
+Starting episode 45...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=445--success=True--task=pick_up_the_chocolate_pudding_and_place_it_in_the_.mp4
+Success: True
+Episodes: 445, Successes: 442 (99.3%)
+
+Task: pick up the chocolate pudding and place it in the basket
+Starting episode 46...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=446--success=True--task=pick_up_the_chocolate_pudding_and_place_it_in_the_.mp4
+Success: True
+Episodes: 446, Successes: 443 (99.3%)
+
+Task: pick up the chocolate pudding and place it in the basket
+Starting episode 47...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=447--success=True--task=pick_up_the_chocolate_pudding_and_place_it_in_the_.mp4
+Success: True
+Episodes: 447, Successes: 444 (99.3%)
+
+Task: pick up the chocolate pudding and place it in the basket
+Starting episode 48...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=448--success=True--task=pick_up_the_chocolate_pudding_and_place_it_in_the_.mp4
+Success: True
+Episodes: 448, Successes: 445 (99.3%)
+
+Task: pick up the chocolate pudding and place it in the basket
+Starting episode 49...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=449--success=True--task=pick_up_the_chocolate_pudding_and_place_it_in_the_.mp4
+Success: True
+Episodes: 449, Successes: 446 (99.3%)
+
+Task: pick up the chocolate pudding and place it in the basket
+Starting episode 50...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=450--success=True--task=pick_up_the_chocolate_pudding_and_place_it_in_the_.mp4
+Success: True
+Episodes: 450, Successes: 447 (99.3%)
+Task 8 success rate: 100.00%
+
+Task: pick up the orange juice and place it in the basket
+Starting episode 1...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=451--success=True--task=pick_up_the_orange_juice_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 451, Successes: 448 (99.3%)
+
+Task: pick up the orange juice and place it in the basket
+Starting episode 2...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=452--success=True--task=pick_up_the_orange_juice_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 452, Successes: 449 (99.3%)
+
+Task: pick up the orange juice and place it in the basket
+Starting episode 3...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=453--success=True--task=pick_up_the_orange_juice_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 453, Successes: 450 (99.3%)
+
+Task: pick up the orange juice and place it in the basket
+Starting episode 4...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=454--success=True--task=pick_up_the_orange_juice_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 454, Successes: 451 (99.3%)
+
+Task: pick up the orange juice and place it in the basket
+Starting episode 5...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=455--success=True--task=pick_up_the_orange_juice_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 455, Successes: 452 (99.3%)
+
+Task: pick up the orange juice and place it in the basket
+Starting episode 6...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=456--success=True--task=pick_up_the_orange_juice_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 456, Successes: 453 (99.3%)
+
+Task: pick up the orange juice and place it in the basket
+Starting episode 7...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=457--success=True--task=pick_up_the_orange_juice_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 457, Successes: 454 (99.3%)
+
+Task: pick up the orange juice and place it in the basket
+Starting episode 8...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=458--success=True--task=pick_up_the_orange_juice_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 458, Successes: 455 (99.3%)
+
+Task: pick up the orange juice and place it in the basket
+Starting episode 9...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=459--success=True--task=pick_up_the_orange_juice_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 459, Successes: 456 (99.3%)
+
+Task: pick up the orange juice and place it in the basket
+Starting episode 10...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=460--success=True--task=pick_up_the_orange_juice_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 460, Successes: 457 (99.3%)
+
+Task: pick up the orange juice and place it in the basket
+Starting episode 11...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=461--success=True--task=pick_up_the_orange_juice_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 461, Successes: 458 (99.3%)
+
+Task: pick up the orange juice and place it in the basket
+Starting episode 12...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=462--success=True--task=pick_up_the_orange_juice_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 462, Successes: 459 (99.4%)
+
+Task: pick up the orange juice and place it in the basket
+Starting episode 13...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=463--success=True--task=pick_up_the_orange_juice_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 463, Successes: 460 (99.4%)
+
+Task: pick up the orange juice and place it in the basket
+Starting episode 14...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=464--success=True--task=pick_up_the_orange_juice_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 464, Successes: 461 (99.4%)
+
+Task: pick up the orange juice and place it in the basket
+Starting episode 15...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=465--success=True--task=pick_up_the_orange_juice_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 465, Successes: 462 (99.4%)
+
+Task: pick up the orange juice and place it in the basket
+Starting episode 16...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=466--success=True--task=pick_up_the_orange_juice_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 466, Successes: 463 (99.4%)
+
+Task: pick up the orange juice and place it in the basket
+Starting episode 17...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=467--success=True--task=pick_up_the_orange_juice_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 467, Successes: 464 (99.4%)
+
+Task: pick up the orange juice and place it in the basket
+Starting episode 18...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=468--success=True--task=pick_up_the_orange_juice_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 468, Successes: 465 (99.4%)
+
+Task: pick up the orange juice and place it in the basket
+Starting episode 19...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=469--success=True--task=pick_up_the_orange_juice_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 469, Successes: 466 (99.4%)
+
+Task: pick up the orange juice and place it in the basket
+Starting episode 20...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=470--success=True--task=pick_up_the_orange_juice_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 470, Successes: 467 (99.4%)
+
+Task: pick up the orange juice and place it in the basket
+Starting episode 21...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=471--success=True--task=pick_up_the_orange_juice_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 471, Successes: 468 (99.4%)
+
+Task: pick up the orange juice and place it in the basket
+Starting episode 22...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=472--success=True--task=pick_up_the_orange_juice_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 472, Successes: 469 (99.4%)
+
+Task: pick up the orange juice and place it in the basket
+Starting episode 23...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=473--success=True--task=pick_up_the_orange_juice_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 473, Successes: 470 (99.4%)
+
+Task: pick up the orange juice and place it in the basket
+Starting episode 24...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=474--success=True--task=pick_up_the_orange_juice_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 474, Successes: 471 (99.4%)
+
+Task: pick up the orange juice and place it in the basket
+Starting episode 25...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=475--success=True--task=pick_up_the_orange_juice_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 475, Successes: 472 (99.4%)
+
+Task: pick up the orange juice and place it in the basket
+Starting episode 26...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=476--success=True--task=pick_up_the_orange_juice_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 476, Successes: 473 (99.4%)
+
+Task: pick up the orange juice and place it in the basket
+Starting episode 27...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=477--success=True--task=pick_up_the_orange_juice_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 477, Successes: 474 (99.4%)
+
+Task: pick up the orange juice and place it in the basket
+Starting episode 28...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=478--success=True--task=pick_up_the_orange_juice_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 478, Successes: 475 (99.4%)
+
+Task: pick up the orange juice and place it in the basket
+Starting episode 29...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=479--success=True--task=pick_up_the_orange_juice_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 479, Successes: 476 (99.4%)
+
+Task: pick up the orange juice and place it in the basket
+Starting episode 30...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=480--success=True--task=pick_up_the_orange_juice_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 480, Successes: 477 (99.4%)
+
+Task: pick up the orange juice and place it in the basket
+Starting episode 31...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=481--success=True--task=pick_up_the_orange_juice_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 481, Successes: 478 (99.4%)
+
+Task: pick up the orange juice and place it in the basket
+Starting episode 32...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=482--success=True--task=pick_up_the_orange_juice_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 482, Successes: 479 (99.4%)
+
+Task: pick up the orange juice and place it in the basket
+Starting episode 33...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=483--success=True--task=pick_up_the_orange_juice_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 483, Successes: 480 (99.4%)
+
+Task: pick up the orange juice and place it in the basket
+Starting episode 34...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=484--success=True--task=pick_up_the_orange_juice_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 484, Successes: 481 (99.4%)
+
+Task: pick up the orange juice and place it in the basket
+Starting episode 35...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=485--success=True--task=pick_up_the_orange_juice_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 485, Successes: 482 (99.4%)
+
+Task: pick up the orange juice and place it in the basket
+Starting episode 36...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=486--success=True--task=pick_up_the_orange_juice_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 486, Successes: 483 (99.4%)
+
+Task: pick up the orange juice and place it in the basket
+Starting episode 37...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=487--success=True--task=pick_up_the_orange_juice_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 487, Successes: 484 (99.4%)
+
+Task: pick up the orange juice and place it in the basket
+Starting episode 38...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=488--success=True--task=pick_up_the_orange_juice_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 488, Successes: 485 (99.4%)
+
+Task: pick up the orange juice and place it in the basket
+Starting episode 39...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=489--success=True--task=pick_up_the_orange_juice_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 489, Successes: 486 (99.4%)
+
+Task: pick up the orange juice and place it in the basket
+Starting episode 40...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=490--success=True--task=pick_up_the_orange_juice_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 490, Successes: 487 (99.4%)
+
+Task: pick up the orange juice and place it in the basket
+Starting episode 41...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=491--success=True--task=pick_up_the_orange_juice_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 491, Successes: 488 (99.4%)
+
+Task: pick up the orange juice and place it in the basket
+Starting episode 42...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=492--success=True--task=pick_up_the_orange_juice_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 492, Successes: 489 (99.4%)
+
+Task: pick up the orange juice and place it in the basket
+Starting episode 43...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=493--success=True--task=pick_up_the_orange_juice_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 493, Successes: 490 (99.4%)
+
+Task: pick up the orange juice and place it in the basket
+Starting episode 44...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=494--success=True--task=pick_up_the_orange_juice_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 494, Successes: 491 (99.4%)
+
+Task: pick up the orange juice and place it in the basket
+Starting episode 45...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=495--success=True--task=pick_up_the_orange_juice_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 495, Successes: 492 (99.4%)
+
+Task: pick up the orange juice and place it in the basket
+Starting episode 46...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=496--success=True--task=pick_up_the_orange_juice_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 496, Successes: 493 (99.4%)
+
+Task: pick up the orange juice and place it in the basket
+Starting episode 47...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=497--success=True--task=pick_up_the_orange_juice_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 497, Successes: 494 (99.4%)
+
+Task: pick up the orange juice and place it in the basket
+Starting episode 48...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=498--success=True--task=pick_up_the_orange_juice_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 498, Successes: 495 (99.4%)
+
+Task: pick up the orange juice and place it in the basket
+Starting episode 49...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=499--success=True--task=pick_up_the_orange_juice_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 499, Successes: 496 (99.4%)
+
+Task: pick up the orange juice and place it in the basket
+Starting episode 50...
+Saved rollout MP4 at path ./rollouts/leap-vla-libero_object/2026_09_30/2026_09_30-07_20_41--episode=500--success=True--task=pick_up_the_orange_juice_and_place_it_in_the_baske.mp4
+Success: True
+Episodes: 500, Successes: 497 (99.4%)
+Task 9 success rate: 100.00%
+
+==================================================
+Final Results:
+  Total episodes: 500
+  Total successes: 497
+  Overall success rate: 99.40%
+==================================================

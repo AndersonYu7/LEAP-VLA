@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+*.egg
+*.egg-link
+.eggs/
+build/
+dist/
+.Python
+pip-wheel-metadata/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
+.ipynb_checkpoints/
+
+# Project artifacts — pass these via CLI flags, never commit
+outputs/
+runs/
+wandb/
+logs/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Env
+.venv/
+venv/
+.env
+
+# Simulators cloned into the repo root per README (not part of this repo)
+/LIBERO/
+/LIBERO-plus/
+/calvin/
+/checkpoints/

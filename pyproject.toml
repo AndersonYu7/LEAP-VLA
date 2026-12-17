@@ -48,6 +48,7 @@ dependencies = [
     "tqdm==4.67.1",
     "tensorflow==2.15.0",
     "tensorflow-datasets==4.9.9",
+    "tensorflow-metadata==1.17.3",
     "tensorflow-graphics==2021.12.3",
     "dlimp @ git+https://github.com/moojink/dlimp_openvla",
     # PyTorch with CUDA - install manually BEFORE pip install -e .:
